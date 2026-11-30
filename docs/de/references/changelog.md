@@ -154,6 +154,13 @@ wegoptimiert, sondern auf mehrere Prozesse verteilt.
  Android-Apps (Store-Vorgaben) und nicht auf Abo-Preise. Coins sind sofort nach
  dem Kauf auf dem Konto.
 
+### Weihnachtsaktion 2026 (bis 26. Dezember 2026)
+
+Saisonales Event mit Weihnachtsware (doppelte Kilometer), Aktions-LKWs der
+Frost-Serie (Frost 7.5t für 1'999 Coins, Frost 26t für 4'999 Coins — einmal pro
+Konto, nur mit erspielten Coins) und Belohnungen bis Platz 100. Details siehe
+[Sonderveranstaltungen](../vehicles/special-events.md#weihnachtsaktion-2026).
+
 ### Version 0.18 – Europa-Tour & Lade-Overhaul
 
 Veröffentlicht am 18. Oktober 2026 für Web, Mobile-Builds folgen nach

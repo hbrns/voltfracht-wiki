@@ -24,6 +24,33 @@ und limitierten Fahrzeugen mit speziellen Boni.
 
 ---
 
+## Weihnachtsaktion 2026
+
+**Dauer**: bis 26. Dezember 2026, 23:59 Uhr
+
+Die Weihnachtsaktion ist ein saisonales Event mit eigener Weihnachtsware,
+Aktions-LKWs der Frost-Serie und einer Rangliste.
+
+### Weihnachtsware
+
+* Kilometer mit Weihnachtsware zählen doppelt.
+* Ohne Weihnachtsware gibt es keine Punkte — auch nicht mit einem Frost-LKW.
+
+### Aktions-LKWs (Frost-Serie)
+
+* **Frost 7.5t**: 1'999 Coins
+* **Frost 26t**: 4'999 Coins
+* Alle Aktions-LKWs sind einmal pro Konto und nur mit erspielten Coins kaufbar.
+
+### Belohnungen & Rangliste
+
+* Belohnungen reichen bis Platz 100 (bei Halloween gingen sie nur an die Top 10).
+* Fair Play: Kein Kauf von Plätzen — bei der Halloween-Aktion hatten 6 der
+  10 Top-Platzierungen nichts ausgegeben, und alle 614 Teilnehmer erhielten
+  Belohnungen.
+
+---
+
 ## Spectre 7,5 t 2026
 
 **Verfügbarkeit**: 03. Oktober 2026 – 31. Oktober 2026 (Event abgeschlossen)

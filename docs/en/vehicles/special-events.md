@@ -20,6 +20,32 @@ edition vehicles with special bonuses.
   same 18 t payout as smaller vehicles (no size advantage)
 * **Leaderboard**: Dedicated weekly rankings with rewards for all participants
 
+---
+
+## Christmas Action 2026
+
+**Duration**: until 26 December 2026, 23:59
+
+The Christmas action is a seasonal event with special Christmas cargo, action
+trucks of the Frost series, and a leaderboard.
+
+### Christmas Cargo
+
+* Kilometres driven with Christmas cargo count double.
+* Without Christmas cargo there are no points — not even with a Frost truck.
+
+### Action Trucks (Frost Series)
+
+* **Frost 7.5t**: 1'999 Coins
+* **Frost 26t**: 4'999 Coins
+* All action trucks can be bought once per account and only with earned coins.
+
+### Rewards & Leaderboard
+
+* Rewards reach rank 100 (at Halloween only the top 10 received rewards).
+* Fair play: no buying of ranks — during the Halloween event 6 of the top 10
+  had spent nothing, and all 614 participants received rewards.
+
 ### Spectre 7.5 t 2026
 
 **Availability**: 03 October 2026 - 31 October 2026

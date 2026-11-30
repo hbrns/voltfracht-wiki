@@ -143,6 +143,13 @@ time), web only on [voltfracht.sgio.app](https://voltfracht.sgio.app). Not valid
 in the iOS/Android apps (store constraints) and not on subscription prices.
 Purchased coins are available on the account immediately.
 
+### Christmas Action 2026 (until 26 December 2026)
+
+Seasonal event with Christmas cargo (double kilometres), Frost-series action
+trucks (Frost 7.5t for 1'999 coins, Frost 26t for 4'999 coins — once per account,
+earned coins only) and rewards up to rank 100. Details see
+[Special Events](../vehicles/special-events.md#christmas-action-2026).
+
 ### Version 0.18 — European Tour & Charging Overhaul
 
 Released 18 October 2026 across Web, with mobile builds following after web
