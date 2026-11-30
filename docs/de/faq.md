@@ -48,7 +48,7 @@ ist eine optimistische Schätzung.
 
 Typische Symptome bei serverseitigen Störungen (z. B. externer
 Datenbank-Dienstleister): Auszahlungsfehler, Serverausfälle, Verzögerungen
-beim Losschicken von LKW und bei Deals. Solche Vorfälle werden im
+beim Losschicken von LKW und bei [Deals](mechanics/deals.md). Solche Vorfälle werden im
 [Release-Protokoll](references/changelog.md) dokumentiert — inklusive
 Kompensationen (z. B. Nachzahlung nach dem Deal-Bonus-Fehler vom
 27. Oktober 2026, die als eigene Buchung in den Finanzen erscheint).

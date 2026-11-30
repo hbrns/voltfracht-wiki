@@ -9,7 +9,7 @@ die Umdrehzeiten und die Auftragsboni.
 
 ## 1. Voraussetzungen & Einstellung
 
-* **Depot-Level 2** ist erforderlich, um Fahrer hinzuzufügen (vierter Stellplatz).
+* [**Depot-Level 2**](depot-hall.md) ist erforderlich, um Fahrer hinzuzufügen (vierter Stellplatz).
 * Der **erste Fahrer ist gratis**, jeder weitere kostet 25 % mehr als der
   Vorgänger: 25'000 € für den zweiten, 31'300 € für den dritten, 39'100 € für
   den vierten.
@@ -42,8 +42,8 @@ die Umdrehzeiten und die Auftragsboni.
 
 * Ausbildungspunkte können auf Ausbildungsplätzen erworben werden:
   * 1 Platz ohne Abo
-  * 2 Plätze mit PRO
-  * 3 Plätze mit PRO+
+  * 2 Plätze mit [PRO](../economy/premium.md)
+  * 3 Plätze mit [PRO+](../economy/premium.md)
 * Jede Ausbaustufe des Ausbildungszentrums fügt einen weiteren Platz hinzu und
   senkt die Lernzeit.
 * **Stufe 2** kostet 5 Millionen € und 6 Stunden Bauzeit.
@@ -78,6 +78,6 @@ du ihn steckst — unabhängig davon, welcher Rang auf dem Namensschild steht.
 
 Alle LKW auf einen Blick — Status (bereit, unterwegs, lädt, belädt),
 Akkustand, Standort, Ziel und Routenfortschritt. Antippen öffnet die Details
-mit Route, Ladeplanung und Verbrauch. Siehe
-[Entwickler-Roadmap](../references/changelog.md) für PRO-/PRO+-Details zum
+mit Route, [Ladeplanung](../mechanics/routing-charging.md) und Verbrauch. Siehe
+[Premium, Coins & Booster](../economy/premium.md) für PRO-/PRO+-Details zum
 Ist-Verbrauch.

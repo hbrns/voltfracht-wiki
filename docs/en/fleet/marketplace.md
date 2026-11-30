@@ -16,7 +16,7 @@ P2P vehicle trading is subject to specific unlock gates and fleet slot rules:
   from the showroom or use instant sell (*Sofortverkauf*), but cannot list or 
   buy vehicles from other players.
 * **Slot Liberation Upon Listing**: As soon as a vehicle is listed on the 
-  marketplace, its active depot slot is immediately freed up. This allows 
+  marketplace, its active [depot slot](depot-hall.md) is immediately freed up. This allows 
   companies to purchase or activate replacement trucks without waiting for the 
   listing to sell.
 * **Direct Purchase to Hall**: Buyers can purchase used vehicles directly into 
@@ -27,7 +27,7 @@ P2P vehicle trading is subject to specific unlock gates and fleet slot rules:
   returning the truck directly to the active depot remains disabled until 
   capacity opens up.
 * **Listing Visibility & Commission**: Listings run for 7 days and are
-  visible either to everyone or only to your syndicate; the game keeps a 5%
+  visible either to everyone or only to your [syndicate](../syndicates/challenges.md); the game keeps a 5%
   commission on the sale proceeds.
 * **List Only from the Hall**: Only trucks stored in the Hall can be listed
   on the used market.

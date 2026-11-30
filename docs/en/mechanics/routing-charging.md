@@ -7,7 +7,7 @@ charging station availability interact along the route.
 
 ---
 
-## 1. Autonomous Route Planning & OSRM
+## 1. Autonomous Route Planning & [OSRM](../getting-started/real-world-data.md)
 
 VoltFracht utilizes a self-hosted Open Source Routing Machine (OSRM) server
 to calculate real-world truck paths across 31 European nations.
@@ -28,7 +28,7 @@ core physical factors:
 
 | Factor | Primary Driver | In-Game Simulation Effect |
 | :--- | :--- | :--- |
-| **Payload Weight** | Cargo tonnage class (7.5t–44t) | Heavier freight increases energy consumption per kilometer. |
+| **Payload Weight** | Cargo [tonnage class](../vehicles/trucks.md) (7.5t–44t) | Heavier freight increases energy consumption per kilometer. |
 | **SRTM Topography** | Mountain pass elevation data | Uphill climbs drain battery power rapidly; downhill sections recuperate energy. |
 | **Weather Cycle** | Daily temperature fluctuations | Extreme cold or heat increases internal battery resistance and HVAC power draw. |
 

@@ -34,7 +34,7 @@ To maintain competitive leaderboard integrity:
 For complete economic and anti-cheat policies, see
 [Economy & Fair-Play Guidelines](../economy/fair-play.md).
 
-* **Boosters**: A booster lasts 24 hours and applies to the **whole fleet**,
+* **[Boosters](../economy/premium.md)**: A booster lasts 24 hours and applies to the **whole fleet**,
   not individual slots. The price depends on the number of slots at the time
   of purchase (base price ÷ 8 × slots, rounded to 25 coins) — no retroactive
   recalculation.
@@ -73,5 +73,5 @@ Managing vehicles between active depot slots and The Hall follows simple rules:
    en route or carrying active cargo to be moved to The Hall.
 2. **Re-activation**: To transfer a truck back from The Hall into service,
    at least one active depot slot must be vacant.
-3. **Marketplace Trading**: Vehicles stored in The Hall can also be listed
+3. **[Marketplace Trading](marketplace.md)**: Vehicles stored in The Hall can also be listed
    directly on the Used Truck Marketplace if account requirements are met.

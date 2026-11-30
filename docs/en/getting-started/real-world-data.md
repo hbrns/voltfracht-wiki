@@ -68,7 +68,7 @@ wholesale spot market rates.
   (approx. 0.70–0.89 €/kWh).
 * **Price display**: The current daily price per country is visible in-game.
   Since web client 0.18.413 the price is shown directly at the tapped charging
-  station on the map; with PRO the regular price is shown struck through
+  station on the map; with [PRO](../economy/premium.md) the regular price is shown struck through
   next to it.
 
 ---
@@ -102,7 +102,7 @@ management.
   charge. High summer temperatures demand active cooling, similarly increasing
   power draw.
 * **Seasonal Events**: Special seasonal events (such as winter logistics or
-  autumn Halloween freight challenges) align with weather conditions, testing
+  autumn [Halloween](../vehicles/special-events.md) freight challenges) align with weather conditions, testing
   fleet efficiency under varying environmental demands.
 
 ---
@@ -114,7 +114,7 @@ management.
   heavy goods vehicle corridors.
 * **HERE Traffic Feeds**: Live traffic flow and active roadworks adjust speed
   profiles in real time. Congestion slows down transit, affecting delivery
-  deadlines and daily syndicate challenge throughput.
+  deadlines and daily [syndicate challenges](../syndicates/challenges.md) throughput.
 
 ---
 

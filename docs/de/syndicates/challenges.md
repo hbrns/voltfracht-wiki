@@ -77,9 +77,9 @@ einem vollen 10-Unternehmens-Bündnis mit vollbesetzten 12-LKW-Flotten erhält.
 
 ### Zählung der LKW für die Wochenaufgaben
 
-Für die Wochenaufgaben zählen weder Depot-Slots noch LKW in der Halle. Gezählt
+Für die Wochenaufgaben zählen weder [Depot-Slots](../fleet/depot-hall.md) noch LKW in der [Halle](../fleet/depot-hall.md). Gezählt
 werden nur die LKW, die du einsetzen kannst — alle, die bereit sind, fahren
-oder laden. Eingelagerte LKW in der Halle und LKW, die auf dem Marktplatz
+oder laden. Eingelagerte LKW in der [Halle](../fleet/depot-hall.md) und LKW, die auf dem [Marktplatz](../fleet/marketplace.md)
 inseriert sind, zählen nicht mit; leere Slots ebenfalls nicht.
 
 * **Höchster Stand der Woche**: Gezählt wird der höchste Stand der Woche
@@ -175,7 +175,7 @@ Neben den wöchentlichen Syndikats-Challenges gibt es **drei Tagesziele**
   Spender zusätzlich +15 % / +10 % / +5 %. Unter 1.000 € Spende gibt es keine
   Auszahlung. Das Spenden-Kontingent ist pro Zeitfenster begrenzt.
 * **Allianzboni**: Mit Allianz-Punkten aus Spenden schaltet der Leiter
-  **dauerhafte Boni** für Tonnagen, Warengruppen oder Länder frei. Sie gelten
+  **dauerhafte Boni** für [Tonnagen](../vehicles/trucks.md), Warengruppen oder Länder frei. Sie gelten
   für alle Mitglieder und werden in der Börse und in der Abrechnung oben
   aufgeschlagen.
 * **Kassenwart-Grenzen**: Der Kassenwart darf genau zwei Dinge — ein Sparziel

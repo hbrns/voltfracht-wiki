@@ -2,7 +2,7 @@
 
 VoltFracht features five distinct electric truck classes, each designed for
 specific logistics roles across European transport networks. All vehicles
-operate autonomously once dispatched, with route planning, charging stops, and
+operate autonomously once dispatched, with route planning, [charging stops](../mechanics/routing-charging.md), and
 delivery execution handled automatically.
 
 ---
@@ -66,7 +66,7 @@ delivery execution handled automatically.
 All truck classes are affected by the same core performance variables:
 
 * **Payload Weight**: Heavier cargo increases energy consumption per km
-* **Topography**: SRTM elevation data affects battery drain on climbs and
+* **Topography**: [SRTM elevation data](../getting-started/real-world-data.md) affects battery drain on climbs and
   recuperation on descents
 * **Weather**: Temperature cycles impact battery efficiency and HVAC power draw
 * **Charging Infrastructure**: Plug availability and queue times affect route
@@ -77,27 +77,5 @@ All truck classes are affected by the same core performance variables:
 
 ---
 
-## Collector & Limited Edition Vehicles
-
-### Early Bird 7S
-
-See [Early Bird 7S Collector Vehicle](./special-events.md#early-bird-7s-collector-vehicle)
-
-* **Type**: 30-day limited collector e-truck (launch window now expired)
-* **Value**: €150'000 nominal market value
-* **Availability**: Version 0.15 launch window only
-* **Purchase**: Coins (★) only, once per account
-* **Rarity**: No longer available in shop; tradeable on Used Truck Marketplace
-
-### Spectre Halloween Editions
-
-* **Spectre 7.5 t 2026**: See [Spectre 7.5 t 2026](./special-events.md#spectre-75-t-2026)
-* **Spectre 18 t 2026**: See [Spectre 18 t 2026](./special-events.md#spectre-18-t-2026)
-* **Type**: Limited Halloween Special event vehicles
-* **Availability**: 03 October 2026 - 31 October 2026 only
-* **Purchase**: Coins (★) only, once per account
-* **Special Bonus**: Double points for pumpkin cargo during the event
-* **Rarity**: Seasonal exclusives; available after event only via marketplace
-
-For complete details on special events, see
+Limited vehicles:
 [Special Events & Limited Vehicles](./special-events.md).

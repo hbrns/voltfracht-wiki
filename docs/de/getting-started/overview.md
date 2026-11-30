@@ -5,7 +5,7 @@ Logistikmanagement-Simulationsspiel, das von Solo-Indie-Entwickler
 **Sebastian Giove** entwickelt wurde. Bei VoltFracht agierst du als
 Unternehmensdisponent. Du wählst die Fracht, wählst Routenstrategien aus und
 verwaltest die Flottenexpansion in ganz Europa, während deine autonomen
-E-LKWs das Fahren und die Ladeplanung übernehmen.
+E-LKWs das Fahren und die [Ladeplanung](../mechanics/routing-charging.md) übernehmen.
 
 ---
 
@@ -17,9 +17,9 @@ und Mobilgeräten konzipiert:
 * **Webbrowser**: Spiele direkt unter
   [voltfracht.sgio.app](https://voltfracht.sgio.app/) ohne Installation.
   Der Web-Client erhält sofort Spielupdates.
-* **iOS / iPadOS**: Verfügbar im Apple App Store für iPhone und iPad
-  (erfordert iOS 15.0 oder neuer).
-* **Android**: Verfügbar im Google Play Store.
+* **iOS / iPadOS**: Verfügbar im [Apple App Store](https://apps.apple.com/app/id6795641452)
+  für iPhone und iPad (erfordert iOS 15.0 oder neuer).
+* **Android**: Verfügbar im [Google Play Store](https://play.google.com/store/apps/details?id=com.voltfracht.app).
 * **Kontosynchronisation**: Ein einziges Konto (Google-, Apple- oder
   E-Mail-Login) synchronisiert deine Flotte, dein Kapital und deinen
   Fortschritt nahtlos zwischen Browser und mobilen Apps. Du kannst auch
@@ -29,9 +29,11 @@ und Mobilgeräten konzipiert:
   ist der Zugang weg und nicht wiederherstellbar. Sichere es in einer Minute
   unter **Einstellungen → „Gast-Konto"** (E-Mail verknüpfen).
 * **Monetarisierung & Datenschutz**: VoltFracht ist komplett kostenlos.
-  Fortschritt ist freiwillig. Optionale Coin-Pakete und ein PRO-Abo
-  (€4,99/Monat) sind verfügbar. Das Spiel sammelt keine persönlichen
-  Benutzerdaten von Mobilclients.
+  Fortschritt ist freiwillig. Optionale Coin-Pakete sowie die Abos
+  **PRO (4,99 €/Monat)** und **PRO+ (14,99 €/Monat, seit 0.19)** sind
+  verfügbar — Details siehe [Premium, Coins & Booster](../economy/premium.md)
+  und [Release-Protokoll](../references/changelog.md).
+  Das Spiel sammelt keine persönlichen Benutzerdaten von Mobilclients.
 
 ---
 
@@ -98,7 +100,7 @@ Finanzprotokollen aufgeschlüsselt.
 * **Länder-Freischaltungen**: Nachbarländer freischalten kostet Coins — jedes
   weitere Land kostet mehr. Erst danach erscheinen Aufträge von dort und
   dorthin in der Börse, und du kannst dein Depot in diese Länder verlegen.
-* **Tonnage-Freischaltungen**: Höhere Tonnagen erlauben schwerere Aufträge und
+* **[Tonnage-Freischaltungen](../vehicles/trucks.md)**: Höhere Tonnagen erlauben schwerere Aufträge und
   größere LKW im Shop. Die Freischaltung ist dauerhaft und wird mit Coins
   bezahlt — ein LKW dieser Klasse muss danach noch gekauft werden.
 
@@ -142,7 +144,7 @@ Infrastrukturdaten Europas.
 
 | Datenebene | Primäre Quelle | Auswirkung im Spiel |
 | :--- | :--- | :--- |
-| **Ladeinfrastruktur** | **OpenChargeMap** | Abbildung von 12'481+ Ladestandorten und 58'598+ einzelnen Ladepunkten in 103 Städten in 31 Ländern. |
+| **Ladeinfrastruktur** | **[OpenChargeMap](../getting-started/real-world-data.md)** | Abbildung von 12'481+ Ladestandorten und 58'598+ einzelnen Ladepunkten in 103 Städten in 31 Ländern. |
 | **Strom-Spotpreise** | **ENTSO-E** | Dynamische, tägliche länderspezifische Spotpreise, die die Ladekosten pro kWh für jedes Land festlegen. |
 | **Straßenrouting** | **OSRM-Server** | Eigener Open-Source-Routing-Server für genaue europäische Straßennetz-Distanzen. |
 | **Verkehr & Staus** | **HERE Traffic** | Live-Europäischer Verkehrsfluss und aktive Baustellen, die Durchfahrtszeiten beeinflussen. |

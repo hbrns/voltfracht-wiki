@@ -25,14 +25,15 @@ absprechen.
 
 * **Plattformübergreifendes Spielen**: Spiele nahtlos in jedem modernen
   Webbrowser ([voltfracht.sgio.app](https://voltfracht.sgio.app/)) oder über
-  native mobile Anwendungen für **iOS** (App Store) und **Android** (Google
-  Play Store) mit einheitlichem Kontofortschritt.
+  native mobile Anwendungen für **iOS** ([App Store](https://apps.apple.com/app/id6795641452))
+  und **Android** ([Google Play Store](https://play.google.com/store/apps/details?id=com.voltfracht.app))
+  mit einheitlichem Kontofortschritt.
 * **Reale Infrastruktur**: Direkt auf Basis tatsächlicher europäischer Geografie-
   und Logistikdatenquellen aufgebaut – mit über 12'000 Ladestandorten und
-  58'000 Ladepunkten in 103 Städten in 31 Ländern.
+  58'000 Ladepunkten in 103 [Städten](references/cities.md) in 31 Ländern.
 * **Echtzeit-Logistikfaktoren**: Auszahlungen und Reichweite hängen von
   täglichen Spot-Strompreisen, Live-Verkehrsfluss, Baustellen, Wetterzyklen
-  und den Geländehöhenprofilen der Shuttle Radar Topography Mission (SRTM) ab.
+  und den Geländehöhenprofilen der Shuttle Radar Topography Mission ([SRTM](getting-started/real-world-data.md)) ab.
 * **Solo-Indie-Entwicklung**: Erstellt von Sebastian Giove in seiner Freizeit,
   angetrieben direkt durch Community-Feedback, wöchentliche transparente
   Release-Protokolle und Fehlerberichte.
@@ -65,10 +66,13 @@ den Syndikatswettbewerb zu meistern:
     * [**Übersicht & Onboarding**](getting-started/overview.md): Wähle dein
       Startdepot, nutze Startkapital und kaufe deine ersten 7,5 t E-LKWs.
     * [**Frachtenbörse & Ladung**](mechanics/freight-exchange.md): Filtere
-      Aufträge nach Tonnageklassen (7,5 t bis 44 t), Standard-, Kühl-,
+      Aufträge nach [Tonnageklassen](vehicles/trucks.md) (7,5 t bis 44 t), Standard-, Kühl-,
       Flüssig- und Gefahrgutfracht.
     * [**Routing & Laden**](mechanics/routing-charging.md): Verwalte den
       Batterieladezustand, Wettereinflüsse und Steckerverfügbarkeit.
+    * [**Fahrer & Ausbildung**](fleet/drivers.md): Stelle E-LKW-Fahrer ein,
+      bilde sie in Fahrzeugklassen und Fahrtechnik aus und verwalte ihre
+      Erfahrungsstufen.
 
 === "2. Flotte, Markt & Wirtschaft"
 
@@ -79,8 +83,10 @@ den Syndikatswettbewerb zu meistern:
       P2P-Fahrzeughandel, Missbrauchsschutz-Preisobergrenzen (1,2-facher
       Neupreislimit) und Stufenanforderungen.
     * [**Wirtschaft & Fair-Play**](economy/fair-play.md): In-Game-Währung,
-      optionales PRO-Abonnement (€4,99/Monat) und strenge
-      AGB-Anti-Bot-/Anti-Cheat-Regeln.
+      optionale Abos PRO (4,99 €/Monat) und PRO+ (14,99 €/Monat) sowie strenge
+      [AGB](references/terms.md)-Anti-Bot-/Anti-Cheat-Regeln.
+    * [**Premium, Coins & Booster**](economy/premium.md): Übersicht aller
+      Kaufoptionen (Coin-Pakete, PRO/PRO+, Booster) und was jede Option enthält.
 
 === "3. Syndikate & Updates"
 
@@ -90,9 +96,8 @@ den Syndikatswettbewerb zu meistern:
     * [**Tour durch Europa**](syndicates/tour-through-europe.md): Tägliches
       kooperatives 20-Etappen-Syndikatsevent mit Live-Kartenverfolgung und
       Stufenbelohnungen.
-    * [**Release-Protokoll & Roadmap**](references/changelog.md): Verfolge
-      Release-Updates und zukünftige Funktionen (Fahrerschulung, Mehrfaches Depot,
-      Schwertransport).
+    * [**Release-Protokoll**](references/changelog.md): Verfolge Release-Updates
+      und Feature-Neuerungen.
 
 ---
 

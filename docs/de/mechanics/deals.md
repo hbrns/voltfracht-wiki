@@ -1,7 +1,7 @@
 # Deals & Verhandlungen
 
 **Deals** (*Verhandlungen*) sind zeitlich begrenzte Bonus-Verhandlungen
-für Lieferungen in bestimmte Städte. Ein erfolgreich verhandelter Deal
+für Lieferungen in bestimmte [Städte](../references/cities.md). Ein erfolgreich verhandelter Deal
 gibt einen prozentualen Bonus auf den Grundpreis einer Lieferung in diese
 Stadt — bis zum Doppelten des Geldes.
 
@@ -23,7 +23,7 @@ flowchart LR
 2. **Verhandlungsfenster**: Die Kurve läuft **25 Sekunden**. Wo du sie
    stoppst, bestimmt den eingefrorenen Bonus.
 3. **Handschlag**: Der aktuelle Bonus auf den Grundpreis einer Lieferung
-   in diese Stadt wird eingefroren und kostet **5 Coins (★)**. Seit
+   in diese Stadt wird eingefroren und kostet **[5 Coins (★)](../economy/premium.md)**. Seit
    Version 0.17 wertet der Handschlag den Klick aus, nicht die Ankunft.
 4. **Bindung**: Der Deal hängt sich an die **erste Fahrt, die du nach
    dem Handschlag in diese Stadt losschickst** — eine schon rollende

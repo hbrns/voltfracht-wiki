@@ -1,7 +1,7 @@
 # Deals & City Negotiations
 
 **Deals** (*Verhandlungen*) are time-limited bonus negotiations for
-deliveries into specific cities. A successfully negotiated deal adds a
+deliveries into specific [cities](../references/cities.md). A successfully negotiated deal adds a
 percentage bonus on top of the base payout of a delivery into that city —
 up to double the money.
 
@@ -23,7 +23,7 @@ flowchart LR
 2. **Negotiation window**: The curve runs for **25 seconds**. Where you
    stop it determines the locked-in bonus.
 3. **Handshake**: Locking in the current bonus on the base price of a
-   delivery into that city costs **5 Coins (★)**. Since version 0.17 the
+   delivery into that city costs **[5 Coins (★)](../economy/premium.md)**. Since version 0.17 the
    handshake evaluates the click, not the arrival.
 4. **Binding**: The deal attaches to the **first trip you dispatch to
    that city after the handshake** — a trip already rolling does not get

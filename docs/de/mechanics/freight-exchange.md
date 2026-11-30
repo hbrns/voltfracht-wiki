@@ -15,14 +15,14 @@ Frachttyp, Abfahrt, Ziel, Entfernung und finanzielle Erträge.
   "Wegschnappen" von Aufträgen durch andere verhindert wird.
 * **Anfängerauszahlungsbonus**: Neue Unternehmen erhalten einen +10 %-Bonus
   auf die Basissätze für ihre ersten 7 Tage.
-* **PRO-Mitgliedervorteile**: Aktive PRO-Abonnenten erhalten einen
+* **PRO-Mitgliedervorteile**: Aktive [PRO](../economy/premium.md)-Abonnenten erhalten einen
   +25 %-Punktebonus für abgeschlossene Fahrten.
 * **Verfügbarkeitsanzeige**: Der Balken am unteren Rand eines Auftrags zeigt,
   wie lange dieser noch verfügbar bleibt; Preis, Coins und Boni stehen rechts.
   Ein 7,5-t-Auftrag bleibt 4–8 Spielstunden (12–24 Minuten echt), schwerere
   8–16 Spielstunden (24–48 Minuten echt); der Pool erneuert sich etwa alle
   halbe Stunde.
-* **Aktionswaren**: Event-Fracht (z. B. Halloween-Kürbisse) ist während der
+* **Aktionswaren**: Event-Fracht (z. B. [Halloween-Kürbisse](../vehicles/special-events.md)) ist während der
   laufenden Aktion ohne Freischaltung fahrbar.
 * **Auftragspool**: Der serverseitige Pool umfasst 3'500 Aufträge (zuvor
   3'000), damit auch kleinere Speditionen genug Auswahl haben.
@@ -38,7 +38,7 @@ Frachttyp, Abfahrt, Ziel, Entfernung und finanzielle Erträge.
 Sichtbare Aufträge in deiner Frachtenbörse werden durch drei unabhängige
 Filterkriterien gesteuert:
 
-1. **Nutzlastkapazität**: Die Tonnageklasse deines LKWs muss zum Auftrag passen.
+1. **Nutzlastkapazität**: Die [Tonnageklasse](../vehicles/trucks.md) deines LKWs muss zum Auftrag passen.
 2. **Frachtgruppenlizenz**: Du musst über die Lizenz für den Frachttyp verfügen.
 3. **Länderzugriff**: Sowohl Start als auch Ziel müssen in freigeschalteten
    Nationen liegen.

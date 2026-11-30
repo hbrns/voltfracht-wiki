@@ -7,7 +7,7 @@ entlang der Route interagieren.
 
 ---
 
-## 1. Autonomes Routenplanung & OSRM
+## 1. Autonomes Routenplanung & [OSRM](../getting-started/real-world-data.md)
 
 VoltFracht nutzt einen selbstgehosteten Open-Source-Routing-Server (OSRM),
 um reale LKW-Pfade über 31 europäische Nationen zu berechnen.
@@ -29,7 +29,7 @@ drei Kerneinflussfaktoren berechnet:
 
 | Faktor | Primärer Antrieb | Auswirkung im Spiel |
 | :--- | :--- | :--- |
-| **Nutzlastgewicht** | Tonnageklasse (7,5 t–44 t) | Schwere Fracht erhöht den Energieverbrauch pro Kilometer. |
+| **Nutzlastgewicht** | [Tonnageklasse](../vehicles/trucks.md) (7,5 t–44 t) | Schwere Fracht erhöht den Energieverbrauch pro Kilometer. |
 | **SRTM-Topografie** | Bergpass-Höhendaten | Bergauffahrten entleeren die Batterie schnell; Bergabfahrten ermöglichen Energierückgewinnung. |
 | **Wetterzyklus** | Tägliche Temperaturschwankungen | Extreme Kälte oder Hitze erhöhen den Batterie-Innenwiderstand und den HVAC-Stromverbrauch. |
 

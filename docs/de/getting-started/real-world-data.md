@@ -68,7 +68,7 @@ welche reale Großhandels-Spotmarktpreise widerspiegeln.
   Ad-hoc-Schnellladetarifen (ca. 0,70–0,89 €/kWh).
 * **Preisanzeige**: Der aktuelle Tagespreis pro Land ist im Spiel sichtbar.
   Seit Web-Client 0.18.413 steht der Preis direkt an der angetippten Ladesäule
-  auf der Karte; mit PRO wird der Normalpreis daneben durchgestrichen angezeigt.
+  auf der Karte; mit [PRO](../economy/premium.md) wird der Normalpreis daneben durchgestrichen angezeigt.
 
 ---
 
@@ -103,7 +103,7 @@ Thermomanagement direkt.
   verfügbare Reichweite pro Ladung verringert wird. Hohe Sommertemperaturen
   erfordern aktive Kühlung, was ähnlich den Stromverbrauch erhöht.
 * **Saisonale Events**: Besondere saisonale Events (wie Winterlogistik oder
-  Herbst-Halloween-Fracht-Herausforderungen) stimmen mit den Wetterbedingungen
+  Herbst-[Halloween](../vehicles/special-events.md)-Fracht-Herausforderungen) stimmen mit den Wetterbedingungen
   überein und testen die Flotteneffizienz unter verschiedenen
   Umgebungsbedingungen.
 
@@ -117,7 +117,7 @@ Thermomanagement direkt.
 * **HERE-Verkehrsfeeds**: Live-Verkehrsfluss und aktive Baustellen passen die
   Geschwindigkeitsprofile in Echtzeit an. Staus verlangsamen den Transit und
   beeinflussen Lieferfristen und den Durchsatz täglicher
-  Syndikat-Herausforderungen.
+  [Syndikat-Herausforderungen](../syndicates/challenges.md).
 
 ---
 

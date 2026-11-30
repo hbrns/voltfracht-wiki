@@ -1,90 +1,7 @@
-# Release-Protokoll & Entwickler-Roadmap
+# Release-Protokoll
 
-Verfolge die Versionsverlaufshistorie, wichtige Feature-Updates und
-zukünftige Entwicklungspläne für VoltFracht, die europäische
-Elektro-Logistik-Simulation.
-
----
-
-## 🚀 Entwickler-Roadmap
-
-Solo-Entwickler Sebastian Giove entwickelt VoltFracht aktiv in enger
-Zusammenarbeit mit der Spieler-Community. Hier ist die aktuelle Feature-Roadmap:
-
-### Version 0.19 – Fahrer- & Personalverwaltung (live seit 14. November 2026)
-
-* **Personalsystem (Personal & Fahrer)**: Einführung eines dedizierten
-  Personalverwaltungsbereichs, in dem Disponenten E-LKW-Fahrer einstellen,
-  ausbilden und verwalten — Details siehe [Fahrer & Ausbildung](../fleet/drivers.md).
-* **Fahrerqualifikation**: Ausbildung von Fahrern in spezialisierten
-  Fahrzeugklassen, energieeffizienten Fahrtechniken und dem Umgang mit
-  Gefahrgut.
-* **Erfahrungsstufen**: Fahrerfahrungsstufen beeinflussen die
-  Batterieeffizienz der Fahrzeuge, die Umdrehzeiten und die Auftragsboni.
-* **Flottenübersicht-Vorschau (*Meine Flotte*)**: Alle LKW auf einen Blick —
-  Status (bereit, unterwegs, lädt, belädt), Akkustand, Standort, Ziel und
-  Routenfortschritt. Antippen öffnet die Details mit Route, Ladeplanung und
-  Verbrauch. Mit PRO wird der Ist-Verbrauch als gleitender Schnitt der letzten
-  Fahrten angezeigt (die letzten paar hundert Kilometer zählen am meisten);
-  PRO+ zeigt zusätzlich die Abweichung vom Werkswert des Modells (gültig bei
-  halber Ladung, 70 km/h, 15 °C) — grün darunter, rot darüber. Gebrauchte LKW
-  zeigen anfangs noch den Verbrauch des Vorbesitzers und nähern sich nach rund
-  1'000 eigenen Kilometern fast ganz dem eigenen Wert an. Eigene LKW-Namen
-  erlauben Buchstaben, Zahlen und Satzzeichen (keine Symbole oder Emoji); die
-  Nummer davor (z. B. #3) bleibt stehen und ist die eindeutige Kennung — auch
-  in der Abrechnung.
-* **Status (14. November 2026)**: 0.19 ist live — zuerst im Web, iOS und
-  Android folgten in den nächsten Stunden/Tagen nach der Store-Freigabe.
-  Release plattformgleich, damit niemand einen Vor- oder Nachteil hat.
-  **Neu mit 0.19 — PRO+ (14,99 €/Monat):** Tourkette (ein LKW nimmt bis zu
-  drei Aufträge in Reihe an, Leerfahrten werden mitgeplant), Turbo-Booster
-  (doppelte Ladegeschwindigkeit), Abweichung vom Datenblatt in der Statistik,
-  zwei Ausbildungsplätze statt einem. **PRO (4,99 €/Monat):** Strom für
-  0,15 €/kWh, 10-faches Be- und Entladen, +25 % Coins auf jeden Auftrag, ein
-  Ausbildungsplatz, Ist-Verbrauch je LKW in den Finanzen. **Booster-Preise
-  richten sich nach der Depotgröße:** Grundpreis ÷ 8 × Stellplätze, auf
-  25 Coins gerundet (z. B. 175 Coins bei 3 Plätzen, 750 bei 12); ein Booster
-  wirkt 24 h auf die ganze Flotte; Gratis-Laden kostet bei 3 Plätzen 25 statt
-  99 Coins; je Booster gibt es 5 Probekäufe zum normalen Coin-Preis ohne Abo.
-  Fahrer ausbilden könnt ihr ab Depot-Level 2.
-
-### Version 0.20 – Mehrfach-Depot-Flottenausbau (Web-Release 18. November 2026)
-
-* **Regionale Depots**: Erweiterung deines Logistikunternehmens über dein
-  Heimatdepot hinaus durch den Erwerb sekundärer Unternehmensdepots in
-  großen europäischen Städten.
-* **Flottenkapazitätslimit**: Aktive dispatchbare LKWs bleiben auf 12
-  Fahrzeuge pro Depot begrenzt, um strategische Dispatching-Tiefe ohne
-  Mikromanagement-Overhead zu erhalten.
-* **Verlagerungsstrategie**: Sekundäre Depots ermöglichen regionale
-  Flottenpositionierung, was teure Leerfahrten (*Leerfahrten*) deutlich
-  reduziert.
-* **Status (21. November 2026)**: 0.20 wurde am 18. November im Web
-  veröffentlicht — mit Syndikats-Chat (zunächst nur Browser), neuer AGB &
-  Datenschutzerklärung, Server-Optimierungen (Routen-Zwischenspeicher, keine
-  doppelte Routenplanung) und einer pauschalen Entschädigung von +999
-  Auftrags-Coins für liegen gebliebene Deals. Store-Release 0.20.106 am
-  20. November (Google Play & App Store; bekannter Bug: Tastatur überdeckt
-  das Eingabefeld — Fix in 0.20.111), Chat auf allen Plattformen mit 0.20.111
-  am 21. November. Der Mehrfach-Depot-Ausbau ist angekündigt (*Aussendepots*:
-  eigene Ladesäulen und Werkstatt mit LKW-Verschleiß) und weiter in Entwicklung.
-
-### Zukünftige Module – Schwertransport & Anpassung
-
-* **Schwertransport (*Schwerlast*)**: Spezialisierte Mehrachs-Schwertransport-
-  E-LKWs, Sondergenehmigungen für Übermaßladung und benutzerdefinierte
-  Routenfreigaben.
-* **Ranglisten-Titel & Abzeichen**: Verdiene benutzerdefinierte
-  Disponenten-Titel, Präfixe und Abzeichen, die in internationalen Ranglisten
-  basierend auf Unternehmensmeilensteinen angezeigt werden.
-* **Kurzstrecken-Neuabgleich**: Laufende wirtschaftliche Anpassungen zur
-  Verfeinerung der Rentabilitätsverhältnisse zwischen kurzen regionalen
-  Fahrten und langen grenzüberschreitenden Transporten.
-* **PRO-Abo-Vorteile**: 2 zusätzliche Plätze in der Auftrags-Warteschlange und
-  20 % Rabatt auf alle Boosts für PRO-Abonnenten.
-* **Test-Community**: Eine eigene Testumgebung, in der ausgewählte Spieler
-  neue Funktionen vor dem Release testen, Fehler mit Screenshots melden,
-  Testaufgaben ausprobieren und direkt Feedback geben.
+Verfolge die Versionsverlaufshistorie und wichtige Feature-Updates für
+VoltFracht, die europäische Elektro-Logistik-Simulation.
 
 ---
 
@@ -147,7 +64,7 @@ wegoptimiert, sondern auf mehrere Prozesse verteilt.
   Abweichung vom Datenblatt je LKW in der Statistik
 * **PRO (4,99 €/Monat):** Strom für 0,15 €/kWh, 10-faches Be- und Entladen,
   +25 % Coins auf jeden Auftrag, Ist-Verbrauch je LKW in den Finanzen
-* **Booster-Preise nach Depotgröße** (siehe Roadmap oben)
+* **Booster-Preise nach Depotgröße**
 * **Release:** plattformgleich nach Store-Review — Web am 14. November, Apps
   folgten in den nächsten Stunden/Tagen
 

@@ -4,7 +4,7 @@ Welcome to **VoltFracht**, an electric freight dispatching and logistics
 management simulation developed by solo indie developer **Sebastian Giove**.
 In VoltFracht, you act as the company dispatcher (*Disponent*). You choose the
 freight, select route strategies, and manage fleet expansion across Europe while
-your autonomous e-trucks handle the driving and charging navigation.
+your autonomous e-trucks handle the driving and [charging](../mechanics/routing-charging.md) navigation.
 
 ---
 
@@ -16,9 +16,9 @@ mobile devices:
 *   **Web Browser**: Play directly at
     [voltfracht.sgio.app](https://voltfracht.sgio.app/) with no installation
     required. The web client receives instant game updates first.
-*   **iOS / iPadOS**: Available on the Apple App Store for iPhone and iPad
-   (requires iOS 15.0 or later).
-*   **Android**: Available on the Google Play Store.
+*   **iOS / iPadOS**: Available on the [Apple App Store](https://apps.apple.com/app/id6795641452)
+   for iPhone and iPad (requires iOS 15.0 or later).
+*   **Android**: Available on the [Google Play Store](https://play.google.com/store/apps/details?id=com.voltfracht.app).
 *   **Account Synchronization**: A single account (Google, Apple, or email
     login) syncs your fleet, capital, and progress seamlessly across browser
     and mobile apps. You can also start instantly as a guest without creating an
@@ -28,8 +28,11 @@ mobile devices:
     expires, access is gone and cannot be recovered. Back it up in one minute
     via **Settings → "Guest Account"** (link an email).
 *   **Monetisation & Privacy**: VoltFracht is completely free-to-play. Progress
-    is non-compulsory; optional coin packs and a PRO subscription (€4.99/month)
-    are available. The game collects no personal user data from mobile clients.
+    is non-compulsory; optional coin packs and the subscriptions
+    **PRO (€4.99/month)** and **PRO+ (€14.99/month, since 0.19)** are available —
+    details see [Premium, Coins & Boosters](../economy/premium.md) and the
+    [Release Log](../references/changelog.md). The game collects no personal
+    user data from mobile clients.
 
 ---
 
@@ -92,7 +95,7 @@ automatically added to delivery payouts and itemized in your financial logs.
 *   **Country Unlocks**: Unlocking neighbouring countries costs coins — each
     further country costs more. Only then do orders from and to that country
     appear in the exchange, and you can move your depot there.
-*   **Tonnage Unlocks**: Higher tonnage classes allow heavier orders and
+*   **[Tonnage Unlocks](../vehicles/trucks.md)**: Higher tonnage classes allow heavier orders and
     bigger trucks in the shop. The unlock is permanent and paid in coins —
     you still have to buy a truck of that class afterwards.
 
@@ -135,7 +138,7 @@ physics and real-time European infrastructure.
 
 | Data Layer | Primary Source | In-Game Simulation Effect |
 | :--- | :--- | :--- |
-| **Charging Network** | **OpenChargeMap** | Maps 12'481+ charging locations and 58'598+ individual charge points across 103 cities in 31 countries. |
+| **Charging Network** | **[OpenChargeMap](../getting-started/real-world-data.md)** | Maps 12'481+ charging locations and 58'598+ individual charge points across 103 cities in 31 countries. |
 | **Electricity Spot Prices** | **ENTSO-E** | Dynamic, daily country-specific spot prices that dictate charging cost per kWh. |
 | **Road Routing** | **OSRM Server** | Self-hosted Open Source Routing Machine for accurate European road network distances. |
 | **Traffic & Congestion** | **HERE Traffic** | Live European traffic feeds and roadwork delays affecting transit times. |

@@ -14,7 +14,7 @@ type, departure, destination, distance, and financial yields.
   only from your own exchange view, preventing order sniping by others.
 * **Beginner Payout Boost**: New companies receive a +10% bonus on base rates
   for their first 7 days.
-* **PRO Member Advantages**: Active PRO subscribers earn a +25% score bonus on
+* **PRO Member Advantages**: Active [PRO](../economy/premium.md) subscribers earn a +25% score bonus on
   completed runs.
 * **Availability Timer**: The bar at the bottom of an order shows how long it
   stays available; price, coins and bonuses are listed on the right. A 7.5 t
@@ -26,7 +26,7 @@ type, departure, destination, distance, and financial yields.
   **Tasks → Syndicate** tab (all 20 stages with unlock hints) — no need to
   search the exchange. Details see
   [Syndicates & Weekly Challenges](../syndicates/challenges.md).
-* **Seasonal Event Cargo**: Event cargo (e.g. Halloween pumpkins) can be
+* **Seasonal Event Cargo**: Event cargo (e.g. [Halloween pumpkins](../vehicles/special-events.md)) can be
   hauled without a license while the event is running.
 
 ---
@@ -36,7 +36,7 @@ type, departure, destination, distance, and financial yields.
 Visible orders on your freight exchange are governed by three independent
 filter criteria:
 
-1. **Tonnage Capacity**: Your truck's payload class must match the job.
+1. **Tonnage Capacity**: Your truck's [payload class](../vehicles/trucks.md) must match the job.
 2. **Cargo Group License**: You must possess the license for the cargo type.
 3. **Country Access**: Both origin and destination must be in unlocked
    nations.

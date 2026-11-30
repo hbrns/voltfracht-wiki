@@ -15,8 +15,8 @@ echten Geldwert:
 * **Keine Auszahlung in Echtgeld**: Virtuelle Euros und Coins können nicht in
   Bargeld umgewandelt, erstattet oder gegen reale Währung, gesetzliche
   Zahlungsmittel oder physische Güter eingetauscht werden.
-* **Digitale Inhalte**: Optionale Käufe (wie z. B. VoltFracht PRO oder
-  Coin-Pakete) gewähren sofortige digitale Nutzungsrechte. Gemäß Absatz 3 der
+* **Digitale Inhalte**: Optionale Käufe (wie z. B. VoltFracht [PRO](premium.md) oder
+  [Coin-Pakete](premium.md)) gewähren sofortige digitale Nutzungsrechte. Gemäß Absatz 3 der
   AGB (§ 356(5) BGB) beginnt die Leistung sofort mit dem Kauf und es besteht
   kein Widerrufs- oder Rückgaberecht.
 
@@ -29,12 +29,12 @@ Damit alle gleich fair spielen können:
 * **Kein Geldtausch**: Coins (★) können nicht in Euro (€) umgewandelt werden.
   So kann niemand sich Plätze in den Ranglisten kaufen.
   Regel seit 30. September 2026.
-* **Depot-Limit**: Depotplätze ab Level 9 können nicht mehr mit Coins gekauft
+* **Depot-Limit**: [Depotplätze](../fleet/depot-hall.md) ab Level 9 können nicht mehr mit Coins gekauft
   werden. Sie müssen mit echten Frachteinnahmen (€) bezahlt werden.
   Regel seit 30. September 2026.
 * **Mindestvergütung**: Eine eingebaute Mindestvergütung hilft neuen und
   kleinen Spielern, effizienter an ihr Ziel zu kommen (eingeführt am
-  12. November 2026).
+  12\. November 2026).
 
 **Warum?** Damals konnten Spieler mit Coins Ranglistenplätze kaufen.
 Alle Buchungen wurden geprüft (79'000+ Transaktionen). Die Coin-Berechnungen
@@ -42,7 +42,7 @@ waren immer korrekt, nur der Tauschweg wurde entfernt.
 
 ---
 
-## 3. Regeln für den Gebrauchtwagenmarkt
+## 3. Regeln für den [Gebrauchtwagenmarkt](../fleet/marketplace.md)
 
 Damit niemand Geld zwischen Konten hin- und herschieben kann, gibt es
 Schutzregeln auf dem Gebrauchtwagenmarkt (seit 26. September 2026):

@@ -8,7 +8,7 @@ affect vehicle battery efficiency, turnaround times, and contract bonuses.
 
 ## 1. Requirements & Hiring
 
-* **Depot level 2** is required to add drivers (fourth parking slot).
+* [**Depot level 2**](depot-hall.md) is required to add drivers (fourth parking slot).
 * The **first driver is free**; each additional driver costs 25 % more than the
   previous one: €25,000 for the second, €31,300 for the third, €39,100 for the
   fourth.
@@ -40,8 +40,8 @@ affect vehicle battery efficiency, turnaround times, and contract bonuses.
 
 * Training points can be earned on training slots:
   * 1 slot without a subscription
-  * 2 slots with PRO
-  * 3 slots with PRO+
+  * 2 slots with [PRO](../economy/premium.md)
+  * 3 slots with [PRO+](../economy/premium.md)
 * Each expansion level of the training centre adds another slot and reduces
   learning time.
 * **Level 2** costs €5 million and 6 hours of construction time.
@@ -76,6 +76,6 @@ regardless of which rank shows on the name tag.
 
 All trucks at a glance — status (ready, en route, charging, loading), battery
 level, location, destination, and route progress. Tapping opens the details with
-route, charging plan, and consumption. See the
-[developer roadmap](../references/changelog.md) for PRO/PRO+ details on actual
-consumption.
+route, [charging plan](../mechanics/routing-charging.md), and consumption. See the
+[Premium, Coins & Booster](../economy/premium.md) for PRO/PRO+ details on
+actual consumption.

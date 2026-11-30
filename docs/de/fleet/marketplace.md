@@ -18,7 +18,7 @@ Flottenstellplatz-Regeln:
   können Spieler neue Modelle aus dem Showroom kaufen oder Sofortverkauf nutzen,
   können aber keine Fahrzeuge von anderen Spielern listen oder kaufen.
 * **Stellplatz-Freigabe beim Listenvorgang**: Sobald ein Fahrzeug auf dem
-  Marktplatz gelistet wird, wird dessen aktiver Depot-Stellplatz sofort
+  Marktplatz gelistet wird, wird dessen aktiver [Depot-Stellplatz](depot-hall.md) sofort
   freigegeben. Dies ermöglicht es Unternehmen, Ersatz-LKWs zu kaufen oder zu
   aktivieren, ohne auf den Verkauf des gelisteten Fahrzeugs warten zu müssen.
 * **Direkter Kauf in die Halle**: Käufer können gebrauchte Fahrzeuge direkt
@@ -30,7 +30,7 @@ Flottenstellplatz-Regeln:
   aktiven Depot-Stellplätze voll sind, bleibt die direkte Rückgabe des LKWs
   ins aktive Depot bis zur Kapazitätsfreigabe deaktiviert.
 * **Sichtbarkeit & Provision**: Angebote laufen 7 Tage und sind entweder für
-  alle oder nur für dein Syndikat sichtbar; das Spiel behält eine 5% Provision
+  alle oder nur für dein [Syndikat](../syndicates/challenges.md) sichtbar; das Spiel behält eine 5% Provision
   vom Erlös ein.
 * **Nur aus der Halle inserieren**: Nur in der Halle eingelagerte LKW können
   auf dem Gebrauchtmarkt inseriert werden.

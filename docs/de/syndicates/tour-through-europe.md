@@ -1,7 +1,7 @@
 # Tour durch Europa
 
 Die **Tour durch Europa** (*Tour durch Europa*) ist ein tägliches
-kooperatives Syndikat-Event, das mit Version 0.18 eingeführt wurde. Es
+kooperatives [Syndikat-Event](challenges.md), das mit Version 0.18 eingeführt wurde. Es
 vereint bis zu 10 Mitgliederunternehmen in einem Bündnis, um eine
 20-Etappen-Logistikexpedition über europäische Städte jeden Tag abzuschließen.
 
@@ -42,7 +42,7 @@ und bietet Echtzeit-Visuelle Verfolgung der Syndikatoperationen:
 
 * **Live-Fahrzeugsymbole**: Mitglieder können andere Syndikat-LKWs während
   ihrer aktiven Tourrouten in Echtzeit auf der Karte fahren sehen.
-* **Fahrertags & Routen**: Zeigt Unternehmensnamen und aktive Routenvektoren
+* **[Fahrertags & Routen](../fleet/drivers.md)**: Zeigt Unternehmensnamen und aktive Routenvektoren
   direkt auf der Karte während der Ausführung an.
 
 ---

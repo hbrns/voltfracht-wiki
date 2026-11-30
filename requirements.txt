@@ -1,1 +1,6 @@
+# Intentionally unpinned: pip always resolves these to the latest releases.
+# Install with `pip install -U -r requirements.txt` so existing virtualenvs upgrade too.
 zensical
+# Browser driver for the test suite (tests/test_browser.py). The browser binary
+# is a separate one-time step:  .venv/bin/playwright install chromium
+playwright

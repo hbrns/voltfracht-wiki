@@ -36,7 +36,7 @@ Um die Wettbewerbsintegrität in den Ranglisten zu wahren:
 Für vollständige wirtschaftliche und Anti-Cheat-Richtlinien siehe
 [Wirtschaft & Fair-Play-Richtlinien](../economy/fair-play.md).
 
-* **Booster**: Ein Booster gilt 24 Stunden für die **gesamte Flotte**, nicht
+* **[Booster](../economy/premium.md)**: Ein Booster gilt 24 Stunden für die **gesamte Flotte**, nicht
   nur für einzelne Stellplätze. Der Preis richtet sich nach der Anzahl der
   Stellplätze zum Zeitpunkt des Kaufs (Basispreis ÷ 8 × Stellplätze, auf
   25 Coins gerundet) — es wird nicht nachberechnet.
@@ -80,6 +80,6 @@ folgt einfachen Regeln:
    werden zu können.
 2. **Reaktivierung**: Um einen LKW aus der Halle zurück in den Dienst zu
    übernehmen, muss mindestens ein aktiver Depot-Stellplatz frei sein.
-3. **Marktplatzhandel**: In der Halle eingelagerte Fahrzeuge können auch
+3. **[Marktplatzhandel](marketplace.md)**: In der Halle eingelagerte Fahrzeuge können auch
    direkt auf dem Gebrauchtwagenmarkt gelistet werden, wenn die
    Kontoanforderungen erfüllt sind.

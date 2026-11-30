@@ -16,8 +16,8 @@ legal status of all in-game assets and financial balances:
 * **No Real-World Payouts**: Virtual Euros and Coins cannot be cashed out,
   refunded, or exchanged for real-world currency, legal tender, or physical
   goods.
-* **Digital Content Terms**: Optional purchases (such as VoltFracht PRO or
-  Coin packages) grant immediate digital usage rights. Per Section 3 of the
+* **Digital Content Terms**: Optional purchases (such as VoltFracht [PRO](premium.md) or
+  [Coin packages](premium.md)) grant immediate digital usage rights. Per Section 3 of the
   TOS (§ 356(5) BGB), performance begins immediately upon purchase and holds
   no right of withdrawal or cash conversion.
 
@@ -30,7 +30,7 @@ To maintain competitive integrity across international leaderboards:
 * **No Currency Conversion**: In-game Coins (★) cannot be converted into
   virtual Euro (€) cash balance. Implemented 30 September 2026 to prevent
   pay-to-win ranking exploitation.
-* **Depot Upgrade Cap**: Upgrading depot capacity via Coins is capped at
+* **Depot Upgrade Cap**: Upgrading [depot capacity](../fleet/depot-hall.md) via Coins is capped at
   Depot Level 8. Depot slots from Level 9 onwards must be funded through
   earned freight revenue to prevent pay-to-win advantages on public
   rankings. Implemented 30 September 2026.
@@ -45,7 +45,7 @@ calculations were always correct; only the conversion pathway was removed.
 
 ---
 
-## 3. Used Truck Marketplace Anti-Abuse Rules
+## 3. [Used Truck Marketplace](../fleet/marketplace.md) Anti-Abuse Rules
 
 To stop artificial money transfers between secondary accounts, trading on
 the used truck marketplace is restricted by automated safeguards

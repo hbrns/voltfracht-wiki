@@ -1,0 +1,87 @@
+{#-
+  This file was automatically generated - do not edit
+-#}
+{#- Suppress prev/next footer links that cross into the other language tree
+    (the sidebar nav is filtered to one language by overrides/partials/nav.html,
+    so the pager must not jump de -> en at the boundary). Links to the language-
+    neutral root are kept. Filter-only Jinja (sandboxed env, namespace for
+    loop-scoped sets). -#}
+{% set purl = page.url or '' %}
+{% set curns = namespace(cur='') %}
+{% for alt in config.extra.alternate %}
+  {% set seg = alt.lang ~ '/' %}
+  {% if seg ~ (purl | replace(seg, '')) == purl %}
+    {% set curns.cur = alt.lang %}
+  {% endif %}
+{% endfor %}
+{% set pns = namespace(prev=page.previous_page, next=page.next_page) %}
+{% if curns.cur %}
+  {% for alt in config.extra.alternate %}
+    {% set seg = alt.lang ~ '/' %}
+    {% if seg != curns.cur ~ '/' %}
+      {% set pu = pns.prev.url | d('') if pns.prev else '' %}
+      {% set nu = pns.next.url | d('') if pns.next else '' %}
+      {% if pu and seg ~ (pu | replace(seg, '')) == pu %}
+        {% set pns.prev = none %}
+      {% endif %}
+      {% if nu and seg ~ (nu | replace(seg, '')) == nu %}
+        {% set pns.next = none %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+{% set prev_page = pns.prev %}
+{% set next_page = pns.next %}
+<footer class="md-footer">
+  {% if "navigation.footer" in features %}
+    {% if prev_page or next_page %}
+      {% if page.meta and page.meta.hide %}
+        {% set hidden = "hidden" if "footer" in page.meta.hide %}
+      {% endif %}
+      <nav class="md-footer__inner md-grid" aria-label="{{ lang.t('footer') }}" {{ hidden }}>
+        {% if prev_page %}
+          {% set direction = lang.t("footer.previous") %}
+          <a href="{{ prev_page.url | url }}" class="md-footer__link md-footer__link--prev" aria-label="{{ direction }}: {{ prev_page.title | e }}">
+            <div class="md-footer__button md-icon">
+              {% set icon = config.theme.icon.previous or "material/arrow-left" %}
+              {% include ".icons/" ~ icon ~ ".svg" %}
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                {{ direction }}
+              </span>
+              <div class="md-ellipsis">
+                {{ prev_page.title }}
+              </div>
+            </div>
+          </a>
+        {% endif %}
+        {% if next_page %}
+          {% set direction = lang.t("footer.next") %}
+          <a href="{{ next_page.url | url }}" class="md-footer__link md-footer__link--next" aria-label="{{ direction }}: {{ next_page.title | e }}">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                {{ direction }}
+              </span>
+              <div class="md-ellipsis">
+                {{ next_page.title }}
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              {% set icon = config.theme.icon.next or "material/arrow-right" %}
+              {% include ".icons/" ~ icon ~ ".svg" %}
+            </div>
+          </a>
+        {% endif %}
+      </nav>
+    {% endif %}
+  {% endif %}
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      {% include "partials/copyright.html" %}
+      {% if config.extra.social %}
+        {% include "partials/social.html" %}
+      {% endif %}
+    </div>
+  </div>
+</footer>

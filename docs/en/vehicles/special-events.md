@@ -6,22 +6,6 @@ unique cargo types, exclusive trucks, and competitive leaderboards.
 
 ---
 
-## Halloween Special Event
-
-**Duration**: 03 October 2026 - 31 October 2026
-
-The Halloween Special is a seasonal event featuring unique cargo and limited
-edition vehicles with special bonuses.
-
-### Pumpkin Cargo
-
-* **Availability**: Only available as 7.5 t and 18 t orders
-* **Payout Rule**: 40 t trucks can deliver pumpkin cargo but receive the
-  same 18 t payout as smaller vehicles (no size advantage)
-* **Leaderboard**: Dedicated weekly rankings with rewards for all participants
-
----
-
 ## Christmas Action 2026
 
 **Duration**: until 26 December 2026, 23:59
@@ -43,48 +27,64 @@ trucks of the Frost series, and a leaderboard.
 ### Rewards & Leaderboard
 
 * Rewards reach rank 100 (at Halloween only the top 10 received rewards).
-* Fair play: no buying of ranks — during the Halloween event 6 of the top 10
+* [Fair play](../economy/fair-play.md): no buying of ranks — during the Halloween event 6 of the top 10
   had spent nothing, and all 614 participants received rewards.
+
+---
+
+## Halloween Special Event 2026
+
+**Duration**: 03 October 2026 - 31 October 2026 (event closed)
+
+The Halloween Special is a seasonal event featuring unique cargo and limited
+edition vehicles with special bonuses.
+
+### Pumpkin Cargo
+
+* **Availability**: Only available as 7.5 t and 18 t orders
+* **Payout Rule**: 40 t trucks can deliver pumpkin cargo but receive the
+  same 18 t payout as smaller vehicles (no size advantage)
+* **Leaderboard**: Dedicated weekly rankings with rewards for all participants
 
 ### Spectre 7.5 t 2026
 
-**Availability**: 03 October 2026 - 31 October 2026
+**Availability**: 03 October 2026 - 31 October 2026 (event closed)
 
 The Spectre 7.5 t 2026 is an exclusive Halloween-themed light distribution
 truck available only during the seasonal event.
 
 * **Class**: Light Distribution
-* **Purchase Price**: 2'599 Coins (★)
+* **Purchase Price**: 2'599 [Coins (★)](../economy/premium.md)
 * **Market Value**: €150'000
 * **Energy Usage**: 61 kWh/100 km
 * **Battery Capacity**: 205 kWh
 * **Max Charging Power**: 180 kW
 * **Range**: 336 km
 * **Special Bonus**: Double points for pumpkin cargo
-* **Purchase Method**: Available for Coins (★) only, once per account
+* **Purchase Method**: Available for [Coins (★)](../economy/premium.md) only, once per account
 * **Post-Event**: After the event concludes, can only be obtained through the
-  Used Truck Marketplace from other players
+  [Used Truck Marketplace](../fleet/marketplace.md) from other players
 
 ---
 
 ### Spectre 18 t 2026
 
-**Availability**: 03 October 2026 - 31 October 2026
+**Availability**: 03 October 2026 - 31 October 2026 (event closed)
 
 The Spectre 18 t 2026 is an exclusive Halloween-themed medium haul truck
 available only during the seasonal event.
 
 * **Class**: Medium Haul
-* **Purchase Price**: 5'999 Coins (★)
+* **Purchase Price**: 5'999 [Coins (★)](../economy/premium.md)
 * **Market Value**: €250'000
 * **Energy Usage**: 104 kWh/100 km
 * **Battery Capacity**: 500 kWh
 * **Max Charging Power**: 250 kW
 * **Range**: 481 km
 * **Special Bonus**: Double points for pumpkin cargo
-* **Purchase Method**: Available for Coins (★) only, once per account
+* **Purchase Method**: Available for [Coins (★)](../economy/premium.md) only, once per account
 * **Post-Event**: After the event concludes, can only be obtained through the
-  Used Truck Marketplace from other players
+  [Used Truck Marketplace](../fleet/marketplace.md) from other players
 
 ---
 
@@ -97,7 +97,7 @@ The Early Bird 7S is a prestigious collector e-truck available only during
 a special launch window with Version 0.15.
 
 * **Class**: Light Distribution
-* **Purchase Price**: 2'500 Coins (★)
+* **Purchase Price**: 2'500 [Coins (★)](../economy/premium.md)
 * **Market Value**: €150'000
 * **Energy Usage**: 60 kWh/100 km
 * **Battery Capacity**: 210 kWh
@@ -106,7 +106,7 @@ a special launch window with Version 0.15.
 
 This limited edition vehicle features unique livery and was available for
 Coins only, once per account. After the 30-day window expired, the Early Bird
-7S can only be obtained through the Used Truck Marketplace from other players.
+7S can only be obtained through the [Used Truck Marketplace](../fleet/marketplace.md) from other players.
 
 ---
 
@@ -116,6 +116,6 @@ Coins only, once per account. After the 30-day window expired, the Early Bird
 * **Monitor Announcements**: Event start dates and durations are announced
   through official channels
 * **Check Marketplace**: After events conclude, limited vehicles may appear on
-  the Used Truck Marketplace at premium prices
-* **Join Syndicates**: Participating in a syndicate enhances event rewards
+  the [Used Truck Marketplace](../fleet/marketplace.md) at premium prices
+* **[Join Syndicates](../syndicates/challenges.md)**: Participating in a syndicate enhances event rewards
   through collective achievements

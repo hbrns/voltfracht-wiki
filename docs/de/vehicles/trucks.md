@@ -3,7 +3,7 @@
 VoltFracht bietet fünf verschiedene Elektro-LKW-Klassen, die jeweils für
 spezifische Logistikrollen in europäischen Transportnetzwerken konzipiert sind.
 Alle Fahrzeuge operieren autonom, sobald sie entsandt werden. Die Routenplanung,
-Ladestopps und Lieferausführung werden automatisch abgewickelt.
+[Ladestopps](../mechanics/routing-charging.md) und Lieferausführung werden automatisch abgewickelt.
 
 ---
 
@@ -66,7 +66,7 @@ Ladestopps und Lieferausführung werden automatisch abgewickelt.
 Alle LKW-Klassen werden von denselben Kern-Leistungsvariablen beeinflusst:
 
 * **Nutzlastgewicht**: Schwere Fracht erhöht den Energieverbrauch pro km
-* **Topografie**: SRTM-Höhendaten beeinflussen den Akku-Verbrauch bei Steigungen
+* **Topografie**: [SRTM-Höhendaten](../getting-started/real-world-data.md) beeinflussen den Akku-Verbrauch bei Steigungen
   und die Energierückgewinnung bei Gefällen
 * **Wetter**: Temperaturzyklen beeinflussen die Batterieeffizienz und den
   HVAC-Stromverbrauch
@@ -80,31 +80,5 @@ Alle LKW-Klassen werden von denselben Kern-Leistungsvariablen beeinflusst:
 
 ---
 
-## Sammler- & Limitierte Fahrzeuge
-
-### Early Bird 7S
-
-siehe
-[Early Bird 7S Sammlerfahrzeug](./special-events.md#early-bird-7s-sammlerfahrzeug)
-
-* **Typ**: 30 Tage limitiertes Sammler-E-LKW (Startfenster nun abgelaufen)
-* **Wert**: €150'000 nominaler Marktwert
-* **Verfügbarkeit**: Version 0.15-Startfenster nur
-* **Kauf**: Nur gegen Coins (★), einmal pro Konto
-* **Seltenheit**: Nicht mehr im Shop erhältlich; handelbar auf dem
-  Gebrauchtwagenmarkt
-
-### Spectre Halloween-Editionen
-
-* **Spectre 7,5 t 2026**: siehe
-  [Spectre 7,5 t 2026](./special-events.md#spectre-75-t-2026)
-* **Spectre 18 t 2026**: siehe
-  [Spectre 18 t 2026](./special-events.md#spectre-18-t-2026)
-* **Typ**: Limitierte Halloween-Special-Event-Fahrzeuge
-* **Verfügbarkeit**: 03. Oktober 2026 – 31. Oktober 2026 nur
-* **Sonderbonus**: Doppelte Punkte für Kürbis-Fracht während des Events
-* **Seltenheit**: Saisonale Exklusivmodelle; nach Event nur über Marktplatz
-  erhältlich
-
-Für vollständige Details zu Sonderveranstaltungen siehe
+Limitierte Fahrzeuge:
 [Sonderveranstaltungen & Limitierte Fahrzeuge](./special-events.md).

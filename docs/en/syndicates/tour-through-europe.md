@@ -1,7 +1,7 @@
 # Tour through Europe
 
 The **Tour through Europe** (*Tour durch Europa*) is a daily cooperative 
-syndicate event introduced in Version 0.18. It unites up to 10 member 
+[syndicate event](challenges.md) introduced in Version 0.18. It unites up to 10 member 
 companies within an alliance to complete a 20-stage logistics expedition 
 across European cities each day.
 
@@ -38,7 +38,7 @@ offering real-time visual tracking of syndicate operations:
 
 * **Live Vehicle Icons**: Members can view fellow syndicate trucks driving 
   along their active tour routes in real time.
-* **Driver Tags & Routes**: Displays company names and active route vectors 
+* **[Driver Tags & Routes](../fleet/drivers.md)**: Displays company names and active route vectors 
   directly on the map during execution.
 
 ---

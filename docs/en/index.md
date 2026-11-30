@@ -7,7 +7,7 @@ management simulation.
 VoltFracht is an indie logistics strategy game developed by **Sebastian Giove**.
 In VoltFracht, you take on the role of a freight dispatcher ("Disponent")
 building and managing a zero-emission electric trucking enterprise across
-real-world European transport networks.
+[real-world European transport networks](getting-started/real-world-data.md).
 
 ---
 
@@ -24,11 +24,12 @@ and coordinating with fellow dispatchers in competitive syndicates.
 
 * **Cross-Platform Play**: Play seamlessly in any modern web browser
   ([voltfracht.sgio.app](https://voltfracht.sgio.app/)) or via native mobile
-  applications on **iOS** (App Store) and **Android** (Google Play Store) with
+  applications on **iOS** ([App Store](https://apps.apple.com/app/id6795641452)) and
+  **Android** ([Google Play Store](https://play.google.com/store/apps/details?id=com.voltfracht.app)) with
   unified account progression.
 * **Real-World Infrastructure**: Built directly on actual European geographic
   and logistics data sources—mapping over 12'000 charging locations and 58'000
-  charge points across 103 cities in 31 countries.
+  charge points across 103 [cities](references/cities.md) in 31 countries.
 * **Real-Time Logistics Factors**: Payouts and range depend on real daily spot
   electricity prices, live traffic flow, roadworks, weather cycles, and
   Shuttle Radar Topography Mission (SRTM) terrain elevation profiles.
@@ -63,10 +64,13 @@ syndicate competition:
     * [**Overview & Onboarding**](getting-started/overview.md): Choose your home
       depot, leverage starter capital, and buy your first 7.5t e-trucks.
     * [**Freight Exchange & Cargo**](mechanics/freight-exchange.md): Filter
-      orders across tonnage classes (7.5t to 44t), standard, refrigerated,
+      orders across [tonnage classes](vehicles/trucks.md) (7.5t to 44t), standard, refrigerated,
       liquid, and dangerous goods cargo.
     * [**Routing & Charging**](mechanics/routing-charging.md): Manage battery
       state-of-charge, weather impacts, and plug availability.
+    * [**Drivers & Training**](fleet/drivers.md): Hire e-truck drivers, train
+      them in vehicle classes and driving technique, and manage their
+      experience levels.
 
 === "2. Fleet, Market & Economy"
 
@@ -77,8 +81,11 @@ syndicate competition:
       rules, anti-abuse price caps (1.2x new price limit), and level
       requirements.
     * [**Economy & Fair-Play**](economy/fair-play.md): In-game currency,
-      optional PRO subscription (€4.99/mo), and strict AGB anti-bot/anti-cheat
-      rules.
+      optional PRO (€4.99/mo) and PRO+ (€14.99/mo) subscriptions, and strict
+      [AGB](references/terms.md) anti-bot/anti-cheat rules.
+    * [**Premium, Coins & Boosters**](economy/premium.md): Overview of all
+      purchase options (coin packages, PRO/PRO+, boosters) and what each
+      includes.
 
 === "3. Syndicates & Updates"
 
@@ -88,9 +95,8 @@ syndicate competition:
     * [**Tour through Europa**](syndicates/tour-through-europe.md): Daily
       20-stage cooperative syndicate event with live map tracking and tier
       rewards.
-    * [**Release Log & Roadmap**](references/changelog.md): Track release
-      updates and future features (driver training, multi-depot,
-      heavy transport).
+    * [**Release Log**](references/changelog.md): Track release updates and
+      feature news.
 
 ---
 

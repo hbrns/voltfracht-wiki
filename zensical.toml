@@ -10,19 +10,16 @@ repo_url = "https://github.com/hbrns/voltfracht-wiki"
 repo_name = "hbrns/voltfracht-wiki"
 edit_uri = "edit/main/docs/"
 
-nav = [
-   {'<img src="https://voltfracht.sgio.app/favicon-32.png" width="18" alt="Voltfracht App">' = "" },
-   {"Voltfracht (Browser)" = "https://voltfracht.sgio.app" },
-   {"Voltfracht (App Store)" = "https://apps.apple.com/app/id6795641452" },
-   {"Voltfracht (Google Play)" = "https://play.google.com/store/apps/details?id=com.voltfracht.app" },
-]
+# nav intentionally omitted: Zensical auto-generates the navigation from the
+# docs/ tree only when `nav` is undefined (an empty list would suppress it),
+# which gives every page footer/header prev-next links.
 
 # extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
 # variant = "classic"
-# custom_dir = "overrides"
+custom_dir = "overrides"
 # favicon = "https://voltfracht.sgio.app/favicon-32.png"
 language = "en"
 # language = "de"
@@ -36,7 +33,7 @@ features = [
   "content.footnote.tooltips",
   "content.tabs.link",
   "content.tooltips",
-  # "header.autohide",
+  "header.autohide",
   # "navigation.expand",
   "navigation.footer",
   "navigation.indexes",
@@ -51,7 +48,7 @@ features = [
   "navigation.top",
   "navigation.tracking",
   "search.highlight",
-  # "toc.follow",
+  "toc.follow",
   # "toc.integrate",
 ]
 
@@ -121,6 +118,11 @@ pymdownx.tasklist.custom_checkbox = true
 pymdownx.tilde = {}
 
 [project.extra]
+# Loaded in <head> before the theme bundle: strips hreflang from the head
+# alternate links so the bundle's setupAlternate does not hijack clicks into
+# the language trees (its per-prefix sitemap lookup 404s for path-based
+# alternates and falls back to the language root). Raw HTML keeps hreflang.
+polyfills = ["assets/javascripts/no-alternate-intercept.js"]
 alternate = [
   { name = "English", link = "/voltfracht-wiki/en/", lang = "en" },
   { name = "Deutsch", link = "/voltfracht-wiki/de/", lang = "de" },

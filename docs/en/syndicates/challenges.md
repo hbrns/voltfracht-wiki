@@ -74,9 +74,9 @@ operating 3 trucks each faces achievable targets relative to a full
 
 ### Truck Counting for Weekly Tasks
 
-Weekly tasks count neither depot slots nor trucks in the hall. Only the trucks
+Weekly tasks count neither [depot slots](../fleet/depot-hall.md) nor trucks in the [hall](../fleet/depot-hall.md). Only the trucks
 you can actually deploy are counted — all that are ready, driving, or charging.
-Trucks stored in the hall and trucks listed on the marketplace do not count;
+Trucks stored in the [hall](../fleet/depot-hall.md) and trucks listed on the [marketplace](../fleet/marketplace.md) do not count;
 empty slots don't either.
 
 * **Highest count of the week**: The highest count during the week counts
@@ -171,7 +171,7 @@ goals** (orders, kilometres, charged kWh):
   +15 % / +10 % / +5 %. Below €1'000 donated there is no payout. Your donation
   allowance is capped per time window.
 * **Alliance bonuses**: With alliance points from donations, the leader
-  unlocks **permanent bonuses** for tonnages, cargo groups or countries. They
+  unlocks **permanent bonuses** for [tonnages](../vehicles/trucks.md), cargo groups or countries. They
   apply to all members and are shown on top in the exchange and in the
   settlement.
 * **Treasurer limits**: The treasurer may do exactly two things — open a

@@ -1,83 +1,7 @@
-# Release Log & Developer Roadmap
+# Release Log
 
-Track the version release history, major feature updates, and future
-development plans for VoltFracht, the European electric logistics simulation.
-
----
-
-## 🚀 Developer Roadmap
-
-Solo developer Sebastian Giove actively develops VoltFracht in close
-collaboration with the player community. Below is the current feature
-roadmap:
-
-### Version 0.19 — Driver & Staff Management (live since 14 November 2026)
-
-* **Personnel System (*Personal & Fahrer*)**: Introduce a dedicated staff
-  management section where dispatchers hire, train, and manage e-truck drivers —
-  details see [Drivers & Training](../fleet/drivers.md).
-* **Driver Skill Qualification**: Train drivers across specialized vehicle
-  classes, energy-efficient driving techniques, and handling hazardous cargo.
-* **Experience Progression**: Driver experience levels will influence vehicle
-  battery efficiency, turnaround times, and contract bonuses.
-* **Fleet Overview Preview (*Meine Flotte*)**: All trucks at a glance — status
-  (ready, en route, charging, loading), battery level, location, destination,
-  and route progress. Tapping a truck opens its route, charging plan, and
-  consumption details. With PRO, actual consumption is shown as a rolling
-  average of recent trips (the last few hundred kilometres weighted most);
-  PRO+ adds the deviation from the model's factory spec (valid at half load,
-  70 km/h, 15 °C) — green below, red above. Used trucks initially display the
-  previous owner's consumption and converge to the buyer's own after roughly
-  1'000 driven kilometres. Custom truck names accept letters, numbers, and
-  punctuation (no symbols or emoji); the leading number (e.g. #3) remains the
-  unique identifier in settlements.
-* **Status (as of 14 November 2026)**: 0.19 is live — web first, iOS and
-  Android followed within the next hours/days after store approval. All
-  platforms launch simultaneously so nobody has an advantage. **New with
-  0.19 — PRO+ (14.99 €/month):** tour chain (one truck takes up to three jobs
-  in a row, empty runs included), turbo booster (double charging speed),
-  deviation from the factory spec in the statistics, two training slots
-  instead of one. **PRO (4.99 €/month):** electricity at 0.15 €/kWh, 10x
-  loading/unloading, +25 % coins on every job, actual consumption per truck in
-  the finances. **Boost prices now scale with depot size:** base price ÷ 8 ×
-  parking slots, rounded to 25 coins (e.g. 175 coins at 3 slots, 750 at 12);
-  one booster lasts 24 h for the whole fleet; free charging costs 25 instead of
-  99 coins at 3 slots; each booster comes with 5 trial purchases at the regular
-  coin price without a subscription. You can train drivers from depot level 2.
-
-### Version 0.20 — Multi-Depot Fleet Expansion (web release 18 November 2026)
-
-* **Regional Depots**: Expand your logistics enterprise beyond your home depot
-  by acquiring secondary company depots across major European cities.
-* **Fleet Cap Allocation**: Active dispatchable trucks remain capped at 12
-  vehicles per depot to maintain strategic dispatch depth without
-  micromanagement clutter.
-* **Relocation Strategy**: Secondary depots allow regional fleet staging,
-  dramatically reducing costly empty repositioning runs (*Leerfahrten*).
-* **Status (as of 21 November 2026)**: 0.20 was released on the web on
-  18 November — with syndicate chat (browser only at first), new Terms of
-  Service & privacy policy, server optimizations (route caching, no duplicate
-  route planning), and a flat +999 order-coins compensation for stranded
-  deals. Store release 0.20.106 on 20 November (Google Play & App Store; known
-  bug: keyboard covers the input field — fixed in 0.20.111), chat on all
-  platforms with 0.20.111 on 21 November. Multi-depot expansion is announced
-  (*Aussendepots*: own charging pillars and workshop with truck wear) and still
-  in development.
-
-### Future Modules — Heavy Transport & Customization
-
-* **Heavy Transport (*Schwerlast*)**: Specialized multi-axle heavy transport
-  e-trucks, oversized cargo licences, and custom route clearances.
-* **Leaderboard Titles & Badges**: Earn custom dispatcher titles, prefixes,
-  and badges displayed on international leaderboards based on company
-  milestones.
-* **Short-Haul Rebalancing**: Ongoing economic adjustments to refine contract
-  profitability ratios between short regional runs and long cross-border hauls.
-* **PRO Subscription Perks**: 2 additional order-queue slots and a 20 %
-  discount on all boosts for PRO subscribers.
-* **Test Community**: A dedicated test environment where selected players try
-  new features before release, report bugs with screenshots, complete test
-  tasks, and give direct feedback.
+Track the version release history and major feature updates for VoltFracht,
+the European electric logistics simulation.
 
 ---
 
@@ -139,7 +63,7 @@ across processes instead of being optimized away.
   the factory spec per truck in the statistics
 * **PRO (4.99 €/month):** electricity at 0.15 €/kWh, 10x loading/unloading,
   +25 % coins on every job, actual consumption per truck in the finances
-* **Boost prices scale with depot size** (see roadmap above)
+* **Boost prices scale with depot size**
 * **Release:** simultaneous across platforms after store review — web on
   14 November, apps followed within the next hours/days
 

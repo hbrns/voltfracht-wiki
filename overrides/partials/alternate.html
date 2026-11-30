@@ -1,0 +1,37 @@
+{#-
+  This file was automatically generated - do not edit
+-#}
+<div class="md-header__option">
+  <div class="md-select">
+    {% set icon = config.theme.icon.alternate or "material/translate" %}
+    <button class="md-header__button md-icon" aria-label="{{ lang.t('select.language') }}">
+      {% include ".icons/" ~ icon ~ ".svg" %}
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        {#- Page-aware links: keep the current page's path below the language
+            root (de/ <-> en/ trees are in sync) instead of always linking to
+            the language root. Filter-only (Jinja env is sandboxed, no string
+            methods); the current language is the alt.lang whose "lang/"
+            prefix matches page.url. Roots come from config, so the Docker
+            build's rewritten links keep working. -#}
+        {% set purl = page.url or '' %}
+        {% set ns = namespace(rest='') %}
+        {% for alt in config.extra.alternate %}
+          {% set seg = alt.lang ~ '/' %}
+          {% set stripped = purl | replace(seg, '') %}
+          {% if seg ~ stripped == purl %}
+            {% set ns.rest = stripped %}
+          {% endif %}
+        {% endfor %}
+        {% for alt in config.extra.alternate %}
+          <li class="md-select__item">
+            <a href="{{ (alt.link | url) ~ ns.rest }}" hreflang="{{ alt.lang }}" class="md-select__link">
+              {{ alt.name }}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</div>

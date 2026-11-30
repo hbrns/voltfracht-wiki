@@ -44,7 +44,7 @@ is an optimistic estimate.
 ## Server Incidents & Payout Errors
 
 Typical symptoms of server-side issues (e.g. an external database provider):
-payout errors, server outages, delays when dispatching trucks and with deals.
+payout errors, server outages, delays when dispatching trucks and with [deals](mechanics/deals.md).
 Such incidents are documented in the [Release Log](references/changelog.md) —
 including compensations (e.g. the compensation after the deal-bonus bug of
 27 October 2026, which appears as its own line in the finances).
