@@ -49,6 +49,13 @@ Zugang zu diesem Land **plus allen direkt angrenzenden Nachbarländern**.
     Heimatdepots sofortigen Zugang zu 10 europäischen Nationen ab Tag eins,
     ohne Coins oder Kapital für neue Grenzen ausgeben zu müssen.
 
+### Parkregeln für LKWs
+
+LKWs können nicht im „Nirgendwo" parken — ein **bekannter Standort** (Depot
+in einer Stadt oder Ladesäule) ist Voraussetzung, damit ein LKW wieder
+losgeschickt werden kann. Beim Abbruch einer Tour orientiert sich das Fahrzeug
+an der nächsten Ladesäule, die es ohnehin angefahren hätte.
+
 ---
 
 ## 3. Erste Schritte & Startkapital-Strategie

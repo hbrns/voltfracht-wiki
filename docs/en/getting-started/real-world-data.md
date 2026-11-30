@@ -43,6 +43,9 @@ by **OpenChargeMap** to populate its charging network.
   Europe or rural transit corridors where high-power heavy-vehicle charging is
   sparse, dispatchers must plan route buffers carefully or accept lower-power
   (e.g., 40 kW) charging stops.
+* **Data freshness**: Charging infrastructure and traffic data are loaded
+  **daily** (not in real time) from external sources (incl. HERE) for all of
+  Europe — real-time integration was too expensive due to API costs.
 
 ---
 
@@ -58,6 +61,15 @@ wholesale spot market rates.
   with high spot prices will incur significantly higher operational expenses.
   Strategic dispatchers factor national electricity rate differences into route
   selection and bid pricing.
+* **Calculation model**: fixed base (grid fees, taxes, station, margin) plus a
+  damped energy component based on exchange prices; hours with negative
+  exchange prices are included correctly. **Price range: 0.39 € to 0.99 € per
+  kWh** (capped at 0.99 €/kWh), aligned with real ad-hoc fast-charging tariffs
+  (approx. 0.70–0.89 €/kWh).
+* **Price display**: The current daily price per country is visible in-game.
+  Since web client 0.18.413 the price is shown directly at the tapped charging
+  station on the map; with PRO the regular price is shown struck through
+  next to it.
 
 ---
 

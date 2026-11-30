@@ -46,6 +46,13 @@ to that country **plus all directly adjacent neighboring countries**.
 > home depot grants immediate access to 10 European nations from day one without
 > spending coins or capital to unlock new borders.
 
+### Truck Parking Rules
+
+Trucks cannot park in the middle of nowhere — a **known location** (a depot in
+a city or a charging station) is required before a truck can be dispatched
+again. When a tour is cancelled, the vehicle heads for the next charging
+station it would have used anyway.
+
 ---
 
 ## 3. First Steps & Starting Capital Strategy

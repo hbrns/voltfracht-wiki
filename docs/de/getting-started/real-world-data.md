@@ -43,6 +43,9 @@ VoltFracht nutzt Echtwelt-Koordinaten und technische Spezifikationen von
   wie Osteuropa oder ländlichen Transitkorridoren, wo Hochleistungs-LKW-
   Ladestationen dünn gesät sind, müssen Disponenten Reichweitenpuffer sorgfältig
   planen oder Ladestopps mit niedrigerer Leistung (z. B. 40 kW) akzeptieren.
+* **Datenaktualität**: Ladeinfrastruktur- und Verkehrsdaten werden **täglich**
+  (nicht in Echtzeit) von externen Quellen (u. a. HERE) für ganz Europa
+  geladen — eine Echtzeit-Integration war aufgrund der API-Kosten zu teuer.
 
 ---
 
@@ -58,6 +61,14 @@ welche reale Großhandels-Spotmarktpreise widerspiegeln.
   Länder mit hohen Spotpreisen führt, verursacht deutlich höhere
   Betriebskosten. Strategische Disponenten berücksichtigen nationale
   Strompreisdifferenzen bei der Routenauswahl und Angebotspreisgestaltung.
+* **Berechnungsmodell**: fester Sockel (Netzentgelt, Steuern, Säule, Marge)
+  plus gedämpfter Energieanteil auf Basis der Börsenpreise; Stunden mit
+  negativem Börsenpreis werden korrekt einbezogen. **Preisbereich: 0,39 € bis
+  0,99 € je kWh** (Deckel bei 0,99 €/kWh), orientiert an echten
+  Ad-hoc-Schnellladetarifen (ca. 0,70–0,89 €/kWh).
+* **Preisanzeige**: Der aktuelle Tagespreis pro Land ist im Spiel sichtbar.
+  Seit Web-Client 0.18.413 steht der Preis direkt an der angetippten Ladesäule
+  auf der Karte; mit PRO wird der Normalpreis daneben durchgestrichen angezeigt.
 
 ---
 
