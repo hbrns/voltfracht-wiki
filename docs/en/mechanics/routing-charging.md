@@ -84,6 +84,21 @@ enough for the remaining route, limp mode takes over.
     While it waits, tap the station in the route view and pick another
     one — that is more reliable than waiting for the replanner.
 
+### Your Own Charging Stops & Replanning
+
+* **Your own stops are preserved**: A stop you have touched (charger swapped
+  or charge target changed) stays in the route list and is not overwritten
+  when replanning — neither manually nor by the automatic replanner. The
+  planner only adds an extra charger if needed.
+* **Remove stop**: Redundant custom stops can be deleted via "Remove stop"
+  without rebuilding the route; the planner only refuses when the stop is
+  actually needed, and tells you why.
+* **Full charger after waiting (0.21.129)**: If a charger is full and the wait
+  limit has expired, the truck now drives to a reachable charger nearby
+  instead of rolling into limp mode; if none is reachable, it takes the
+  nearest one. Consumption while waiting is calculated like while driving
+  (including the temperature at the location).
+
 ### Charge Target (per truck, trip & stop)
 
 Every truck has a **charge target** that applies whenever a route is planned

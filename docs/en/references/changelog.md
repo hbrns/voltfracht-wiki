@@ -60,8 +60,9 @@ roadmap:
   route planning), and a flat +999 order-coins compensation for stranded
   deals. Store release 0.20.106 on 20 November (Google Play & App Store; known
   bug: keyboard covers the input field — fixed in 0.20.111), chat on all
-  platforms with 0.20.111 on 21 November. Multi-depot expansion (*Aussendepots*)
-  is still in development.
+  platforms with 0.20.111 on 21 November. Multi-depot expansion is announced
+  (*Aussendepots*: own charging pillars and workshop with truck wear) and still
+  in development.
 
 ### Future Modules — Heavy Transport & Customization
 
@@ -102,6 +103,11 @@ across processes instead of being optimized away.
   (purchased truck not visible / stayed with the seller; receipts with 0 km)
   and a database race that skipped payouts on arrivals. Known open bug: some
   trucks only drive 1 km/h (cause unknown — please report the receipt number).
+* **0.21.129:** Full charger after the wait limit → automatic search for a
+  reachable charger nearby (instead of limp mode); consumption while waiting
+  calculated correctly incl. temperature; syndicate donations: equal donation =
+  equal reward, correct leaderboard, donation quota immediately free again once
+  a savings goal is reached; email address changeable in-game (web).
 * **Night update 24 Nov 2026:** Limp mode capped at max. 50 km or 250 €;
   chargers right next to the route are prioritized and counted in the battery
   estimate; battery calculation after replanning fixed; if a charger is full

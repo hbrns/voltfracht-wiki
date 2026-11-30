@@ -66,8 +66,8 @@ Zusammenarbeit mit der Spieler-Community. Hier ist die aktuelle Feature-Roadmap:
   Auftrags-Coins für liegen gebliebene Deals. Store-Release 0.20.106 am
   20. November (Google Play & App Store; bekannter Bug: Tastatur überdeckt
   das Eingabefeld — Fix in 0.20.111), Chat auf allen Plattformen mit 0.20.111
-  am 21. November. Der Mehrfach-Depot-Ausbau (*Aussendepots*) ist weiter in
-  Entwicklung.
+  am 21. November. Der Mehrfach-Depot-Ausbau ist angekündigt (*Aussendepots*:
+  eigene Ladesäulen und Werkstatt mit LKW-Verschleiß) und weiter in Entwicklung.
 
 ### Zukünftige Module – Schwertransport & Anpassung
 
@@ -111,6 +111,11 @@ wegoptimiert, sondern auf mehrere Prozesse verteilt.
   0 km) und ein Datenbank-Rennen, das Auszahlungen bei Ankünften verhinderte.
   Bekannter offener Bug: einzelne LKW fahren nur noch 1 km/h (Ursache noch
   unbekannt — bitte Belegnummer melden).
+* **0.21.129:** Volle Säule nach abgelaufener Wartezeit → automatische Suche
+  nach einer erreichbaren Säule in der Nähe (statt Notlauf); Verbrauch beim
+  Warten inkl. Temperatur korrekt; Syndikats-Spenden: gleiche Spende = gleiche
+  Belohnung, korrekte Rangliste, Spendenkontingent nach erreichtem Sparziel
+  sofort wieder frei; E-Mail-Adresse direkt im Spiel änderbar (Web).
 * **Nachtupdate 24.11.2026:** Notlauf begrenzt auf max. 50 km bzw. 250 €;
   Säulen direkt neben der Route werden priorisiert und im Akku mitgerechnet;
   Akku-Berechnung nach Umplanung korrigiert; bei voller Säule wird automatisch

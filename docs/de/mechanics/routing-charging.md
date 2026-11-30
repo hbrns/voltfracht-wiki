@@ -89,6 +89,21 @@ für die Reststrecke, greift der Notlauf.
     Routenansicht an und wähle eine andere — das ist zuverlässiger als
     auf den Umplaner zu warten.
 
+### Eigene Ladestopps & Umplanung
+
+* **Eigene Stopps bleiben erhalten**: Ein Stopp, den du angefasst hast (Säule
+  getauscht oder Zielladestand verschoben), bleibt in der Routenliste und wird
+  beim Umplanen — manuell oder automatisch durch den Planer — nicht
+  überschrieben. Der Planer fügt nur bei Bedarf eine zusätzliche Säule hinzu.
+* **Stopp entfernen**: Überflüssige eigene Stopps lassen sich per „Stopp
+  entfernen" löschen, ohne die Route neu zu bauen; der Planer verweigert das
+  nur, wenn der Stopp wirklich gebraucht wird, und sagt dir warum.
+* **Volle Säule nach Wartezeit (0.21.129)**: Ist eine Säule voll und das
+  Wartezeitlimit abgelaufen, fährt der LKW jetzt eine erreichbare Säule in der
+  Nähe an, statt in den Notlauf zu rollen; gibt es keine erreichbare, nimmt er
+  die nächstgelegene. Der Verbrauch beim Warten wird wie beim Fahren berechnet
+  (inkl. Temperatur am Standort).
+
 ### Ladeziel (pro LKW, Fahrt & Stopp)
 
 Jeder LKW hat ein **Ladeziel**, das bei jeder Routenplanung gilt
