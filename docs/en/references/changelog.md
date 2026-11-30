@@ -11,7 +11,7 @@ Solo developer Sebastian Giove actively develops VoltFracht in close
 collaboration with the player community. Below is the current feature
 roadmap:
 
-### Upcoming Version 0.19 — Driver & Staff Management
+### Version 0.19 — Driver & Staff Management (live since 14 November 2026)
 
 * **Personnel System (*Personal & Fahrer*)**: Introduce a dedicated staff
   management section where dispatchers hire, train, and manage e-truck drivers.
@@ -30,17 +30,21 @@ roadmap:
   1'000 driven kilometres. Custom truck names accept letters, numbers, and
   punctuation (no symbols or emoji); the leading number (e.g. #3) remains the
   unique identifier in settlements.
-* **Status (as of 10 November 2026)**: 0.19 was submitted for review to Apple
-  and Google. Release target is 17 November — all platforms launch
-  simultaneously so nobody has an advantage (no early web release this time;
-  the test phase ran until 10 November). Route planning has already been
-  expanded to three slots. Planned balancing change: boost costs will depend
-  on fleet size (depot upgrade level), and without a subscription not all
-  boosters will be usable. This change was temporarily rolled back after a
-  silent server update (until 17 Nov) because clients do not display it
-  correctly yet.
+* **Status (as of 14 November 2026)**: 0.19 is live — web first, iOS and
+  Android followed within the next hours/days after store approval. All
+  platforms launch simultaneously so nobody has an advantage. **New with
+  0.19 — PRO+ (14.99 €/month):** tour chain (one truck takes up to three jobs
+  in a row, empty runs included), turbo booster (double charging speed),
+  deviation from the factory spec in the statistics, two training slots
+  instead of one. **PRO (4.99 €/month):** electricity at 0.15 €/kWh, 10x
+  loading/unloading, +25 % coins on every job, actual consumption per truck in
+  the finances. **Boost prices now scale with depot size:** base price ÷ 8 ×
+  parking slots, rounded to 25 coins (e.g. 175 coins at 3 slots, 750 at 12);
+  one booster lasts 24 h for the whole fleet; free charging costs 25 instead of
+  99 coins at 3 slots; each booster comes with 5 trial purchases at the regular
+  coin price without a subscription. You can train drivers from depot level 2.
 
-### Upcoming Version 0.20 — Multi-Depot Fleet Expansion
+### Version 0.20 — Multi-Depot Fleet Expansion (web release 18 November 2026)
 
 * **Regional Depots**: Expand your logistics enterprise beyond your home depot
   by acquiring secondary company depots across major European cities.
@@ -49,6 +53,14 @@ roadmap:
   micromanagement clutter.
 * **Relocation Strategy**: Secondary depots allow regional fleet staging,
   dramatically reducing costly empty repositioning runs (*Leerfahrten*).
+* **Status (as of 21 November 2026)**: 0.20 was released on the web on
+  18 November — with syndicate chat (browser only at first), new Terms of
+  Service & privacy policy, server optimizations (route caching, no duplicate
+  route planning), and a flat +999 order-coins compensation for stranded
+  deals. Store release 0.20.106 on 20 November (Google Play & App Store; known
+  bug: keyboard covers the input field — fixed in 0.20.111), chat on all
+  platforms with 0.20.111 on 21 November. Multi-depot expansion (*Aussendepots*)
+  is still in development.
 
 ### Future Modules — Heavy Transport & Customization
 
@@ -68,6 +80,68 @@ roadmap:
 ---
 
 ## 📜 Version Release History
+
+### Version 0.21 — Performance & Sharding (from 21 November 2026)
+
+Pure performance update with no new game content: load is now distributed
+across processes instead of being optimized away.
+
+* **0.21 (21 Nov 2026):** Foundation for sharding — the game world is
+  distributed across multiple processes and a second server, but remains one
+  shared world for players (one exchange, one leaderboard, one chat). No
+  maintenance mode; brief re-logins possible. Arrivals and charge levels are
+  persisted across restarts, double booster purchases are caught.
+* **Night update 22 Nov 2026:** Sharding active — the server runs in two world
+  processes (shards); syndicates stay together on one shard. The game clock
+  pauses during maintenance, no driving time is lost. Web client 0.21.64:
+  receipt start location is derived from the route, syndicate members' offline
+  time is counted correctly, warnings are no longer shown in green, receipts no
+  longer show other players' bonus lines.
+* **0.21.68:** Fixes after the split — marketplace transfers between shards
+  (purchased truck not visible / stayed with the seller; receipts with 0 km)
+  and a database race that skipped payouts on arrivals. Known open bug: some
+  trucks only drive 1 km/h (cause unknown — please report the receipt number).
+* **Night update 24 Nov 2026:** Limp mode capped at max. 50 km or 250 €;
+  chargers right next to the route are prioritized and counted in the battery
+  estimate; battery calculation after replanning fixed; if a charger is full
+  another one is chosen automatically; database significantly relieved.
+* **23 Nov 2026:** Server update after the split, database limit reached and
+  raised; milestone: the 4,000th freight company was welcomed.
+
+### Version 0.20 — Syndicate Chat & Server Optimization (18 November 2026)
+
+* **Syndicate chat with direct messages** (browser only at first, apps with
+  store update; all platforms from 0.20.111)
+* **New Terms of Service & privacy policy** (consent requested in-game)
+* **Server optimizations:** routes loaded from a cache, the same route is no
+  longer planned twice when dispatching, new load measurement to detect
+  bottlenecks
+* **Compensation:** flat +999 order coins per account for stranded deals and
+  waiting times
+* **0.20.75:** Fix for the tonnage unlock sequence (tiers can no longer be
+  skipped, e.g. 18 t → 40 t) and the coin display
+* **0.20.106 (20 Nov 2026):** Release on Google Play Store and Apple App Store
+* **0.20.111 (21 Nov 2026):** Chat available for all players on web, iOS, Android
+
+### Version 0.19 — Driver & Staff Management / PRO+ (14 November 2026)
+
+* **Personnel system:** Hire and train drivers from depot level 2; two
+  training slots with PRO+ (otherwise one)
+* **PRO+ (14.99 €/month):** tour chain (up to three jobs in a row per truck,
+  empty runs included), turbo booster (double charging speed), deviation from
+  the factory spec per truck in the statistics
+* **PRO (4.99 €/month):** electricity at 0.15 €/kWh, 10x loading/unloading,
+  +25 % coins on every job, actual consumption per truck in the finances
+* **Boost prices scale with depot size** (see roadmap above)
+* **Release:** simultaneous across platforms after store review — web on
+  14 November, apps followed within the next hours/days
+
+### Black Friday (26 November 2026)
+
+30 % discount on all coin packages for 24 hours (midnight to midnight, German
+time), web only on [voltfracht.sgio.app](https://voltfracht.sgio.app). Not valid
+in the iOS/Android apps (store constraints) and not on subscription prices.
+Purchased coins are available on the account immediately.
 
 ### Version 0.18 — European Tour & Charging Overhaul
 

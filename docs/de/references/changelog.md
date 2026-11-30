@@ -11,7 +11,7 @@ Elektro-Logistik-Simulation.
 Solo-Entwickler Sebastian Giove entwickelt VoltFracht aktiv in enger
 Zusammenarbeit mit der Spieler-Community. Hier ist die aktuelle Feature-Roadmap:
 
-### Kommende Version 0.19 – Fahrer- & Personalverwaltung
+### Version 0.19 – Fahrer- & Personalverwaltung (live seit 14. November 2026)
 
 * **Personalsystem (Personal & Fahrer)**: Einführung eines dedizierten
   Personalverwaltungsbereichs, in dem Disponenten E-LKW-Fahrer einstellen,
@@ -33,17 +33,22 @@ Zusammenarbeit mit der Spieler-Community. Hier ist die aktuelle Feature-Roadmap:
   erlauben Buchstaben, Zahlen und Satzzeichen (keine Symbole oder Emoji); die
   Nummer davor (z. B. #3) bleibt stehen und ist die eindeutige Kennung — auch
   in der Abrechnung.
-* **Status (10. November 2026)**: 0.19 wurde bei Apple und Google zur Prüfung
-  eingereicht. Release-Ziel ist der 17. November — alle Plattformen werden
-  gleichzeitig veröffentlicht, damit niemand einen Vor- oder Nachteil hat
-  (diesmal kein früherer Web-Release; die Testphase lief bis 10. November).
-  Die Routenplanung wurde bereits auf drei Slots erweitert. Geplante
-  Balancing-Änderung: Boost-Kosten richten sich künftig nach der Flottengröße
-  (Ausbaustufe des Depots), und ohne Abo sind nicht mehr alle Booster
-  nutzbar. Diese Änderung wurde nach einem lautlosen Serverupdate vorübergehend
-  zurückgenommen (bis 17.11.), weil die Clients sie noch nicht korrekt anzeigen.
+* **Status (14. November 2026)**: 0.19 ist live — zuerst im Web, iOS und
+  Android folgten in den nächsten Stunden/Tagen nach der Store-Freigabe.
+  Release plattformgleich, damit niemand einen Vor- oder Nachteil hat.
+  **Neu mit 0.19 — PRO+ (14,99 €/Monat):** Tourkette (ein LKW nimmt bis zu
+  drei Aufträge in Reihe an, Leerfahrten werden mitgeplant), Turbo-Booster
+  (doppelte Ladegeschwindigkeit), Abweichung vom Datenblatt in der Statistik,
+  zwei Ausbildungsplätze statt einem. **PRO (4,99 €/Monat):** Strom für
+  0,15 €/kWh, 10-faches Be- und Entladen, +25 % Coins auf jeden Auftrag, ein
+  Ausbildungsplatz, Ist-Verbrauch je LKW in den Finanzen. **Booster-Preise
+  richten sich nach der Depotgröße:** Grundpreis ÷ 8 × Stellplätze, auf
+  25 Coins gerundet (z. B. 175 Coins bei 3 Plätzen, 750 bei 12); ein Booster
+  wirkt 24 h auf die ganze Flotte; Gratis-Laden kostet bei 3 Plätzen 25 statt
+  99 Coins; je Booster gibt es 5 Probekäufe zum normalen Coin-Preis ohne Abo.
+  Fahrer ausbilden könnt ihr ab Depot-Level 2.
 
-### Kommende Version 0.20 – Mehrfach-Depot-Flottenausbau
+### Version 0.20 – Mehrfach-Depot-Flottenausbau (Web-Release 18. November 2026)
 
 * **Regionale Depots**: Erweiterung deines Logistikunternehmens über dein
   Heimatdepot hinaus durch den Erwerb sekundärer Unternehmensdepots in
@@ -54,6 +59,15 @@ Zusammenarbeit mit der Spieler-Community. Hier ist die aktuelle Feature-Roadmap:
 * **Verlagerungsstrategie**: Sekundäre Depots ermöglichen regionale
   Flottenpositionierung, was teure Leerfahrten (*Leerfahrten*) deutlich
   reduziert.
+* **Status (21. November 2026)**: 0.20 wurde am 18. November im Web
+  veröffentlicht — mit Syndikats-Chat (zunächst nur Browser), neuer AGB &
+  Datenschutzerklärung, Server-Optimierungen (Routen-Zwischenspeicher, keine
+  doppelte Routenplanung) und einer pauschalen Entschädigung von +999
+  Auftrags-Coins für liegen gebliebene Deals. Store-Release 0.20.106 am
+  20. November (Google Play & App Store; bekannter Bug: Tastatur überdeckt
+  das Eingabefeld — Fix in 0.20.111), Chat auf allen Plattformen mit 0.20.111
+  am 21. November. Der Mehrfach-Depot-Ausbau (*Aussendepots*) ist weiter in
+  Entwicklung.
 
 ### Zukünftige Module – Schwertransport & Anpassung
 
@@ -75,6 +89,70 @@ Zusammenarbeit mit der Spieler-Community. Hier ist die aktuelle Feature-Roadmap:
 ---
 
 ## 📜 Versionsverlaufshistorie
+
+### Version 0.21 – Performance & Sharding (ab 21. November 2026)
+
+Reines Performance-Update ohne neue Spielinhalte: Die Last wird nicht mehr
+wegoptimiert, sondern auf mehrere Prozesse verteilt.
+
+* **0.21 (21.11.2026):** Grundstein für Sharding — die Spielwelt wird auf
+  mehrere Prozesse und einen zweiten Server verteilt, bleibt für Spieler aber
+  eine gemeinsame Welt (eine Börse, eine Rangliste, ein Chat). Kein
+  Wartungsmodus; kurze Re-Logins möglich. Ankünfte und Ladestände werden bei
+  Neustarts gesichert, doppelte Booster-Käufe abgefangen.
+* **Nachtupdate 22.11.2026:** Sharding aktiv — der Server läuft in zwei
+  Welt-Prozessen (Shards), Syndikate bleiben zusammen auf einem Shard. Die
+  Spieluhr hält während der Wartung an, keine Fahrzeit geht verloren.
+  Web-Client 0.21.64: Beleg-Startort wird aus der Route abgeleitet, Offline-Zeit
+  von Syndikatsmitgliedern korrekt gezählt, Warnungen nicht mehr grün, keine
+  fremden Bonus-Zeilen im Beleg.
+* **0.21.68:** Fixes nach dem Split — Gebrauchtmarkt-Transfers zwischen Shards
+  (gekaufter LKW war nicht sichtbar bzw. blieb beim Verkäufer; Belege mit
+  0 km) und ein Datenbank-Rennen, das Auszahlungen bei Ankünften verhinderte.
+  Bekannter offener Bug: einzelne LKW fahren nur noch 1 km/h (Ursache noch
+  unbekannt — bitte Belegnummer melden).
+* **Nachtupdate 24.11.2026:** Notlauf begrenzt auf max. 50 km bzw. 250 €;
+  Säulen direkt neben der Route werden priorisiert und im Akku mitgerechnet;
+  Akku-Berechnung nach Umplanung korrigiert; bei voller Säule wird automatisch
+  eine andere Säule gesucht; Datenbank deutlich entlastet.
+* **23.11.2026:** Serverupdate nach dem Split, Datenbanklimit erreicht und
+  angehoben; Meilenstein: die 4.000. Spedition wurde begrüßt.
+
+### Version 0.20 – Syndikats-Chat & Server-Optimierung (18. November 2026)
+
+* **Syndikats-Chat mit Direktnachrichten** (zunächst nur im Browser, Apps mit
+  Store-Update; ab 0.20.111 auf allen Plattformen)
+* **Neue AGB & Datenschutzerklärung** (Zustimmung im Spiel erfragt)
+* **Server-Optimierungen:** Routen werden aus einem Zwischenspeicher geladen,
+  dieselbe Route wird beim Losschicken nicht mehr zweimal geplant, neue
+  Lastmessung zur Engpass-Erkennung
+* **Entschädigung:** pauschale Gutschrift von +999 Auftrags-Coins pro Konto für
+  liegen gebliebene Deals und Wartezeiten
+* **0.20.75:** Fix der Tonnage-Freischaltreihenfolge (Stufen können nicht mehr
+  übersprungen werden, z. B. 18 t → 40 t) und der Coins-Anzeige
+* **0.20.106 (20.11.2026):** Release in Google Play Store und Apple App Store
+* **0.20.111 (21.11.2026):** Chat für alle Spieler auf Web, iOS und Android
+
+### Version 0.19 – Fahrer- & Personalverwaltung / PRO+ (14. November 2026)
+
+* **Personalsystem:** Fahrer einstellen und ausbilden ab Depot-Level 2;
+  zwei Ausbildungsplätze mit PRO+ (sonst einer)
+* **PRO+ (14,99 €/Monat):** Tourkette (bis zu drei Aufträge in Reihe pro LKW,
+  Leerfahrten inklusive), Turbo-Booster (doppelte Ladegeschwindigkeit),
+  Abweichung vom Datenblatt je LKW in der Statistik
+* **PRO (4,99 €/Monat):** Strom für 0,15 €/kWh, 10-faches Be- und Entladen,
+  +25 % Coins auf jeden Auftrag, Ist-Verbrauch je LKW in den Finanzen
+* **Booster-Preise nach Depotgröße** (siehe Roadmap oben)
+* **Release:** plattformgleich nach Store-Review — Web am 14. November, Apps
+  folgten in den nächsten Stunden/Tagen
+
+### Black Friday (26. November 2026)
+
+30 % Rabatt auf alle Coin-Pakete für 24 Stunden (Mitternacht bis Mitternacht,
+ deutsche Zeit), ausschließlich im Web auf
+ [voltfracht.sgio.app](https://voltfracht.sgio.app). Gilt nicht in den iOS-/
+ Android-Apps (Store-Vorgaben) und nicht auf Abo-Preise. Coins sind sofort nach
+ dem Kauf auf dem Konto.
 
 ### Version 0.18 – Europa-Tour & Lade-Overhaul
 
