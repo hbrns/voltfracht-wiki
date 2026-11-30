@@ -34,6 +34,8 @@ To maintain competitive integrity across international leaderboards:
   Depot Level 8. Depot slots from Level 9 onwards must be funded through
   earned freight revenue to prevent pay-to-win advantages on public
   rankings. Implemented 30 September 2026.
+* **Minimum Payout**: A built-in minimum payout helps new and smaller players
+  reach their targets more efficiently (introduced 12 November 2026).
 
 **Rationale**: These economic adjustments were introduced after analysis
 revealed that unlimited Coin-to-Euro conversion and depot expansion allowed
@@ -134,3 +136,8 @@ receipt with a unique receipt number (`Belegnummer`), allowing dispatchers
 to verify income, PRO bonus additions, and coin distributions directly in
 the transaction log. This system supports the fair-play audit process by
 providing traceable financial records.
+
+* **Finance data range**: Charts, expenses, income, and margin show the last
+  30 days by default; the range can be extended up to 365 days.
+* **Cross-platform purchases**: All purchases (coins, PRO, PRO+) are available
+  on all platforms (web, Android, iOS) and visible in the account.

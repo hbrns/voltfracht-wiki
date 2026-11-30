@@ -32,6 +32,9 @@ Damit alle gleich fair spielen können:
 * **Depot-Limit**: Depotplätze ab Level 9 können nicht mehr mit Coins gekauft
   werden. Sie müssen mit echten Frachteinnahmen (€) bezahlt werden.
   Regel seit 30. September 2026.
+* **Mindestvergütung**: Eine eingebaute Mindestvergütung hilft neuen und
+  kleinen Spielern, effizienter an ihr Ziel zu kommen (eingeführt am
+  12. November 2026).
 
 **Warum?** Damals konnten Spieler mit Coins Ranglistenplätze kaufen.
 Alle Buchungen wurden geprüft (79'000+ Transaktionen). Die Coin-Berechnungen
@@ -116,3 +119,9 @@ Benachrichtigung, die du erhältst, ist eine Frage, keine Strafe.
 Jede Transaktion in VoltFracht hat eine klare Buchungsquittung mit einer
 Belegnummer. So kannst du Einnahmen, PRO-Boni und Coin-Verteilungen direkt
 im Transaktionsprotokoll überprüfen.
+
+* **Finanzdaten-Zeitraum**: Chart, Ausgaben, Einnahmen und Marge zeigen
+  standardmäßig die letzten 30 Tage; der Zeitraum ist bis auf 365 Tage
+  verlängerbar.
+* **Plattformübergreifende Käufe**: Alle Käufe (Coins, PRO, PRO+) sind auf
+  allen Plattformen (Web, Android, iOS) verfügbar und im Konto sichtbar.
