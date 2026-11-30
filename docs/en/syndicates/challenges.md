@@ -72,6 +72,30 @@ operating 3 trucks each faces achievable targets relative to a full
   relegation, what counts is your **weakest of the four challenges**; the
   progress bar shows where you stand in the current week.
 
+### Truck Counting for Weekly Tasks
+
+Weekly tasks count neither depot slots nor trucks in the hall. Only the trucks
+you can actually deploy are counted — all that are ready, driving, or charging.
+Trucks stored in the hall and trucks listed on the marketplace do not count;
+empty slots don't either.
+
+* **Highest count of the week**: The highest count during the week counts
+  (e.g. 10 trucks on Monday, 3 of them stored on Wednesday → this week still
+  counts 10). This prevents anyone from exceeding the target at the last
+  moment by storing trucks.
+* **Joining the syndicate mid-week**: New members' trucks count only pro-rata
+  for the remaining days of the week.
+
+### Podium Scoring from the Week of 30 November 2026
+
+From the week starting **Monday, 30 November 2026**, the podium is scored more
+fairly: percentages are weighted by league (higher leagues have harder targets
+but can still compete for the podium), and over-fulfilment beyond 100 % counts
+damped — up to 100 % every percent counts in full, beyond that each further
+percent counts slightly less ("four times good beats once extreme"). Targets,
+challenge rewards, podium prizes, prestige, and promotion/relegation remain
+unchanged; the current week is still settled under the previous rules.
+
 ---
 
 ## 3. The 17 Promotion Leagues

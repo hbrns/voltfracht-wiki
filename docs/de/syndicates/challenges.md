@@ -75,6 +75,30 @@ einem vollen 10-Unternehmens-Bündnis mit vollbesetzten 12-LKW-Flotten erhält.
   Auf- und Abstieg zählt die **schwächste eurer vier Challenges**; der
   Fortschrittsbalken zeigt den Stand der laufenden Woche.
 
+### Zählung der LKW für die Wochenaufgaben
+
+Für die Wochenaufgaben zählen weder Depot-Slots noch LKW in der Halle. Gezählt
+werden nur die LKW, die du einsetzen kannst — alle, die bereit sind, fahren
+oder laden. Eingelagerte LKW in der Halle und LKW, die auf dem Marktplatz
+inseriert sind, zählen nicht mit; leere Slots ebenfalls nicht.
+
+* **Höchster Stand der Woche**: Gezählt wird der höchste Stand der Woche
+  (z. B. 10 LKW am Montag, davon 3 am Mittwoch eingelagert → diese Woche
+  zählt 10). So kann niemand kurz vor Schluss durch Einlagern das Ziel
+  überschreiten.
+* **Neu ins Syndikat mitten in der Woche**: Neue Mitglieder zählen ihre LKW
+  nur anteilig für die restlichen Tage der Woche.
+
+### Podium-Wertung ab der Woche vom 30.11.2026
+
+Ab der Woche, die am **Montag, 30.11.2026** beginnt, wird das Podium fairer
+gestaltet: Die Prozente werden mit der Liga gewichtet (höhere Ligen haben
+härtere Ziele und können trotzdem ums Podium mitspielen), und Übererfüllung
+über 100 % hinaus zählt gedämpft — bis 100 % zählt jedes Prozent voll, darüber
+jedes weitere etwas weniger ("viermal gut schlägt einmal extrem"). Ziele,
+Challenge-Belohnungen, Podiumspreise, Prestige sowie Auf- und Abstieg bleiben
+gleich; die laufende Woche wird noch nach der bisherigen Wertung abgerechnet.
+
 ---
 
 ## 3. Die 17 Aufstiegsligen
