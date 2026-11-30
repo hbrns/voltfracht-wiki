@@ -17,7 +17,9 @@ type, departure, destination, distance, and financial yields.
 * **PRO Member Advantages**: Active PRO subscribers earn a +25% score bonus on
   completed runs.
 * **Availability Timer**: The bar at the bottom of an order shows how long it
-  stays available; price, coins and bonuses are listed on the right.
+  stays available; price, coins and bonuses are listed on the right. A 7.5 t
+  order stays listed for 4–8 game hours (12–24 real minutes), heavier ones
+  8–16 game hours (24–48 real minutes); the pool refreshes about every half hour.
 * **Order pool**: The server-side pool holds 3'500 orders (previously 3'000) so
   that smaller companies have enough choice.
 * **Syndicate tours**: Daily syndicate tours appear directly in the

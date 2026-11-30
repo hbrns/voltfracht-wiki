@@ -72,6 +72,8 @@ All truck classes are affected by the same core performance variables:
 * **Charging Infrastructure**: Plug availability and queue times affect route
   duration
 * **Energy Costs**: ENTSO-E spot prices vary by country, affecting margins
+* **Speed Display**: The app shows the **average speed**, not the maximum speed —
+  purely cosmetic, since duration and consumption are already calculated exactly.
 
 ---
 

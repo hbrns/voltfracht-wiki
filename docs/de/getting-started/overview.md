@@ -24,6 +24,10 @@ und Mobilgeräten konzipiert:
   E-Mail-Login) synchronisiert deine Flotte, dein Kapital und deinen
   Fortschritt nahtlos zwischen Browser und mobilen Apps. Du kannst auch
   sofort als Gast ohne Kontoerstellung starten.
+* **Gast-Konto sichern**: Ein Gast-Konto hängt nur an der Sitzung deines
+  Geräts — bei App-Neuinstallation, Gerätewechsel oder abgelaufener Sitzung
+  ist der Zugang weg und nicht wiederherstellbar. Sichere es in einer Minute
+  unter **Einstellungen → „Gast-Konto"** (E-Mail verknüpfen).
 * **Monetarisierung & Datenschutz**: VoltFracht ist komplett kostenlos.
   Fortschritt ist freiwillig. Optionale Coin-Pakete und ein PRO-Abo
   (€4,99/Monat) sind verfügbar. Das Spiel sammelt keine persönlichen
@@ -40,6 +44,10 @@ Heimatland:
 
 In VoltFracht gewährt das Freischalten eines Landes automatisch operativen
 Zugang zu diesem Land **plus allen direkt angrenzenden Nachbarländern**.
+LKWs können dabei auch **durch nicht freigeschaltete Länder fahren**, solange
+Start und Ziel freigeschaltet sind — Aufträge können in nicht freigeschalteten
+Ländern aber nicht angenommen oder abgeliefert werden. Ein neues Land lässt
+sich nur freischalten, wenn es an ein bereits freigeschaltetes Land grenzt.
 
 !!! tip "Optimaler Startstandort: Deutschland"
     Bei der Wahl deines Start-Heimatdepots gilt **Deutschland** als mit Abstand

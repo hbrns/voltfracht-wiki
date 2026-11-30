@@ -156,6 +156,10 @@ goals** (orders, kilometres, charged kWh):
   back. The daily bonus is only credited if all three goals of that day were
   completed.
 * The login streak raises the daily reward as long as you do not skip a day.
+* **Dynamic target adjustment**: Daily goals are based on your performance over
+  the last seven days on which you actually drove, sit slightly below it, and
+  can rise by at most about one third per day. Breaks alone do not lower the
+  target — only days with driving count.
 
 ---
 

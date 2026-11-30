@@ -121,6 +121,17 @@ Die Ladekosten werden dynamisch basierend auf den täglichen Spotmarkt-
 Strompreisen von ENTSO-E berechnet. Das Laden in Ländern mit hohen
 Spotpreisen erhöht die Betriebskosten direkt und verringert die Gewinnmargen.
 
+### Fähren & Spielzeit
+
+* **Fährhafen wie Zielort (seit 0.18.394)**: Vor der Überfahrt wird nur bis zum
+  Hafen-Bedarf geladen, nicht bis zum eingestellten Ladeziel — das ergibt kurze
+  Stopps direkt vor der Fähre und Nachladen direkt nach dem Ausfahren.
+* **Fehlende Fähren in den Kartendaten**: Rostock–Gedser und Puttgarden–Rødby
+  fehlen; die Planung fährt über Jütland. Eine Überarbeitung der Fähren ist nach
+  dem Performance-Update 0.21 angekündigt.
+* **Spielzeit**: Bei 20-facher Geschwindigkeit dauert ein Spieltag **72 Minuten**
+  Echtzeit.
+
 ---
 
 ## 4. Sparmodus (Karte aus / Akku-Sparmodus)

@@ -160,6 +160,10 @@ Neben den wöchentlichen Syndikats-Challenges gibt es **drei Tagesziele**
   sieben Tage rückwirkend. Der Tagesbonus wird nur gezahlt, wenn alle drei
   Ziele des Tages erfüllt wurden.
 * Der Login-Streak erhöht die Tagesbelohnung, solange du keinen Tag auslässt.
+* **Dynamische Zielanpassung**: Die Tagesziele orientieren sich an deiner
+  Leistung der letzten sieben Fahrtage, liegen etwas darunter und können pro
+  Tag um höchstens etwa ein Drittel steigen. Pausen allein senken das Ziel
+  nicht — nur Tage mit Fahrten zählen.
 
 ---
 

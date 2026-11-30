@@ -23,6 +23,10 @@ mobile devices:
     login) syncs your fleet, capital, and progress seamlessly across browser
     and mobile apps. You can also start instantly as a guest without creating an
     account.
+*   **Back Up Guest Accounts**: A guest account is tied to your device session
+    only — if the app is reinstalled, the device changes, or the session
+    expires, access is gone and cannot be recovered. Back it up in one minute
+    via **Settings → "Guest Account"** (link an email).
 *   **Monetisation & Privacy**: VoltFracht is completely free-to-play. Progress
     is non-compulsory; optional coin packs and a PRO subscription (€4.99/month)
     are available. The game collects no personal user data from mobile clients.
@@ -37,6 +41,10 @@ When starting your company, you select a home depot city and home country:
 
 In VoltFracht, unlocking any country automatically grants you operational access
 to that country **plus all directly adjacent neighboring countries**.
+Trucks may also **drive through countries you have not unlocked**, as long as
+the start and destination are unlocked — but orders cannot be accepted or
+delivered in locked countries. A new country can only be unlocked if it borders
+an already unlocked country.
 
 > **Optimal Starting Location: Germany**  
 > When choosing your starting home depot, **Germany (*Deutschland*) is widely

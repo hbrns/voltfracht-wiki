@@ -123,6 +123,9 @@ den Syndikatswettbewerb zu meistern:
   [YouTube](https://www.youtube.com/@VoltFracht) |
   :fontawesome-brands-tiktok:{ .tiktok }
   [TikTok](https://www.tiktok.com/@voltfracht)
+* **Mod-Team & Wiki-Mitarbeit**: Der Entwickler sucht Community-Hilfe beim
+  Sortieren von Verbesserungsvorschlägen und Bug-Meldungen sowie für dieses
+  Wiki — melde dich im Discord, wenn du mitmachen möchtest.
 
 ---
 

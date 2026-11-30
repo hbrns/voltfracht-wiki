@@ -121,6 +121,9 @@ syndicate competition:
   [YouTube](https://www.youtube.com/@VoltFracht) |
   :fontawesome-brands-tiktok:{ .tiktok }
   [TikTok](https://www.tiktok.com/@voltfracht)
+* **Mod Team & Wiki Contributions**: The developer is looking for community help
+  sorting improvement suggestions and bug reports as well as for this wiki —
+  reach out on Discord if you want to join.
 
 ---
 

@@ -74,6 +74,9 @@ Alle LKW-Klassen werden von denselben Kern-Leistungsvariablen beeinflusst:
   die Routendauer
 * **Energiekosten**: ENTSO-E-Spotpreise variieren je nach Land und beeinflussen
   die Margen
+* **Geschwindigkeitsanzeige**: Die App zeigt die **Durchschnittsgeschwindigkeit**
+  an, nicht die Höchstgeschwindigkeit — rein kosmetisch, da Dauer und Verbrauch
+  bereits exakt berechnet werden.
 
 ---
 

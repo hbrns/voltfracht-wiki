@@ -117,6 +117,17 @@ electricity prices provided by ENTSO-E. Charging in countries with high
 spot prices directly increases operational expenses and reduces profit
 margins.
 
+### Ferries & Game Time
+
+* **Ferry port treated as destination (since 0.18.394)**: Before the crossing,
+  the truck only charges to the level needed to reach the port, not to the set
+  charge target — resulting in short stops right before the ferry and
+  recharging right after departure.
+* **Missing ferries in map data**: Rostock–Gedser and Puttgarden–Rødby are not
+  in the map data; the planner routes via Jutland. A ferry overhaul is announced
+  after the 0.21 performance update.
+* **Game time**: At 20× speed, one in-game day takes **72 minutes** of real time.
+
 ---
 
 ## 4. Low power (Map-Off Battery Saver)
