@@ -14,7 +14,8 @@ roadmap:
 ### Version 0.19 — Driver & Staff Management (live since 14 November 2026)
 
 * **Personnel System (*Personal & Fahrer*)**: Introduce a dedicated staff
-  management section where dispatchers hire, train, and manage e-truck drivers.
+  management section where dispatchers hire, train, and manage e-truck drivers —
+  details see [Drivers & Training](../fleet/drivers.md).
 * **Driver Skill Qualification**: Train drivers across specialized vehicle
   classes, energy-efficient driving techniques, and handling hazardous cargo.
 * **Experience Progression**: Driver experience levels will influence vehicle

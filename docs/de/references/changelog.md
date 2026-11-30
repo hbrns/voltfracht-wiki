@@ -15,7 +15,7 @@ Zusammenarbeit mit der Spieler-Community. Hier ist die aktuelle Feature-Roadmap:
 
 * **Personalsystem (Personal & Fahrer)**: Einführung eines dedizierten
   Personalverwaltungsbereichs, in dem Disponenten E-LKW-Fahrer einstellen,
-  ausbilden und verwalten.
+  ausbilden und verwalten — Details siehe [Fahrer & Ausbildung](../fleet/drivers.md).
 * **Fahrerqualifikation**: Ausbildung von Fahrern in spezialisierten
   Fahrzeugklassen, energieeffizienten Fahrtechniken und dem Umgang mit
   Gefahrgut.
