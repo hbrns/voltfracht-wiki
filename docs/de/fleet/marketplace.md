@@ -79,3 +79,6 @@ Flottenvermögen:
   [Early Bird 7S](../vehicles/special-events.md#early-bird-7s-sammlerfahrzeug)
   oder [limitierte Event-LKWs](../vehicles/special-events.md)), deren Marktwert
   über den Standard-Abschreibungskurven liegt.
+* **Abgelaufene Listung**: Wird ein gelistetes Fahrzeug nicht innerhalb der
+  Listungsfrist verkauft, läuft die Listung automatisch ab; das Fahrzeug
+  bleibt dann im Depot.

@@ -36,6 +36,11 @@ Um die Wettbewerbsintegrität in den Ranglisten zu wahren:
 Für vollständige wirtschaftliche und Anti-Cheat-Richtlinien siehe
 [Wirtschaft & Fair-Play-Richtlinien](../economy/fair-play.md).
 
+* **Booster**: Ein Booster gilt 24 Stunden für die **gesamte Flotte**, nicht
+  nur für einzelne Stellplätze. Der Preis richtet sich nach der Anzahl der
+  Stellplätze zum Zeitpunkt des Kaufs (Basispreis ÷ 8 × Stellplätze, auf
+  25 Coins gerundet) — es wird nicht nachberechnet.
+
 | Depot-Stellplatz / Level | Stellplatz-Rolle & Flottenlimit | Primäre Funktion |
 | :--- | :--- | :--- |
 | **Level 1** | 1 Aktiver LKW | Starter-Operationen mit 7,5t-E-LKW |

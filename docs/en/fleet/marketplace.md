@@ -74,3 +74,6 @@ Dispatchers have two distinct methods for liquidating fleet assets:
   [Early Bird 7S](../vehicles/special-events.md#early-bird-7s-collector-vehicle)
   or [limited event trucks](../vehicles/special-events.md)) whose market value
   exceeds standard depreciation curves.
+* **Expired listing**: If a listed vehicle is not sold within the listing
+  period, the listing expires automatically; the vehicle then remains in the
+  depot.

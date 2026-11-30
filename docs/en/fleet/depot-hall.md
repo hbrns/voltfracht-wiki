@@ -34,6 +34,11 @@ To maintain competitive leaderboard integrity:
 For complete economic and anti-cheat policies, see
 [Economy & Fair-Play Guidelines](../economy/fair-play.md).
 
+* **Boosters**: A booster lasts 24 hours and applies to the **whole fleet**,
+  not individual slots. The price depends on the number of slots at the time
+  of purchase (base price ÷ 8 × slots, rounded to 25 coins) — no retroactive
+  recalculation.
+
 | Depot Slot / Level | Slot Role & Fleet Limit | Primary Function |
 | :--- | :--- | :--- |
 | **Level 1** | 1 Active Truck | Starter operations with 7.5t e-truck |
