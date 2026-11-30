@@ -18,6 +18,12 @@ type, departure, destination, distance, and financial yields.
   completed runs.
 * **Availability Timer**: The bar at the bottom of an order shows how long it
   stays available; price, coins and bonuses are listed on the right.
+* **Order pool**: The server-side pool holds 3'500 orders (previously 3'000) so
+  that smaller companies have enough choice.
+* **Syndicate tours**: Daily syndicate tours appear directly in the
+  **Tasks → Syndicate** tab (all 20 stages with unlock hints) — no need to
+  search the exchange. Details see
+  [Syndicates & Weekly Challenges](../syndicates/challenges.md).
 * **Seasonal Event Cargo**: Event cargo (e.g. Halloween pumpkins) can be
   hauled without a license while the event is running.
 

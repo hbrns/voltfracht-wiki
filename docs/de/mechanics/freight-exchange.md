@@ -21,6 +21,12 @@ Frachttyp, Abfahrt, Ziel, Entfernung und finanzielle Erträge.
   wie lange dieser noch verfügbar bleibt; Preis, Coins und Boni stehen rechts.
 * **Aktionswaren**: Event-Fracht (z. B. Halloween-Kürbisse) ist während der
   laufenden Aktion ohne Freischaltung fahrbar.
+* **Auftragspool**: Der serverseitige Pool umfasst 3'500 Aufträge (zuvor
+  3'000), damit auch kleinere Speditionen genug Auswahl haben.
+* **Syndikats-Touren**: Tägliche Syndikat-Touren erscheinen direkt im Reiter
+  **Aufgaben → Syndikat** (alle 20 Etappen mit Freischalt-Hinweis) — sie
+  müssen nicht in der Börse gesucht werden. Details siehe
+  [Syndikate & Wöchentliche Herausforderungen](../syndicates/challenges.md).
 
 ---
 
