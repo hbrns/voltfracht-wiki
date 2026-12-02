@@ -30,7 +30,7 @@ die Abos PRO und PRO+ sowie Booster. Alle Käufe sind plattformübergreifend
 | **Strompreis** | 0,15 €/kWh | 0,15 €/kWh |
 | **Be-/Entladen** | 10-fach beschleunigt | 10-fach beschleunigt |
 | **Aufträge** | +25 % Coins auf jeden Auftrag | +25 % Coins auf jeden Auftrag |
-| **Tourkette** | — | bis zu 3 Aufträge in Reihe pro LKW (inkl. Leerfahrten) |
+| **Tourkette** | — | bis zu 3 Aufträge in Reihe pro LKW (inkl. Leerfahrten) — Details siehe [Tour-Queue](../mechanics/tour-queue.md) |
 | **Turbo-Booster** | — | doppelte Ladegeschwindigkeit |
 | **Ausbildungsplätze** | +1 | +1 zusätzlich (insgesamt +2) |
 | **Finanzen/Statistik** | Ist-Verbrauch je LKW | zusätzlich Abweichung vom Datenblatt je LKW |
@@ -51,6 +51,14 @@ Gratis Laden bleibt ohne Abo verfügbar. Details und Release-Historie siehe
 * Ein Booster wirkt **24 Stunden auf die gesamte Flotte**, nicht nur auf
   einzelne Stellplätze.
 * **Preis nach Depotgröße**: Grundpreis ÷ 8 × Stellplätze, auf 25 Coins
-  gerundet (z. B. 175 Coins bei 3 Plätzen, 500 bei 8, 750 bei 12).
-* **Gratis-Laden** kostet bei 3 Plätzen 25 statt 99 Coins.
+  gerundet (z. B. 175 Coins bei 3 Plätzen, 500 bei 8, 750 bei 12). Gezählt
+  werden **Stellplätze, nicht LKW** — nur aktive Depot-Stellplätze zählen,
+  Hallenplätze nicht; ob ein LKW eingelagert, verkauft oder auf dem
+  Gebrauchtwagenmarkt gelistet ist, ändert den Preis nicht.
+* **Abo-Booster** (Kachel mit Abo-Abzeichen im Booster-Shop): **Doppelte
+  Einnahmen** und **Effizienz** gehören zu PRO, **Turbo-Laden** zu PRO+. Ohne
+  Abo ist jeder davon **fünfmal kaufbar** (Probekauf zum normalen Coin-Preis),
+  danach braucht es das Abo.
+* **Booster ohne Abo-Abzeichen** sind für alle offen, so oft wie gewünscht —
+  z. B. **Gratis-Laden** kostet bei 3 Plätzen 25 statt 99 Coins.
 * Details siehe [Depot & Die Halle](../fleet/depot-hall.md).
