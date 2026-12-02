@@ -1,7 +1,7 @@
 # Städte- & Länder-Referenz
 
 Die Karte von VoltFracht umfasst spielbare Depot-Städte in ganz Europa,
-gruppiert nach Land. Das Freischalten eines Landes gewährt operativen
+gruppiert nach Land — insgesamt **104 Städte in 31 Ländern**, in denen Aufträge angenommen und abgeliefert werden können. Das Freischalten eines Landes gewährt operativen
 Zugang zu diesem Land plus allen direkt angrenzenden Nachbarländern —
 siehe [Erste Schritte](../getting-started/overview.md).
 
@@ -34,7 +34,7 @@ siehe [Erste Schritte](../getting-started/overview.md).
 | Serbia | Belgrade, Niš |
 | Slovakia | Bratislava, Košice |
 | Slovenia | Ljubljana |
-| Spain | Barcelona, Madrid, Seville, Valencia, Zaragoza |
+| Spain | Barcelona, Bilbao, Madrid, Seville, Valencia, Zaragoza |
 | Sweden | Gothenburg, Malmö, Stockholm |
 | Switzerland | Basel, Bern, Geneva, Zurich |
 | United Kingdom | Birmingham, Bristol, Cardiff, Edinburgh, Glasgow, Leeds, London, Manchester |

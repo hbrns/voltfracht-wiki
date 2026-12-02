@@ -1,7 +1,7 @@
 # Cities & Countries Reference
 
 VoltFracht's map spans Europe through a set of playable depot cities,
-grouped by country. Unlocking a country grants operational access to that
+grouped by country — in total **104 cities in 31 countries** where orders can be accepted and delivered. Unlocking a country grants operational access to that
 country plus all directly adjacent neighboring countries — see
 [Getting Started](../getting-started/overview.md).
 
@@ -34,7 +34,7 @@ country plus all directly adjacent neighboring countries — see
 | Serbia | Belgrade, Niš |
 | Slovakia | Bratislava, Košice |
 | Slovenia | Ljubljana |
-| Spain | Barcelona, Madrid, Seville, Valencia, Zaragoza |
+| Spain | Barcelona, Bilbao, Madrid, Seville, Valencia, Zaragoza |
 | Sweden | Gothenburg, Malmö, Stockholm |
 | Switzerland | Basel, Bern, Geneva, Zurich |
 | United Kingdom | Birmingham, Bristol, Cardiff, Edinburgh, Glasgow, Leeds, London, Manchester |

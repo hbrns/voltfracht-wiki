@@ -16,7 +16,7 @@ transit time is governed by five core real-world data feeds:
 
 | Data Layer | Primary Data Source | Scale & Coverage | In-Game Simulation Mechanics |
 | :--- | :--- | :--- | :--- |
-| **Charging Infrastructure** | **OpenChargeMap** | 12'481+ locations / 58'598+ plugs across 103 cities in 31 countries | Dictates charging station coordinates, plug power outputs (up to 600 kW), live plug occupancy, and queue timers. |
+| **Charging Infrastructure** | **OpenChargeMap** | 12'481+ locations / 58'598+ plugs across 104 cities in 31 countries | Dictates charging station coordinates, plug power outputs (up to 600 kW), live plug occupancy, and queue timers. |
 | **Energy Market Prices** | **ENTSO-E** | Daily spot market pricing across European bidding zones | Establishes dynamic electricity costs per kWh for each country, directly impacting trip profit margins. |
 | **Road Network Routing** | **OSRM Server** | Self-hosted Open Source Routing Machine mapping 31 nations | Calculates exact road distance, highway routes, and border crossings for heavy-duty electric trucks. |
 | **Live Traffic & Congestion** | **HERE Technologies** | Real-time European highway traffic & active roadworks | Dynamically adjusts transit times and introduces delay risks on heavily congested corridors. |

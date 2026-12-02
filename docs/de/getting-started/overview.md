@@ -144,7 +144,7 @@ Infrastrukturdaten Europas.
 
 | Datenebene | Primäre Quelle | Auswirkung im Spiel |
 | :--- | :--- | :--- |
-| **Ladeinfrastruktur** | **[OpenChargeMap](../getting-started/real-world-data.md)** | Abbildung von 12'481+ Ladestandorten und 58'598+ einzelnen Ladepunkten in 103 Städten in 31 Ländern. |
+| **Ladeinfrastruktur** | **[OpenChargeMap](../getting-started/real-world-data.md)** | Abbildung von 12'481+ Ladestandorten und 58'598+ einzelnen Ladepunkten in 104 Städten in 31 Ländern. |
 | **Strom-Spotpreise** | **ENTSO-E** | Dynamische, tägliche länderspezifische Spotpreise, die die Ladekosten pro kWh für jedes Land festlegen. |
 | **Straßenrouting** | **OSRM-Server** | Eigener Open-Source-Routing-Server für genaue europäische Straßennetz-Distanzen. |
 | **Verkehr & Staus** | **HERE Traffic** | Live-Europäischer Verkehrsfluss und aktive Baustellen, die Durchfahrtszeiten beeinflussen. |

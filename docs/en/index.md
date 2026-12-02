@@ -29,7 +29,7 @@ and coordinating with fellow dispatchers in competitive syndicates.
   unified account progression.
 * **Real-World Infrastructure**: Built directly on actual European geographic
   and logistics data sources—mapping over 12'000 charging locations and 58'000
-  charge points across 103 [cities](references/cities.md) in 31 countries.
+  charge points across 104 [cities](references/cities.md) in 31 countries.
 * **Real-Time Logistics Factors**: Payouts and range depend on real daily spot
   electricity prices, live traffic flow, roadworks, weather cycles, and
   Shuttle Radar Topography Mission (SRTM) terrain elevation profiles.

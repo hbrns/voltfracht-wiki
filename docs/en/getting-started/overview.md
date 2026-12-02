@@ -138,7 +138,7 @@ physics and real-time European infrastructure.
 
 | Data Layer | Primary Source | In-Game Simulation Effect |
 | :--- | :--- | :--- |
-| **Charging Network** | **[OpenChargeMap](../getting-started/real-world-data.md)** | Maps 12'481+ charging locations and 58'598+ individual charge points across 103 cities in 31 countries. |
+| **Charging Network** | **[OpenChargeMap](../getting-started/real-world-data.md)** | Maps 12'481+ charging locations and 58'598+ individual charge points across 104 cities in 31 countries. |
 | **Electricity Spot Prices** | **ENTSO-E** | Dynamic, daily country-specific spot prices that dictate charging cost per kWh. |
 | **Road Routing** | **OSRM Server** | Self-hosted Open Source Routing Machine for accurate European road network distances. |
 | **Traffic & Congestion** | **HERE Traffic** | Live European traffic feeds and roadwork delays affecting transit times. |

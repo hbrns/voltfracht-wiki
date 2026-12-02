@@ -30,7 +30,7 @@ absprechen.
   mit einheitlichem Kontofortschritt.
 * **Reale Infrastruktur**: Direkt auf Basis tatsächlicher europäischer Geografie-
   und Logistikdatenquellen aufgebaut – mit über 12'000 Ladestandorten und
-  58'000 Ladepunkten in 103 [Städten](references/cities.md) in 31 Ländern.
+  58'000 Ladepunkten in 104 [Städten](references/cities.md) in 31 Ländern.
 * **Echtzeit-Logistikfaktoren**: Auszahlungen und Reichweite hängen von
   täglichen Spot-Strompreisen, Live-Verkehrsfluss, Baustellen, Wetterzyklen
   und den Geländehöhenprofilen der Shuttle Radar Topography Mission ([SRTM](getting-started/real-world-data.md)) ab.
