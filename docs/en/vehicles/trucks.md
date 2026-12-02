@@ -67,7 +67,8 @@ All truck classes are affected by the same core performance variables:
 
 * **Payload Weight**: Heavier cargo increases energy consumption per km
 * **Topography**: [SRTM elevation data](../getting-started/real-world-data.md) affects battery drain on climbs and
-  recuperation on descents
+  recuperation on descents. Gradient is not measured point-by-point but as an **average over 4 km** (display up to
+  12%); elevation meters are spread over those 4 km — total energy consumption remains unchanged.
 * **Weather**: Temperature cycles impact battery efficiency and HVAC power draw
 * **Charging Infrastructure**: Plug availability and queue times affect route
   duration
