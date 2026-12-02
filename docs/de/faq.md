@@ -38,7 +38,7 @@ ist eine optimistische Schätzung.
   über ein Update hinweg offen lässt, erlebt ein automatisches Neuladen. Dabei
   geht nichts verloren: Fahrten, Aufträge und Geld liegen serverseitig.
 * **Tagesziele** werden um Mitternacht festgelegt; Änderungen sind erst ab
-  dann sichtbar — Berechnung siehe [Progression & Tagesziele](../mechanics/progression.md).
+  dann sichtbar — Berechnung siehe [Progression & Tagesziele](mechanics/progression.md).
 * Server-Updates werden in der Regel nachts eingespielt (kurze Downtime, z. B.
   01:00 oder 03:00 Uhr). Laufende Touren sind davon nicht betroffen.
 
