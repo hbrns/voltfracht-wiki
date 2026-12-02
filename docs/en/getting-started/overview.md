@@ -31,7 +31,9 @@ mobile devices:
     is non-compulsory; optional coin packs and the subscriptions
     **PRO (€4.99/month)** and **PRO+ (€14.99/month, since 0.19)** are available —
     details see [Premium, Coins & Boosters](../economy/premium.md) and the
-    [Release Log](../references/changelog.md). The game collects no personal
+    [Release Log](../references/changelog.md). The game is deliberately
+    **ad-free**, and progress is possible without paying: over 50% of the top
+    100 have never spent anything on the game. The game collects no personal
     user data from mobile clients.
 
 ---
