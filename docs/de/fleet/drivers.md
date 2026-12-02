@@ -18,6 +18,8 @@ die Umdrehzeiten und die Auftragsboni.
   * **Spezialist** (teuerster)
   * **Allrounder** (mittlerer Preis)
   * **Solide** (günstigster)
+* **Einweisung**: Die Fahrer-Einweisung wird nur noch angezeigt, wenn noch
+  keine Fahrer eingestellt sind (ab 02.12.2026).
 
 ### Fahrermarkt
 

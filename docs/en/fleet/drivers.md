@@ -17,6 +17,8 @@ affect vehicle battery efficiency, turnaround times, and contract bonuses.
   * **Specialist** (most expensive)
   * **Allrounder** (mid-range)
   * **Solid** (cheapest)
+* **Tutorial**: The driver tutorial is only shown when no drivers have been
+  hired yet (since 02.12.2026).
 
 ### Driver Market
 
