@@ -29,6 +29,19 @@ type, departure, destination, distance, and financial yields.
 * **Seasonal Event Cargo**: Event cargo (e.g. [Halloween pumpkins](../vehicles/special-events.md)) can be
   hauled without a license while the event is running.
 
+### Bonus Calculation
+
+Deal percentages, the syndicate bonus and the driver bonus each apply to the
+order's **base price** (the amount shown on the exchange) and are added side by
+side, not compounded. Charging costs do not reduce the base.
+
+**Example:** order €10,000 + deal 20 % (€2,000) + syndicate 5 % (€500) +
+driver 3 % (€300) = **€12,800**.
+
+If the **"double earnings"** booster is active, the base price is doubled — but
+the bonuses still apply to the original base price. On the delivery receipt,
+each bonus appears as its own line.
+
 ---
 
 ## The Three Order Visibility Filters
