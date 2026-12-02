@@ -7,6 +7,33 @@ VoltFracht, die europäische Elektro-Logistik-Simulation.
 
 ## 📜 Versionsverlaufshistorie
 
+### 02.12.2026 – Web-Update & neue Zielberechnung
+
+* **Web-Version (voltfracht.sgio.app)**:
+  * Wochenziele nach Flottengröße in der Weihnachts-Rangliste (Stufentabelle;
+    Bonus für alle, Übersicht vorerst nur im Web)
+  * Tacho zeigt das Tempo passend zum Schild
+  * Rangliste zeigt, wie viele Spieler insgesamt online sind; neue Einstellung
+    „Online-Status in Ranglisten zeigen" (Vorgabe aus)
+  * Neue Einstellung: LKW von Syndikatsmitgliedern auf der Karte ausblenden
+  * Beim Umplanen siehst du, wie voll jede andere Ladesäule ist
+  * E-Mail-Adresse direkt im Spiel änderbar
+  * Ladesäulen nennen die nächste Stadt in Klammern
+  * Sortierung „Nähe" rechnet vom richtigen LKW aus — auch wenn er gerade lädt
+  * Englische Oberfläche ohne deutsche Reste, englische Firmennamen-Vorschläge
+  * Syndikat: Offline-Zeiten der Mitglieder stimmen (gleiche Spende = gleicher Platz)
+  * Weitere Social-Links, darunter das Wiki
+  * Kleinere Korrekturen bei Belegen, Warnmeldungen (nicht mehr grün) und der
+    Tastatur auf dem Handy
+* **Tagesziele — neue Berechnung**: Einzelne starke Tage ziehen das Ziel nicht
+  mehr für die ganze Woche nach oben; verfehlte Ziele steigen am nächsten Tag
+  nicht weiter (gilt für alle drei Tagesziele) — Details siehe
+  [Progression & Tagesziele](../mechanics/progression.md)
+* **Routenplanung**: „Via-Route fehlgeschlagen"-Fehler nach einer serverseitigen
+  Änderung um 94 % zurückgegangen (bei gleicher Last)
+* **App-Update**: wird heute Nachmittag bei Apple und Google eingereicht; die
+  Dauer der Store-Prüfung kann nicht beeinflusst werden
+
 ### Version 0.21 – Performance & Sharding (ab 21. November 2026)
 
 Reines Performance-Update ohne neue Spielinhalte: Die Last wird nicht mehr
