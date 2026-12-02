@@ -7,32 +7,6 @@ the European electric logistics simulation.
 
 ## 📜 Version Release History
 
-### 02.12.2026 — Web Update & New Goal Calculation
-
-* **Web version (voltfracht.sgio.app)**:
-  * Weekly goals based on fleet size in the Christmas leaderboard (tier table;
-    bonus for everyone, overview for now web-only)
-  * Speedometer shows the speed matching the road sign
-  * Leaderboard shows how many players are online in total; new setting
-    "Show online status in leaderboards" (default off)
-  * New setting: hide syndicate members' trucks on the map
-  * When replanning, you see how full each other charging station is
-  * Email address can be changed directly in-game
-  * Charging stations show the nearest city in parentheses
-  * "Nearest" sorting calculates from the correct truck — even while it is charging
-  * English interface without German leftovers, English company name suggestions
-  * Syndicate: members' offline times are now in sync (same donation = same rank)
-  * More social links, including the wiki
-  * Smaller fixes for receipts, warnings (no longer green) and the mobile keyboard
-* **Daily goals — new calculation**: individual strong days no longer push the
-  goal up for the whole week; missed goals do not increase further the next day
-  (applies to all three daily goals) — details see
-  [Progression & Daily Goals](../mechanics/progression.md)
-* **Route planning**: "Via route failed" errors dropped by 94% after a
-  server-side change (under the same load)
-* **App update**: submitted to Apple and Google this afternoon; the store review
-  duration cannot be influenced
-
 ### Version 0.21 — Performance & Sharding (from 21 November 2026)
 
 Pure performance update with no new game content: load is now distributed
@@ -64,7 +38,7 @@ across processes instead of being optimized away.
   another one is chosen automatically; database significantly relieved.
 * **23 Nov 2026:** Server update after the split, database limit reached and
   raised; milestone: the 4,000th freight company was welcomed.
-* **02 Dec 2026:** Christmas action: additional **weekly goals scaled by fleet
+* **0.21.184 (02 Dec 2026):** Christmas action: additional **weekly goals scaled by fleet
   size** (action points per truck in five tiers, up to €45,000 and 450 coins
   per week — the fleet at the weekend counts). Routing fix for "route not
   calculable" (often Spain, Slovenia, Balkans): the calculation is retried
@@ -74,6 +48,17 @@ across processes instead of being optimized away.
   on the map; replanning at an occupied charger shows how full each
   alternative is; faster finance statistics; fully English UI; community
   links incl. the wiki in the menu.
+  Additional web update: speedometer shows the speed matching the road sign;
+  charging stations show the nearest city in parentheses; "nearest" sorting
+  calculates from the correct truck — even while it is charging; syndicate
+  members' offline times are now in sync (equal donation = equal rank);
+  smaller fixes for receipts and the mobile keyboard. **Daily goals — new
+  calculation**: strong days no longer push the goal up for the whole week,
+  missed goals do not increase further the next day (all three daily goals) —
+  see [Progression & Daily Goals](../mechanics/progression.md). Route
+  planning: "via route failed" errors down 94% after a server-side change.
+  App update submitted to Apple and Google; the store review duration cannot
+  be influenced.
 
 ### Version 0.20 — Syndicate Chat & Server Optimization (18 November 2026)
 
