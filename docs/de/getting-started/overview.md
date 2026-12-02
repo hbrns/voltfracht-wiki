@@ -33,6 +33,9 @@ und Mobilgeräten konzipiert:
   **PRO (4,99 €/Monat)** und **PRO+ (14,99 €/Monat, seit 0.19)** sind
   verfügbar — Details siehe [Premium, Coins & Booster](../economy/premium.md)
   und [Release-Protokoll](../references/changelog.md).
+  Das Spiel ist bewusst **werbefrei**, und Fortschritt ist ohne Zahlung
+  erreichbar: Über 50 % der Top 100 haben bislang nie etwas für das Spiel
+  ausgegeben.
   Das Spiel sammelt keine persönlichen Benutzerdaten von Mobilclients.
 
 ---
