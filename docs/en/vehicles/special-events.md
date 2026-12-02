@@ -27,6 +27,9 @@ trucks of the Frost series, and a leaderboard.
 ### Rewards & Leaderboard
 
 * Rewards reach rank 100 (at Halloween only the top 10 received rewards).
+* **Weekly goals (from 02 Dec 2026)**: In addition to the leaderboard there are
+  weekly goals scaled by fleet size — action points per truck in five tiers, up
+  to €45,000 and 450 coins per week (the fleet at the weekend counts).
 * [Fair play](../economy/fair-play.md): no buying of ranks — during the Halloween event 6 of the top 10
   had spent nothing, and all 614 participants received rewards.
 
@@ -107,6 +110,30 @@ a special launch window with Version 0.15.
 This limited edition vehicle features unique livery and was available for
 Coins only, once per account. After the 30-day window expired, the Early Bird
 7S can only be obtained through the [Used Truck Marketplace](../fleet/marketplace.md) from other players.
+
+---
+
+## Event Rewards (from December 2026)
+
+In addition to the leaderboard there is a **tiered reward based on collected
+action points** — accessible to all players, regardless of fleet size or rank:
+
+| Points | Reward |
+| :--- | :--- |
+| 10,000 | €10,000 + 10 coins |
+| 30,000 | €25,000 + 20 coins |
+| 75,000 | €100,000 + 25 coins |
+| 200,000 | €150,000 + 40 coins |
+| 450,000 | Special truck |
+| 750,000 | €250,000 + 50 coins |
+| 1,500,000 | Special driver |
+| 2,500,000 | Choice: special truck or special driver |
+
+* **Special trucks and drivers** are exclusive rewards: not obtainable with
+  coins or via the [Used Truck Marketplace](../fleet/marketplace.md), and not
+  transferable to other players.
+* **Event orders** are capped at **26 t** (possibly lower depending on the
+  event) and at **5–6 simultaneous trips**, so small fleets have a fair chance.
 
 ---
 

@@ -28,6 +28,9 @@ Aktions-LKWs der Frost-Serie und einer Rangliste.
 ### Belohnungen & Rangliste
 
 * Belohnungen reichen bis Platz 100 (bei Halloween gingen sie nur an die Top 10).
+* **Wochenziele (ab 02.12.2026)**: Zusätzlich zur Rangliste gibt es Wochenziele
+  nach Flottengröße — Aktionspunkte je LKW in fünf Stufen, bis zu 45'000 € und
+  450 Coins pro Woche (maßgeblich ist die Flotte am Wochenende).
 * [Fair Play](../economy/fair-play.md): Kein Kauf von Plätzen — bei der Halloween-Aktion hatten 6 der
   10 Top-Platzierungen nichts ausgegeben, und alle 614 Teilnehmer erhielten
   Belohnungen.
@@ -105,6 +108,32 @@ eines speziellen Startfensters verfügbar ist.
   [Gebrauchtwagenmarkt](../fleet/marketplace.md) von anderen Spielern erhältlich
 * **Marktstatus**: Als seltenes Sammlerstück wird sein Marktwert auf dem
   [Gebrauchtwagenmarkt](../fleet/marketplace.md) durch Angebot und Nachfrage bestimmt
+
+---
+
+## Event-Belohnungen (ab Dezember 2026)
+
+Neben der Rangliste gibt es eine **gestufte Belohnung nach gesammelten
+Aktionspunkten** — für alle Spieler zugänglich, unabhängig von Flottengröße
+oder Rang:
+
+| Punkte | Belohnung |
+| :--- | :--- |
+| 10'000 | 10'000 € + 10 Coins |
+| 30'000 | 25'000 € + 20 Coins |
+| 75'000 | 100'000 € + 25 Coins |
+| 200'000 | 150'000 € + 40 Coins |
+| 450'000 | Besonderer LKW |
+| 750'000 | 250'000 € + 50 Coins |
+| 1'500'000 | Besonderer Fahrer |
+| 2'500'000 | Wahl: besonderer LKW oder besonderer Fahrer |
+
+* **Besondere LKW und Fahrer** sind exklusive Belohnungen: nicht über Coins oder
+  den [Gebrauchtwagenmarkt](../fleet/marketplace.md) erhältlich und nicht an
+  andere Spieler übertragbar.
+* **Event-Aufträge** sind auf **maximal 26 t** begrenzt (eventabhängig ggf.
+  geringer) und auf **5–6 simultane Fahrten**, damit auch kleine Flotten faire
+  Chancen haben.
 
 ---
 
