@@ -67,7 +67,8 @@ Alle LKW-Klassen werden von denselben Kern-Leistungsvariablen beeinflusst:
 
 * **Nutzlastgewicht**: Schwere Fracht erhöht den Energieverbrauch pro km
 * **Topografie**: [SRTM-Höhendaten](../getting-started/real-world-data.md) beeinflussen den Akku-Verbrauch bei Steigungen
-  und die Energierückgewinnung bei Gefällen
+  und die Energierückgewinnung bei Gefällen. Die Steigung wird nicht punktuell gemessen, sondern als **Mittelwert über 4 km**
+  (Anzeige bis 12 %); die Höhenmeter werden über diese 4 km verteilt — der Gesamtenergieverbrauch bleibt dadurch unverändert.
 * **Wetter**: Temperaturzyklen beeinflussen die Batterieeffizienz und den
   HVAC-Stromverbrauch
 * **Ladeinfrastruktur**: Steckerverfügbarkeit und Warteschlangen beeinflussen
