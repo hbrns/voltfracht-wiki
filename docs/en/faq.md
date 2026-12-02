@@ -35,7 +35,8 @@ is an optimistic estimate.
 * After a server update you should **reload the page** — if you keep the page
   open across an update, it reloads automatically. Nothing is lost: trips,
   orders, and money are stored server-side.
-* **Daily goals** are set at midnight; changes only become visible from then on.
+* **Daily goals** are set at midnight; changes only become visible from then on —
+  calculation see [Progression & Daily Goals](../mechanics/progression.md).
 * Server updates are usually deployed at night (short downtime, e.g. 01:00 or
   03:00). Ongoing trips are not affected.
 
