@@ -39,6 +39,16 @@ wegoptimiert, sondern auf mehrere Prozesse verteilt.
   eine andere Säule gesucht; Datenbank deutlich entlastet.
 * **23.11.2026:** Serverupdate nach dem Split, Datenbanklimit erreicht und
   angehoben; Meilenstein: die 4.000. Spedition wurde begrüßt.
+* **02.12.2026:** Weihnachtsaktion: zusätzliche **Wochenziele nach
+  Flottengröße** (Aktionspunkte je LKW in fünf Stufen, bis zu 45'000 € und
+  450 Coins pro Woche — maßgeblich ist die Flotte am Wochenende). Routing-Fix
+  für „Route nicht berechenbar“ (häufig Spanien, Slowenien, Balkan): die
+  Berechnung wird mit Wendemanövern wiederholt. Sparziel-Preise zählen nur
+  noch die gespendeten Punkte, Prestige-Punkte nicht mehr. Online-Status in
+  Ranglisten nur noch bei expliziter Aktivierung (Vorgabe: aus); LKW von
+  Syndikatsmitgliedern auf der Karte ausblendbar; Umplanung an belegter Säule
+  zeigt den Füllstand der Alternativen; schnellere Finanzstatistik;
+  vollständig englische Oberfläche; Community-Links inkl. Wiki im Menü.
 
 ### Version 0.20 – Syndikats-Chat & Server-Optimierung (18. November 2026)
 

@@ -38,6 +38,16 @@ across processes instead of being optimized away.
   another one is chosen automatically; database significantly relieved.
 * **23 Nov 2026:** Server update after the split, database limit reached and
   raised; milestone: the 4,000th freight company was welcomed.
+* **02 Dec 2026:** Christmas action: additional **weekly goals scaled by fleet
+  size** (action points per truck in five tiers, up to €45,000 and 450 coins
+  per week — the fleet at the weekend counts). Routing fix for "route not
+  calculable" (often Spain, Slovenia, Balkans): the calculation is retried
+  with U-turns. Savings-goal prices now count only donated points, prestige
+  points no longer count. Online status in leaderboards only shown when
+  explicitly enabled (default: off); syndicate members' trucks can be hidden
+  on the map; replanning at an occupied charger shows how full each
+  alternative is; faster finance statistics; fully English UI; community
+  links incl. the wiki in the menu.
 
 ### Version 0.20 — Syndicate Chat & Server Optimization (18 November 2026)
 
