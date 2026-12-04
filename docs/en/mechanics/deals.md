@@ -61,3 +61,19 @@ the available deals fall into the high range.
   **direct deal indicators**.
 * Active deals offer **quick links** into the freight exchange search for
   that city.
+
+---
+
+## 5. Bonus Calculation
+
+Deal percentages, the syndicate bonus and the driver bonus each apply to the
+order's **base price** (the amount shown on the exchange) and are added side by
+side, not compounded. Charging costs do not reduce the base. See also
+[Bonus Calculation at the freight exchange](./freight-exchange.md#bonus-calculation).
+
+**Example:** order €10,000 + deal 20 % (€2,000) + syndicate 5 % (€500) +
+driver 3 % (€300) = **€12,800**.
+
+If the **"double earnings"** booster is active, the base price is doubled — but
+the bonuses still apply to the original base price. On the delivery receipt,
+each bonus appears as its own line.

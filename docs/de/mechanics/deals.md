@@ -61,3 +61,19 @@ der verfügbaren Deals hoch.
   **direkte Deal-Indikatoren**.
 * Aktive Deals bieten **Schnell-Links** in die Frachtenbörsen-Suche für
   diese Stadt.
+
+---
+
+## 5. Bonus-Berechnungsweise
+
+Deal-Prozente, Syndikatsbonus und Fahrerbonus rechnen jeweils auf den
+**Grundpreis** des Auftrags (den Betrag, der in der Börse steht) und werden
+nebeneinander addiert, nicht aufeinander aufgeschlagen. Ladekosten verkleinern
+die Basis nicht. Siehe auch [Bonus-Berechnungsweise in der Frachtenbörse](./freight-exchange.md#bonus-berechnungsweise).
+
+**Beispiel:** Auftrag 10'000 € + Deal 20 % (2'000 €) + Syndikat 5 % (500 €) +
+Fahrer 3 % (300 €) = **12'800 €**.
+
+Ist der Booster **„doppelte Einnahmen"** aktiv, wird der Grundpreis verdoppelt
+— die Boni rechnen aber weiterhin auf den ursprünglichen Grundpreis. Im Beleg
+erscheint jeder Bonus als eigene Zeile.
