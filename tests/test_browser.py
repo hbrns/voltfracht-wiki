@@ -9,9 +9,9 @@ sitemap lookup misses). Only a real browser proves the click lands on the
 same page in the other language.
 
 Regression covered (reported 2026-11-30): clicking "Deutsch" on
-/voltfracht-wiki/en/mechanics/freight-exchange/ ended up at
+/voltfracht-wiki/en/02-mechanics/freight-exchange/ ended up at
 /voltfracht-wiki/de/ (language root) instead of
-/voltfracht-wiki/de/mechanics/freight-exchange/.
+/voltfracht-wiki/de/02-mechanics/freight-exchange/.
 
 Setup (once):  .venv/bin/pip install -U -r requirements.txt   # installs playwright
                .venv/bin/playwright install chromium            # browser binary
@@ -36,10 +36,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PREFIX = "/voltfracht-wiki/"  # serve site/ under this path, like GitHub Pages
 
 SWITCH_CASES = [
-    ("en/mechanics/freight-exchange/", "de"),
-    ("en/fleet/drivers/", "de"),
-    ("de/mechanics/deals/", "en"),
-    ("de/references/changelog/", "en"),
+    ("en/02-mechanics/freight-exchange/", "de"),
+    ("en/05-fleet/drivers/", "de"),
+    ("de/02-mechanics/deals/", "en"),
+    ("de/08-references/changelog/", "en"),
 ]
 
 
@@ -140,17 +140,20 @@ class BrowserLanguageSwitchTest(unittest.TestCase):
             page.wait_for_timeout(2500)
 
         nav_click("Häufige Fragen")
-        self.assertEqual(page.url.rstrip("/") + "/", self.base + "de/faq/")
+        self.assertEqual(page.url.rstrip("/") + "/", self.base + "de/90-faq/")
         nav_click("Häufige Fragen")  # clicking again stays on the same page
-        self.assertEqual(page.url.rstrip("/") + "/", self.base + "de/faq/")
+        self.assertEqual(page.url.rstrip("/") + "/", self.base + "de/90-faq/")
         switch_lang("en")
-        self.assertEqual(page.url.rstrip("/") + "/", self.base + "en/faq/")
+        self.assertEqual(page.url.rstrip("/") + "/", self.base + "en/90-faq/")
+        # the section link is labelled with the dir name, so "Getting
+        # Started" first matches the overview page ("... Getting Started
+        # Guide") inside the 01-getting-started section
         nav_click("Getting Started")
         self.assertEqual(page.url.rstrip("/") + "/",
-                         self.base + "en/getting-started/overview/")
+                         self.base + "en/01-getting-started/overview/")
         switch_lang("de")
         self.assertEqual(page.url.rstrip("/") + "/",
-                         self.base + "de/getting-started/overview/")
+                         self.base + "de/01-getting-started/overview/")
         page.close()
 
     def test_content_crosslink_toc_anchor_footer_and_back(self):
@@ -159,8 +162,8 @@ class BrowserLanguageSwitchTest(unittest.TestCase):
         browser back button after instant navigation."""
         page = self.context.new_page()
 
-        # in-content cross-link on de/faq (links to another de page)
-        page.goto(self.base + "de/faq/", wait_until="networkidle", timeout=30000)
+        # in-content cross-link on de/90-faq (links to another de page)
+        page.goto(self.base + "de/90-faq/", wait_until="networkidle", timeout=30000)
         href = page.evaluate(
             """() => {
                  // note: the theme rewrites link hrefs to absolute URLs at
@@ -172,24 +175,24 @@ class BrowserLanguageSwitchTest(unittest.TestCase):
                        const u = new URL(x.getAttribute('href'), location.href);
                        return u.origin === location.origin
                               && u.pathname.includes('/de/')
-                              && !u.pathname.endsWith('/de/faq/')
+                              && !u.pathname.endsWith('/de/90-faq/')
                               && !u.pathname.includes('#');
                      } catch (e) { return false; }
                    });
                  if (a) { a.click(); return a.getAttribute('href'); } return null; }""")
-        self.assertIsNotNone(href, "no in-content cross-link found on de/faq")
+        self.assertIsNotNone(href, "no in-content cross-link found on de/90-faq")
         page.wait_for_timeout(2000)
         self.assertIn("/de/", page.url)
         self.assertNotIn("/en/", page.url)
-        self.assertNotEqual(page.url.rstrip("/") + "/", self.base + "de/faq/")
+        self.assertNotEqual(page.url.rstrip("/") + "/", self.base + "de/90-faq/")
 
         # back button returns to the FAQ page after instant navigation
         page.go_back()
         page.wait_for_timeout(2000)
-        self.assertEqual(page.url.rstrip("/") + "/", self.base + "de/faq/")
+        self.assertEqual(page.url.rstrip("/") + "/", self.base + "de/90-faq/")
 
         # TOC anchor click on the changelog (long page)
-        page.goto(self.base + "de/references/changelog/",
+        page.goto(self.base + "de/08-references/changelog/",
                   wait_until="networkidle", timeout=30000)
         clicked = page.evaluate(
             """() => {
@@ -199,12 +202,14 @@ class BrowserLanguageSwitchTest(unittest.TestCase):
         if clicked:
             page.wait_for_timeout(1500)
             self.assertIn("#", page.url)
-            self.assertTrue(page.url.startswith(self.base + "de/references/changelog/"))
+            self.assertTrue(page.url.startswith(
+                self.base + "de/08-references/changelog/"))
 
-        # footer pager stays in-language: on de/mechanics/deals the next
+        # footer pager stays in-language: on de/02-mechanics/deals the next
         # footer link must be another de page; on the last de page
-        # (de/vehicles/trucks) there must be NO next footer link at all
-        page.goto(self.base + "de/mechanics/deals/", wait_until="networkidle",
+        # (de/90-faq/ — a dir, so it sorts after 08-references; top-level
+        # FILES would sort before the dirs) there must be NO next link at all
+        page.goto(self.base + "de/02-mechanics/deals/", wait_until="networkidle",
                   timeout=30000)
         nxt = page.evaluate(
             """() => { const a = document.querySelector('a.md-footer__link--next');
@@ -212,7 +217,7 @@ class BrowserLanguageSwitchTest(unittest.TestCase):
         if nxt:
             page.wait_for_timeout(2000)
             self.assertIn("/de/", page.url, "footer next crossed language")
-        page.goto(self.base + "de/vehicles/trucks/", wait_until="networkidle",
+        page.goto(self.base + "de/90-faq/", wait_until="networkidle",
                   timeout=30000)
         has_next = page.evaluate(
             "() => !!document.querySelector('a.md-footer__link--next')")

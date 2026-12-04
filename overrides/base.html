@@ -47,7 +47,9 @@
       {% set curns2 = namespace(cur='') %}
       {% for alt in config.extra.alternate %}
         {% set seg2 = alt.lang ~ '/' %}
-        {% if seg2 ~ (purl2 | replace(seg2, '')) == purl2 %}
+        {#- prefix test by slicing, not replace(): 'de/' also occurs inside
+            e.g. 'progression-guide/' and replace() would strip that too -#}
+        {% if purl2[:(alt.lang | length) + 1] == seg2 %}
           {% set curns2.cur = alt.lang %}
         {% endif %}
       {% endfor %}
@@ -58,10 +60,10 @@
           {% if seg2 != curns2.cur ~ '/' %}
             {% set pu = pns2.prev.url | d('') if pns2.prev else '' %}
             {% set nu = pns2.next.url | d('') if pns2.next else '' %}
-            {% if pu and seg2 ~ (pu | replace(seg2, '')) == pu %}
+            {% if pu and pu[:(alt.lang | length) + 1] == seg2 %}
               {% set pns2.prev = none %}
             {% endif %}
-            {% if nu and seg2 ~ (nu | replace(seg2, '')) == nu %}
+            {% if nu and nu[:(alt.lang | length) + 1] == seg2 %}
               {% set pns2.next = none %}
             {% endif %}
           {% endif %}
@@ -84,9 +86,8 @@
         {% set ns = namespace(rest='') %}
         {% for alt in config.extra.alternate %}
           {% set seg = alt.lang ~ '/' %}
-          {% set stripped = purl | replace(seg, '') %}
-          {% if seg ~ stripped == purl %}
-            {% set ns.rest = stripped %}
+          {% if purl[:(alt.lang | length) + 1] == seg %}
+            {% set ns.rest = purl[(alt.lang | length) + 1:] %}
           {% endif %}
         {% endfor %}
         {% for alt in config.extra.alternate %}

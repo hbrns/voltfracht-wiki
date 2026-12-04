@@ -27,6 +27,12 @@
       {% set tns.t = alt.name %}
     {% endif %}
   {% endfor %}
+  {#- A section whose ONLY child is its index page (e.g. 90-faq/) is effectively
+      a single page — label the link with the index page's title, not the dir
+      name ("90 faq"). Multi-child sections keep the dir-name label. -#}
+  {% if nav_item.is_index and ref.children is defined and (ref.children | length) == 1 %}
+    {% set tns.t = nav_item.title %}
+  {% endif %}
   {{ tns.t }}
 {% endmacro %}
 {% macro render_content(nav_item, ref) %}

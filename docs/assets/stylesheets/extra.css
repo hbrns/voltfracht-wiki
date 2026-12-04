@@ -1,0 +1,30 @@
+/* Truck images: fixed display size on every page (files are 800x450). */
+img[src*="/trucks/"] {
+  width: 480px;
+  height: auto;
+}
+
+/* Event trailer images: half size, centered (files are 800x450). */
+img[src*="-trailer"] {
+  display: block;
+  width: 400px;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Deals Europe map (SVG, natural 713x1000): two thirds of natural size. */
+img[src*="deals-map"] {
+  width: 475px;
+  height: auto;
+}
+
+/* Event cargo images: inline row, uncentered; the row is capped at the
+   banner width (800px) and each image is 24% so all four fit in one row. */
+p:has(> img[src*="-cargo"]) {
+  max-width: 800px;
+}
+img[src*="-cargo"] {
+  width: 24%;
+  height: auto;
+}

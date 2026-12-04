@@ -176,7 +176,6 @@ Section 2 -- Scope.
           (4) never produces Adapted Material.
 
        5. Downstream recipients.
-
             a. Offer from the Licensor -- Licensed Material. Every
                recipient of the Licensed Material automatically
                receives an offer from the Licensor to exercise the

@@ -12,13 +12,14 @@
 {#- Show only the current language's top-level tree (de/ or en/) in the nav.
     The root index page and 404 (no language prefix in page.url) show both.
     Filter-only Jinja: sandboxed env has no string methods and no `match` test;
-    "x starts with seg" is tested as `seg ~ (x | replace(seg, '')) == x`.
+    "x starts with seg" is tested by slicing `x[:(alt.lang | length) + 1] == seg`
+    (replace() would also strip 'de/' inside e.g. 'progression-guide/').
     Loop-scoped {% set %} needs namespace(). -#}
 {% set purl = page.url or '' %}
 {% set curns = namespace(cur='') %}
 {% for alt in config.extra.alternate %}
   {% set seg = alt.lang ~ '/' %}
-  {% if seg ~ (purl | replace(seg, '')) == purl and curns.cur == '' %}
+  {% if purl[:(alt.lang | length) + 1] == seg and curns.cur == '' %}
     {% set curns.cur = alt.lang %}
   {% endif %}
 {% endfor %}
@@ -37,8 +38,8 @@
     {% set keep = namespace(v=true) %}
     {% for alt in config.extra.alternate %}
       {% set seg = alt.lang ~ '/' %}
-      {% if seg ~ (u | replace(seg, '')) == u %}
-        {% if not ((curns.cur ~ '/') ~ (u | replace(curns.cur ~ '/', '')) == u) %}
+      {% if u[:(alt.lang | length) + 1] == seg %}
+        {% if not u[:(curns.cur | length) + 1] == curns.cur ~ '/' %}
           {% set keep.v = false %}
         {% endif %}
       {% endif %}

@@ -82,6 +82,7 @@ Style:
 
 - Source pages are in [Markdown](https://en.wikipedia.org/wiki/Markdown) (.md)
   format
+
 - Line length: 80 characters
 
 ## AI-Assisted Contributions
@@ -134,6 +135,7 @@ or decision makers.
 4. Commit with a message following the
    [Conventional Commits v1.0.0](https://www.conventionalcommits.org/en/v1.0.0/)
    specification.
+
 5. Open a Pull Request.
 
 Commit messages MUST follow the format:
@@ -143,11 +145,14 @@ type(scope): description
 ```
 
 Where:
+
 - `type` is required and indicates the kind of change
   (e.g., `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `chore`)
+
 - `(scope)` may be provided after a type. A scope must consist of a noun
   describing a section of the codebase surrounded by parenthesis, e.g.,
   fix(assets):
+
 - The colon `: ` and space after the type are required
 - `description` is a concise, imperative-style summary of the change
 

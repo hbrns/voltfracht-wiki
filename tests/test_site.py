@@ -279,8 +279,8 @@ class SiteTest(unittest.TestCase):
     # -- nav must stay auto-generated (prev/next on every page) ------------
 
     def test_prev_next_present(self):
-        for rel in ("de/mechanics/deals/index.html",
-                    "en/fleet/drivers/index.html"):
+        for rel in ("de/02-mechanics/deals/index.html",
+                    "en/05-fleet/drivers/index.html"):
             html = read_page(rel)
             self.assertIn('rel="prev"', html, rel)
             self.assertIn('rel="next"', html, rel)
@@ -308,7 +308,7 @@ class SiteTest(unittest.TestCase):
 
     def test_header_nav_has_no_external_links(self):
         """Regression: the 4 external app-store links were removed from nav."""
-        for rel in ("de/index.html", "en/mechanics/deals/index.html"):
+        for rel in ("de/index.html", "en/02-mechanics/deals/index.html"):
             for h in nav_link_hrefs(read_page(rel)):
                 self.assertFalse(h.startswith(("http:", "https:")),
                                  f"{rel}: external link in nav: {h}")
@@ -377,8 +377,8 @@ class SiteTest(unittest.TestCase):
         self.assertEqual(broken, [], f"broken rendered links: {broken[:20]}")
 
     def test_store_links_present(self):
-        for rel in ("de/getting-started/overview/index.html",
-                    "en/getting-started/overview/index.html",
+        for rel in ("de/01-getting-started/overview/index.html",
+                    "en/01-getting-started/overview/index.html",
                     "de/index.html", "en/index.html"):
             html = read_page(rel)
             self.assertIn("https://apps.apple.com/app/id6795641452", html, rel)

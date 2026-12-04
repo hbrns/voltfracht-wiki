@@ -1,0 +1,11 @@
+{
+  "name": "voltfracht-wiki",
+  "private": true,
+  "description": "VoltFracht community wiki (Zensical site). Node tooling is only used for the markdownlint gate (see scripts/lint-markdown.sh and tests/test_markdownlint.py).",
+  "scripts": {
+    "lint:md": "markdownlint --config .markdownlint.json docs"
+  },
+  "devDependencies": {
+    "markdownlint-cli": "^0.50.1"
+  }
+}

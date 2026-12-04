@@ -41,6 +41,7 @@ Two layers; both build `site/` via `zensical build --clean` first:
 - `tests/test_site.py` — static checks on the built HTML (language-switch
   hrefs, sidebar nav, prev/next links, internal links, theme features).
   Stdlib only.
+
 - `tests/test_browser.py` — real-browser regression test (playwright) that
   clicks the header language switcher and asserts the resulting URL keeps
   the page path (regression: switching on a sub-page used to land on the

@@ -19,9 +19,9 @@
         {% set ns = namespace(rest='') %}
         {% for alt in config.extra.alternate %}
           {% set seg = alt.lang ~ '/' %}
-          {% set stripped = purl | replace(seg, '') %}
-          {% if seg ~ stripped == purl %}
-            {% set ns.rest = stripped %}
+          {#- slicing, not replace(): 'en/' also occurs inside 'halloween/' -#}
+          {% if purl[:(alt.lang | length) + 1] == seg %}
+            {% set ns.rest = purl[(alt.lang | length) + 1:] %}
           {% endif %}
         {% endfor %}
         {% for alt in config.extra.alternate %}
