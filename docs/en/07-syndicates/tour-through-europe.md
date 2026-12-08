@@ -26,6 +26,13 @@ individual dispatch choices.
 * **New Round at Midnight UTC**: Every night at midnight (UTC) the syndicate
   gets a new round; each leg's destination is the next leg's start.
 
+* **First tour on first open**: The tour is generated not only at night but
+  when the game is first opened each day — right after founding or joining,
+  just like for existing syndicates.
+
+* **Release on leaving**: A leg claimed by a member who has left is
+  automatically released again.
+
 * **Payload Requirement**: You need a truck with enough payload for a leg —
   without one there is no "Take" button. The "Drivable" filter shows only
   the legs you can take right now. Take one leg at a time; completed legs

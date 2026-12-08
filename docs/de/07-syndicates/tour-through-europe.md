@@ -30,6 +30,13 @@ Fortschrittsverfolgung mit individuellen Dispatching-Entscheidungen.
   das Syndikat eine neue Rundtour; das Ziel einer Etappe ist der Start der
   nächsten.
 
+* **Erste Tour beim ersten Öffnen**: Die Tour wird nicht erst nachts, sondern
+  beim ersten Öffnen des Spiels am Tag generiert — direkt nach Gründung oder
+  Beitritt ebenso wie bei bestehenden Syndikaten.
+
+* **Freigabe bei Austritt**: Eine Etappe, die ein ausgetretenes Mitglied
+  angenommen hatte, wird automatisch wieder freigegeben.
+
 * **Nutzlast-Voraussetzung**: Für eine Etappe brauchst du einen LKW mit
   passender Nutzlast — sonst gibt es keinen Annehmen-Knopf. Der Filter
   „Fahrbar" zeigt nur die Etappen, die du gerade nehmen kannst. Nimm eine
