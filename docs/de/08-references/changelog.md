@@ -68,6 +68,33 @@ wegoptimiert, sondern auf mehrere Prozesse verteilt.
   um 94 % zurückgegangen. App-Update bei Apple und Google eingereicht; die
   Dauer der Store-Prüfung kann nicht beeinflusst werden.
 
+* **0.21.210 (2026-12-05):** Neue **Syndikats-Nachfolge** (Details siehe
+  [Syndikats-Rollen](../07-syndicates/roles.md)): Der Kassenwart kann nach
+  7 Tagen Inaktivität des Leiters die Führung per Knopfdruck übernehmen (Knopf
+  zuerst im Web, in der App mit dem nächsten App-Update); nach 14 Tagen
+  übernimmt das Spiel automatisch (bisher 30 Tage) — an den Kassenwart, falls
+  dieser online war, sonst an das Mitglied mit der längsten Mitgliedschaft und
+  Online-Zeit. Der Wechsel steht im Logbuch; bei Leitern, die länger als
+  14 Tage nicht online waren, greift die Regel direkt ab dem Update. Außerdem
+  weniger GPU-Last (Ablaufleiste, Fortschrittsleisten und Energie-Anzeige
+  zeichnen sich seltener neu) und Fehlerberichte mitsamt der letzten
+  Grafik-Abstürze bei Kartenabstürzen (Android).
+
+* **Nachtupdate 2026-12-07 (ca. 03:00 Uhr):** LKW mit leerem Akku **warten an
+  der Säule**, statt zwischen zwei vollen Säulen hin- und herzupendeln;
+  kleine Säulen haben seitdem mindestens **4 Plätze**, und Routen meiden volle
+  Säulen stärker (wirkt sofort, auch für bereits wartende LKW —
+  Warteschlangen in Ankunftsreihenfolge kommen mit dem nächsten großen Update).
+  Der Ladeziel-Regler springt bei höherem Ist-Ladestand zurück, der Hinweis
+  wird ehrlicher. **Weihnachts-Wochenziele**: Ab der 2. Abrechnungswoche
+  zählen alle LKW inklusive Halle, gedeckelt auf die Stellplatzanzahl
+  (App-Beschreibung folgt erst mit 0.22). **Syndikats-Tour**: Die Tour wird
+  beim ersten Öffnen am Tag generiert — auch direkt nach Gründung oder
+  Beitritt — und Etappen ausgetretener Mitglieder werden automatisch
+  freigegeben. Weniger GPU-Last im Browser (die Karte zeichnet nur noch bei
+  Bedarf neu) und eine gleichmäßigere Server-Verteilung gegen träges
+  Abschicken.
+
 ### Version 0.20 – Syndikats-Chat & Server-Optimierung (2026-11-18)
 
 * **Syndikats-Chat mit Direktnachrichten** (zunächst nur im Browser, Apps mit

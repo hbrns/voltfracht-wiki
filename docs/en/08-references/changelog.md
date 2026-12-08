@@ -67,6 +67,32 @@ across processes instead of being optimized away.
   App update submitted to Apple and Google; the store review duration cannot
   be influenced.
 
+* **0.21.210 (2026-12-05):** New **syndicate succession rules** (details:
+  [Syndicate Roles](../07-syndicates/roles.md)): The treasurer can take over
+  leadership with one button press after 7 days of leader inactivity (button
+  first in the web client, in the app with the next app update); after 14 days
+  the game takes over automatically (previously 30 days) — handing leadership
+  to the treasurer if they were online, otherwise to the member with the
+  longest membership and online time. The change is recorded in the log; for
+  leaders inactive for more than 14 days, the rule applies immediately from
+  the update. Also less GPU load (progress bars and the energy display redraw
+  less often) and error reports now include the last graphics crashes when
+  the map crashes (Android).
+
+* **Night update 2026-12-07 (approx. 03:00):** Trucks with an empty battery
+  now **wait at the charger** instead of being shuttled between two occupied
+  ones; small stations now have at least **4 bays**, and routes avoid full
+  chargers more strongly (applies immediately, also to trucks already
+  waiting — queues in arrival order come with the next major update). The
+  charge-target slider snaps back when the actual charge is higher, and the
+  hint text becomes clearer. **Christmas weekly goals**: from the 2nd
+  settlement week, all trucks count including those in the hall, capped at
+  the number of depot slots (app description follows only with 0.22).
+  **Syndicate tour**: the tour is generated on the first open of the day —
+  also right after founding or joining — and legs of departed members are
+  released automatically. Less GPU load in the browser (the map redraws only
+  when needed) and a more even server distribution against sluggish dispatch.
+
 ### Version 0.20 — Syndicate Chat & Server Optimization (2026-11-18)
 
 * **Syndicate chat with direct messages** (browser only at first, apps with
