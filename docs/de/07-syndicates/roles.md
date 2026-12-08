@@ -19,8 +19,28 @@
 
 Der Kassenwart darf genau zwei Dinge — ein Sparziel freischalten und
 Allianz-Punkte auf die Boni setzen. Aufnehmen, Entfernen, Umbenennen und die
-Leitungsübergabe bleiben beim Leiter. Es gibt immer höchstens einen
-Kassenwart; jede Spenden-Entscheidung steht mit Namen im Aktivitätsprotokoll.
+Leitungsübergabe bleiben beim Leiter (Ausnahme: die Nachfolge-Regelung
+unten). Es gibt immer höchstens einen Kassenwart; jede Spenden-Entscheidung
+steht mit Namen im Aktivitätsprotokoll.
+
+## Nachfolge der Leitung (ab 0.21.210)
+
+* **Kassenwart-Übernahme nach 7 Tagen**: Ist der Leiter seit 7 Tagen nicht
+  online, kann der Kassenwart die Leitung per Knopfdruck übernehmen — nicht
+  automatisch. Der bisherige Leiter bleibt normales Mitglied; die
+  Kassenwart-Stelle ist danach frei und kann neu vergeben werden.
+
+* **Automatische Nachfolge nach 14 Tagen**: Ist der Leiter seit 14 Tagen
+  nicht online, übernimmt das Spiel automatisch — durch den Kassenwart,
+  falls dieser online ist, sonst durch das Mitglied mit der längsten
+  Mitgliedschaft und Online-Zeit. Der Wechsel steht im Aktivitätsprotokoll;
+  bei Syndikaten mit länger als 14 Tagen inaktivem Leiter greift die Regel
+  direkt ab dem Update.
+
+* **Rollout**: Der Übernahme-Knopf ist zuerst im Webbrowser verfügbar, in
+  der App erst mit dem nächsten App-Update (bis dahin gilt die alte Regel).
+  Die automatische Nachfolge nach 14 Tagen gilt ab 0.21.210 für alle
+  Syndikate.
 
 ## Allianzboni
 
