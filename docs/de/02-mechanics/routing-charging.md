@@ -77,6 +77,11 @@ Jeder Ladestandort verfolgt die Echtzeit-Steckerbelegung:
 * **Belegte Stecker**: Wenn alle Stecker bei Ankunft belegt sind, tritt der LKW
   in eine Warteschlange mit einem Live-Countdown-Timer ein, bis ein Ladeplatz
   frei wird.
+* **Leerer Akku (Update 2026-12-06)**: Ein LKW mit leerem Akku wartet an der
+  Säule, statt zwischen zwei belegten Säulen hin- und hergependelt zu werden.
+* **Kleine Säulen**: Seit dem Update haben kleine Säulen mindestens
+  **4 Ladeplätze**.
+* **Routenplanung**: Volle Säulen werden stärker gemieden als zuvor.
 
 ### Einstellbare Wartezeit
 
@@ -153,6 +158,16 @@ Spotpreisen erhöht die Betriebskosten direkt und verringert die Gewinnmargen.
 * **Spielzeit**: Bei 20-facher Geschwindigkeit dauert ein Spieltag **72
   Minuten**
   Echtzeit.
+
+### Idealzeit vs. Realzeit
+
+Die **Idealzeit** ist eine reine Faustformel: Strecke geteilt durch
+**80 km/h**, plus **30 Minuten Beladen** und — falls der LKW erst zum
+Beladeort fahren muss — die Leerfahrt ebenfalls mit 80 km/h. Stau,
+Tempolimits und Ladestopps stecken nicht drin. In der Praxis dauert eine Tour
+deshalb meist etwa das **1,5-Fache** der Idealzeit, weil der LKW einen Großteil
+der Zeit an der Ladesäule steht. Angezeigt wird die **echte Route inklusive
+Ladestopps und Verkehr** als „bis Lieferung".
 
 ---
 

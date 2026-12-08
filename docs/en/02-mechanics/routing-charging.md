@@ -73,6 +73,12 @@ Every charging location tracks real-time plug occupancy:
 * **Free Plugs**: The truck hooks up immediately and begins charging.
 * **Occupied Plugs**: If all plugs are busy upon arrival, the truck enters a
   waiting queue with a live countdown timer until a charging bay opens.
+* **Empty battery (update 2026-12-06)**: A truck with an empty battery waits
+  at the charger instead of being shuttled back and forth between two
+  occupied ones.
+* **Small stations**: Since the update, small stations have at least
+  **4 charging bays**.
+* **Route planning**: Full chargers are avoided more strongly than before.
 
 ### Configurable Wait Time
 
@@ -148,6 +154,16 @@ margins.
 
 * **Game time**: At 20× speed, one in-game day takes **72 minutes** of real
   time.
+
+### Ideal Time vs. Real Time
+
+The **ideal time** is a pure rule of thumb: distance divided by **80 km/h**,
+plus **30 minutes of loading** and — if the truck first has to drive to the
+pickup location — the deadhead leg at 80 km/h as well. Traffic jams, speed
+limits and charging stops are not included. In practice, a tour therefore
+usually takes about **1.5×** the ideal time, because the truck spends much of
+the time at the charger. The game shows the **real route including charging
+stops and traffic** as "until delivery".
 
 ---
 
