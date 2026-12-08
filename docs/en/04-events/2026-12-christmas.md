@@ -35,7 +35,10 @@ Coins.
 * Rewards reach rank 100.
 * **Weekly goals (from 2026-12-02)**: In addition to the leaderboard there are
   weekly goals by fleet size — action points per truck in five tiers, up to
-  45'000 € and 450 Coins per week (the fleet at the weekend counts).
+  45'000 € and 450 Coins per week (the fleet at the weekend counts). From the
+  second settlement week, trucks stored in the
+  [hall](../05-fleet/depot-hall.md) also count — capped at the number of depot
+  slots.
 * [Fair Play](../06-economy/fair-play.md): No buying of ranks — at the
   Halloween event 6 of the top 10 had spent nothing, and all 614 participants
   received rewards.

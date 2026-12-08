@@ -34,7 +34,9 @@ Alle Aktions-LKWs sind einmal pro Konto und nur mit erspielten Coins kaufbar.
 * **Wochenziele (ab 2026-12-02)**: Zusätzlich zur Rangliste gibt es
   Wochenziele nach Flottengröße — Aktionspunkte je LKW in fünf Stufen, bis
   zu 45'000 € und 450 Coins pro Woche (maßgeblich ist die Flotte am
-  Wochenende).
+  Wochenende). Ab der zweiten Abrechnungswoche zählen auch in der
+  [Halle](../05-fleet/depot-hall.md) eingelagerte LKW — gedeckelt auf die
+  Zahl der Depot-Stellplätze.
 * [Fair Play](../06-economy/fair-play.md): Kein Kauf von Plätzen — bei der
   Halloween-Aktion hatten 6 der 10 Top-Platzierungen nichts ausgegeben, und
   alle 614 Teilnehmer erhielten Belohnungen.
