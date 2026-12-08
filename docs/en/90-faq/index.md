@@ -20,16 +20,20 @@ and fixed bugs are documented in the
 
 ---
 
-## Drive Time Calculation & Ideal Timer
+## Drive Time Calculation & Ideal Time
 
-The displayed drive time is based on an **ideal timer assumption**:
+The **ideal time** is a pure rule of thumb: distance divided by **80 km/h**,
+plus **30 minutes of loading** and — if the truck first has to drive to the
+pickup location — the deadhead leg at 80 km/h as well. Traffic jams, speed
+limits and charging stops are not included. In practice a tour therefore
+takes noticeably longer — on average about **1.5×**, because the truck spends
+much of the time at the charger. Once you select a truck, the game calculates
+the real route with charging stops and traffic; the time is then called
+**"until delivery"** instead of "ideal time".
 
-* average speed of 70 km/h — without traffic jams, roadworks, or traffic lights
-* without charging stops or waiting times
-* direct route without intermediate stops
-
-On long routes the actual drive time can be significantly longer. The display
-is an optimistic estimate.
+Details see
+[Routing & Charging Mechanics](../02-mechanics/routing-charging.md)
+("Ideal Time vs. Real Time").
 
 ---
 
@@ -87,3 +91,19 @@ If you can't find any orders:
 Details see
 [Freight Exchange & Cargo Systems](../02-mechanics/freight-exchange.md)
 ("Exchange Search & Filtering Tools").
+
+---
+
+## Event Trucks (Action Vehicles)
+
+* **Only the respective event counts**: During an event, the double
+  kilometres / double points apply only to that event's action trucks (e.g.
+  the Frost series during the Christmas action) — not to all event vehicles
+  ever purchased.
+
+* **After the event**, action trucks become collector's items and can still be
+  used as normal trucks. A later special use is in planning but not yet
+  decided (as of 2026-12-08).
+
+Details see [Events & Special Events](../04-events/index.md) and the
+[action trucks](../03-vehicles/trucks/index.md).

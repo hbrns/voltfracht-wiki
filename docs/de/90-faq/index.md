@@ -21,16 +21,20 @@ Laufende Server-Vorfälle und behobene Fehler dokumentieren wir im
 
 ---
 
-## Fahrzeitberechnung & Idealtimer
+## Fahrzeitberechnung & Idealzeit
 
-Die angezeigte Fahrzeit basiert auf einer **Idealtimer-Annahme**:
+Die **Idealzeit** ist eine reine Faustformel: Strecke geteilt durch
+**80 km/h**, plus **30 Minuten Beladen** und — falls der LKW erst zum
+Beladeort fahren muss — die Leerfahrt ebenfalls mit 80 km/h. Stau, Tempolimits
+und Ladestopps stecken nicht drin. In der Praxis dauert eine Tour deshalb
+deutlich länger — im Schnitt etwa das **1,5-Fache**, weil der LKW einen Großteil
+der Zeit an der Ladesäule steht. Sobald du einen LKW auswählst, rechnet das
+Spiel die echte Route mit Ladestopps und Verkehr; die Zeit heißt dann
+**„bis Lieferung"** statt „Idealzeit".
 
-* Durchschnittsgeschwindigkeit 70 km/h — ohne Stau, Baustellen, Ampeln
-* ohne Ladestops oder Wartezeiten
-* direkte Route ohne Zwischenstopps
-
-Bei langen Strecken kann die reale Fahrzeit deutlich länger sein. Die Anzeige
-ist eine optimistische Schätzung.
+Details siehe
+[Routing & Lademechanik](../02-mechanics/routing-charging.md)
+(„Idealzeit vs. Realzeit").
 
 ---
 
@@ -88,3 +92,19 @@ Wenn du keine Aufträge findest:
 Details siehe
 [Frachtenbörse & Frachtsysteme](../02-mechanics/freight-exchange.md)
 („Börsen-Suche & Filterwerkzeuge").
+
+---
+
+## Event-LKW (Aktionsfahrzeuge)
+
+* **Nur das jeweilige Event zählt**: Während eines Events gelten die
+  Doppel-Kilometer bzw. Doppel-Punkte nur für die Aktions-LKW dieses Events
+  (z. B. die Frost-Serie während der Weihnachtsaktion) — nicht für alle
+  jemals gekauften Event-Fahrzeuge.
+
+* **Nach dem Event** sind die Aktions-LKW Sammlerstücke und können ganz
+  normal als LKW weitergenutzt werden. Eine spätere Sonderverwendung ist in
+  Planung, aber noch nicht entschieden (Stand: 2026-12-08).
+
+Details siehe [Events & Sonderveranstaltungen](../04-events/index.md) und die
+[Aktions-LKW](../03-vehicles/trucks/index.md).
