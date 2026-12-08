@@ -1,7 +1,7 @@
 # Roadmap (Entwicklungsplan)
 
 Geplante, **noch nicht umgesetzte** Features aus dem Kanal 🗺️-entwicklungsplan
-(Stand: 2026-12-01, Entwickler sgio.app). Die Roadmap ist Planung, keine
+(Stand: 2026-12-07, Entwickler sgio.app). Die Roadmap ist Planung, keine
 Gewähr — „Aktualität schlägt Planung, Fix geht vor Feature". Versionen sind
 Zielversionen, keine Termine.
 
@@ -45,3 +45,9 @@ Zielversionen, keine Termine.
   Laufleistung schneller zu.
 
 * Reparieren kostet Geld und Zeit.
+
+## Nächstes großes Update (angekündigt am 2026-12-06)
+
+* Warteschlangen an Ladesäulen in **Ankunftsreihenfolge**.
+* **„Stopp entfernen"** auch in der Kartenansicht.
+* Eindeutige Knöpfe für den **Fahrerwechsel** bei wartenden Etappen.

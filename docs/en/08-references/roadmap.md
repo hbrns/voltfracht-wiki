@@ -1,7 +1,7 @@
 # Roadmap
 
 Planned, **not yet implemented** features from the 🗺️ roadmap channel
-(as of 2026-12-01, developer sgio.app). The roadmap is planning, not a
+(as of 2026-12-07, developer sgio.app). The roadmap is planning, not a
 promise — "shipping beats planning, fixes before features". Versions are
 target versions, not dates.
 
@@ -44,3 +44,9 @@ target versions, not dates.
 * The workshop can be upgraded in efficiency and number of lifts.
 * Every truck model has its own durability; wear increases faster with mileage.
 * Repairs cost money and time.
+
+## Next major update (announced 2026-12-06)
+
+* Charging-station queues in **arrival order**.
+* **"Remove stop"** also in the map view.
+* Clear buttons for **driver changes** on waiting legs.
