@@ -46,6 +46,10 @@ driving or charging); stored trucks and trucks listed on the
   stored on Wednesday → the week counts 10).
 * **Newly joined members** count their trucks only pro-rata for the remaining
   days of the week.
+* **Start time**: the daily task starts at midnight (local time), the weekly
+  task at 0:00 UTC (1 a.m.). The first hours after midnight therefore do not
+  count toward the weekly task — nothing is lost, it is just counted from a
+  different starting point.
 
 ## Podium Scoring from the Week of 2026-11-30
 

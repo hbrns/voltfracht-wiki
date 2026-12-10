@@ -47,6 +47,10 @@ LKW (bereit, fahrend oder ladend); eingelagerte und auf dem
   eingelagert → diese Woche zählt 10).
 * **Neu beigetretene Mitglieder** zählen ihre LKW nur anteilig für die
   restlichen Tage der Woche.
+* **Startzeitpunkt**: Die Tagesaufgabe beginnt um Mitternacht (Ortszeit), die
+  Wochenaufgabe um 0 Uhr UTC (1 Uhr nachts). Die ersten Stunden nach
+  Mitternacht fließen daher nicht in die Wochenaufgabe ein — verloren geht
+  nichts, gezählt wird ab einem anderen Startpunkt.
 
 ## Podium-Wertung ab der Woche vom 2026-11-30
 
