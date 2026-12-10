@@ -95,6 +95,12 @@ wegoptimiert, sondern auf mehrere Prozesse verteilt.
   Bedarf neu) und eine gleichmäßigere Server-Verteilung gegen träges
   Abschicken.
 
+* **0.21.223 (2026-12-08):** Weihnachtsaktion — **Frost-LKW-Modell-Regelung**:
+  Nur der erste gekaufte Frost-LKW pro Modell verdoppelt die Aktionspunkte
+  (weitere Exemplare zählen einfach); Aktions-LKWs sind in Shop und Markt nur
+  kaufbar, wenn man das Modell nicht bereits besitzt (nach Verkauf erneut
+  kaufbar).
+
 ### Version 0.20 – Syndikats-Chat & Server-Optimierung (2026-11-18)
 
 * **Syndikats-Chat mit Direktnachrichten** (zunächst nur im Browser, Apps mit

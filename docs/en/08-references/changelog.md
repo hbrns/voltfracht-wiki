@@ -93,6 +93,12 @@ across processes instead of being optimized away.
   released automatically. Less GPU load in the browser (the map redraws only
   when needed) and a more even server distribution against sluggish dispatch.
 
+* **0.21.223 (2026-12-08):** Christmas action — **Frost truck model rule**: only
+  the first purchased Frost truck per model doubles the action points (further
+  copies count single); action trucks can only be bought in the shop and
+  marketplace if you do not already own that model (buyable again after
+  selling).
+
 ### Version 0.20 — Syndicate Chat & Server Optimization (2026-11-18)
 
 * **Syndicate chat with direct messages** (browser only at first, apps with
