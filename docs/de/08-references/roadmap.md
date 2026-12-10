@@ -51,3 +51,6 @@ Zielversionen, keine Termine.
 * Warteschlangen an Ladesäulen in **Ankunftsreihenfolge**.
 * **„Stopp entfernen"** auch in der Kartenansicht.
 * Eindeutige Knöpfe für den **Fahrerwechsel** bei wartenden Etappen.
+* **Kontrollen gegen automatische Skripte & Spiel-Bots** (mit 0.22): max.
+  10 Minuten Echtzeit-Verlust pro Kontrolle, max. 5 Kontrollen pro Tag,
+  abhängig von der Spieleraktivität.

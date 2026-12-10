@@ -50,3 +50,6 @@ target versions, not dates.
 * Charging-station queues in **arrival order**.
 * **"Remove stop"** also in the map view.
 * Clear buttons for **driver changes** on waiting legs.
+* **Checks against automatic scripts & game bots** (with 0.22): max. 10
+  minutes of real-time loss per check, max. 5 checks per day, depending on
+  player activity.
