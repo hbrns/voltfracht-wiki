@@ -28,6 +28,12 @@ Aktions-LKW der Frost-Serie und einer Rangliste.
 
 Alle Aktions-LKWs sind einmal pro Konto und nur mit erspielten Coins kaufbar.
 
+**Modell-Regelung (Server 0.21.223)**: Jeder Frost-LKW verdoppelt die
+Aktionspunkte, aber nur der **erste gekaufte Frost-LKW pro Modell** zählt
+doppelt — ein zweites Exemplar desselben Modells zählt einfach. Ein
+Aktions-LKW lässt sich in Shop und Markt nur kaufen, wenn man das Modell
+nicht bereits besitzt; nach dem Verkauf ist er erneut kaufbar.
+
 ## Belohnungen & Rangliste
 
 * Belohnungen reichen bis Platz 100.

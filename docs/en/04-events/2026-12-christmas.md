@@ -30,6 +30,12 @@ series action trucks and a leaderboard.
 All action trucks are once per account and only purchasable with earned
 Coins.
 
+**Model rule (server 0.21.223)**: Each Frost truck doubles the action points,
+but only the **first purchased Frost truck per model** counts double — a
+second copy of the same model counts single. An action truck can only be
+bought in the shop and marketplace if you do not already own that model; after
+selling it, it can be bought again.
+
 ## Rewards & Leaderboard
 
 * Rewards reach rank 100.
