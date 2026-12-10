@@ -73,6 +73,10 @@ Every charging location tracks real-time plug occupancy:
 * **Free Plugs**: The truck hooks up immediately and begins charging.
 * **Occupied Plugs**: If all plugs are busy upon arrival, the truck enters a
   waiting queue with a live countdown timer until a charging bay opens.
+* **Queue order**: The servers process trucks in the order they are received
+  for charging — **not** by number or arrival time; the order is random and
+  can change on every restart. Newly bought trucks go to the back of the
+  queue until their next charge.
 * **Empty battery (update 2026-12-06)**: A truck with an empty battery waits
   at the charger instead of being shuttled back and forth between two
   occupied ones.

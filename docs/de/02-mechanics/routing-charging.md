@@ -77,6 +77,11 @@ Jeder Ladestandort verfolgt die Echtzeit-Steckerbelegung:
 * **Belegte Stecker**: Wenn alle Stecker bei Ankunft belegt sind, tritt der LKW
   in eine Warteschlange mit einem Live-Countdown-Timer ein, bis ein Ladeplatz
   frei wird.
+* **Reihenfolge in der Warteschlange**: Die Server bearbeiten die LKWs in der
+  Reihenfolge, in der sie beim Laden empfangen werden — **nicht** nach Nummer
+  oder Ankunftszeit; die Reihenfolge ist zufällig und kann sich bei jedem
+  Neustart ändern. Neu gekaufte LKWs landen bis zum nächsten Laden hinten in
+  der Queue.
 * **Leerer Akku (Update 2026-12-06)**: Ein LKW mit leerem Akku wartet an der
   Säule, statt zwischen zwei belegten Säulen hin- und hergependelt zu werden.
 * **Kleine Säulen**: Seit dem Update haben kleine Säulen mindestens
