@@ -108,3 +108,17 @@ Details siehe
 
 Details siehe [Events & Sonderveranstaltungen](../04-events/index.md) und die
 [Aktions-LKW](../03-vehicles/trucks/index.md).
+
+## Kontrollen & Spieleraktivität
+
+Mit **Version 0.22** kommen Kontrollen gegen automatische Skripte und
+Spiel-Bots:
+
+* **Was passiert bei einer Kontrolle?** Geplant ist ein maximaler Verlust von
+  **10 Minuten Echtzeit**, wenn man bei einer Kontrolle nicht online ist.
+* **Wie oft gibt es Kontrollen?** Die Anzahl richtet sich nach der
+  Spieleraktivität und ist nach oben begrenzt (**max. 5 pro Tag**). Wer alle
+  2 Minuten einen LKW losschickt, wird nicht nennenswert gestört; wer nur ab
+  und an online ist, bekommt die Kontrollen seltener.
+* **Stand 2026-12-08:** Noch nicht live — die Maßnahmen kommen mit 0.22, die
+  genaue Ausbalancierung wird danach beobachtet.

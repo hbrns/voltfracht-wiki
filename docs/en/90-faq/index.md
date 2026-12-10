@@ -107,3 +107,16 @@ Details see
 
 Details see [Events & Special Events](../04-events/index.md) and the
 [action trucks](../03-vehicles/trucks/index.md).
+
+## Activity Checks & Player Activity
+
+With **version 0.22**, checks against automatic scripts and game bots arrive:
+
+* **What happens during a check?** Planned maximum loss is **10 minutes of
+  real time** if you are not online during a check.
+* **How often are there checks?** The number depends on player activity and is
+  capped (**max. 5 per day**). Players dispatching a truck every 2 minutes are
+  not noticeably affected; players who are online only occasionally get checks
+  less often.
+* **As of 2026-12-08:** Not live yet — the measures arrive with 0.22, and the
+  exact balancing will be observed after that.
