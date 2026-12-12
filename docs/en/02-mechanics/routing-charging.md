@@ -127,6 +127,12 @@ scale** that equals **≈ 217 game hours**, i.e. **just over 9 game days**.
   nearest one. Consumption while waiting is calculated like while driving
   (including the temperature at the location).
 
+* **SoC reserve when replanning**: At very low charge levels (10–15 %), the
+  route list calculates the arrival at a charger more optimistically than
+  the planner — the planner deliberately keeps a small reserve and tends to
+  plan a stop for it. You deliberately cannot drive down to 1 % empty; the
+  reserve keeps planning more stable against unexpected situations.
+
 ### Charge Target (per truck, trip & stop)
 
 Every truck has a **charge target** that applies whenever a route is planned

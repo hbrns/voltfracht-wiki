@@ -133,6 +133,12 @@ dauert das **543 ÷ 50 = 10,86 echte Stunden** (≈ 10 h 52 min). Bei der
   die nächstgelegene. Der Verbrauch beim Warten wird wie beim Fahren berechnet
   (inkl. Temperatur am Standort).
 
+* **SoC-Reserve beim Umplanen**: Bei sehr niedrigen Ladeständen (10–15 %)
+  rechnet die Routenliste die Ankunft an einer Säule optimistischer als der
+  Planer — der Planer hält bewusst eine kleine Reserve und plant dafür eher
+  einen Stopp ein. Bewusst kann man nicht bis auf 1 % leer fahren; die Reserve
+  hält die Planung stabiler gegen unerwartete Situationen.
+
 ### Ladeziel (pro LKW, Fahrt & Stopp)
 
 Jeder LKW hat ein **Ladeziel**, das bei jeder Routenplanung gilt
