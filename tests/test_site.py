@@ -422,6 +422,32 @@ class SiteTest(unittest.TestCase):
             "overrides/base.html is out of sync with the installed zensical_ui "
             "base.html - re-diff and re-apply only the page-aware alternate block")
 
+    def test_referenced_local_assets_exist(self):
+        """Every local asset URL referenced by the built pages must exist in
+        site/ (regression 2026-12-12: zensical 0.1.6 changed theme asset
+        hashes while overrides/base.html still hardcoded the 0.1.5 names ->
+        CSS/JS 404 on GitHub Pages, unstyled site)."""
+        pages = [os.path.join(SITE, "index.html")]
+        for lang in LANGS:
+            pages.append(os.path.join(SITE, lang, "index.html"))
+            faq = os.path.join(SITE, lang, "90-faq", "index.html")
+            if os.path.exists(faq):
+                pages.append(faq)
+        missing = []
+        checked = 0
+        for page in pages:
+            with open(page, encoding="utf-8") as fh:
+                html = fh.read()
+            for m in re.finditer(r'(?:href|src)="(\./)?(assets/[^"#?]+)"', html):
+                rel = m.group(2)
+                checked += 1
+                if not os.path.isfile(os.path.join(SITE, *rel.split("/"))):
+                    missing.append(f"{os.path.relpath(page, SITE)} -> {rel}")
+        self.assertGreater(checked, 0, "no asset references found - test is blind")
+        self.assertEqual(missing, [],
+                         "referenced local assets missing from site/: "
+                         + "; ".join(missing[:10]))
+
     def test_venv_runs_latest_pypi_release(self):
         """requirements.txt is intentionally unpinned + installed with -U;
         verify the venv actually runs the latest PyPI release (skips offline)."""
