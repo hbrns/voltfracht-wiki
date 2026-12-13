@@ -23,6 +23,9 @@ target versions, not dates.
 * On the exchange you pick the order first, then the truck, then the driver;
   trucks are suggested by distance.
 
+* **Notification** when a truck enters pause mode.
+* **North-orientation button** for the map.
+
 ## 0.23: Charging at the Depot & City Influence
 
 * Each depot has one charging station, upgradeable in power and number of

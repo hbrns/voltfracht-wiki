@@ -7,6 +7,12 @@ VoltFracht, die europäische Elektro-Logistik-Simulation.
 
 ## 📜 Versionsverlaufshistorie
 
+### Version 0.22 (angekündigt 2026-12-12)
+
+* **Fix für 0.21.68:** Gebrauchtmarkt-Transfers zwischen Shards — der
+  gekaufte LKW blieb beim Verkäufer bzw. war nicht sichtbar, Belege zeigten
+  0 km.
+
 ### Version 0.21 – Performance & Sharding (ab 2026-11-21)
 
 Reines Performance-Update ohne neue Spielinhalte: Die Last wird nicht mehr

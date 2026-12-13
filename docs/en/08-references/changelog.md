@@ -7,6 +7,12 @@ the European electric logistics simulation.
 
 ## 📜 Version Release History
 
+### Version 0.22 (announced on 2026-12-12)
+
+* **Fix for 0.21.68:** Used-marketplace transfers between shards — the
+  purchased truck stayed with the seller or was not visible, receipts showed
+  0 km.
+
 ### Version 0.21 — Performance & Sharding (from 2026-11-21)
 
 Pure performance update with no new game content: load is now distributed

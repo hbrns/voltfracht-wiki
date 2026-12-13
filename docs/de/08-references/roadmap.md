@@ -22,6 +22,9 @@ Zielversionen, keine Termine.
 * In der Börse wählt man zuerst den Auftrag, dann den LKW, dann den Fahrer;
   vorgeschlagen werden die LKW nach Entfernung.
 
+* **Benachrichtigung**, wenn ein LKW in den Pausenmodus wechselt.
+* **Nordausrichtungs-Button** für die Karte.
+
 ## 0.23: Laden am Depot & City Influence
 
 * Je Depot eine Ladesäule, ausbaubar in Leistung und Zahl der Anschlüsse.
