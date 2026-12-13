@@ -122,3 +122,26 @@ Spiel-Bots:
   und an online ist, bekommt die Kontrollen seltener.
 * **Stand 2026-12-08:** Noch nicht live — die Maßnahmen kommen mit 0.22, die
   genaue Ausbalancierung wird danach beobachtet.
+
+## Fahrzeug-Statistik: gemessene Durchschnittswerte nach Fahrzeugtyp
+
+Ein Spieler hat die In-Game-Statistik „Durchschnittswerte nach Fahrzeugtyp"
+ausgewertet und am 2026-12-10 im Discord-Kanal 💡-tipps-und-tricks geteilt.
+Datenbasis: 10 Fahrzeuge des Spielers; **Anz.** = wie viele Fahrzeuge des
+jeweiligen Typs in die Messung eingegangen sind. Die Durchschnittswerte sind
+nach Fracht-km gewichtet, sortiert nach Ø Umsatz:
+
+| Fahrzeugtyp | Kaufpreis | Anz. | Ø Umsatz | Ø Fahrten | Ø km | Ø kWh/100 km |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Frost 40t 2026](../03-vehicles/trucks/40t/frost-40t-2026.md) | 7'999 ★ | 1 | 2,43 Mio € | 36,0 | 61.103 | 93,8 |
+| [Fjorvex FM Heavy](../03-vehicles/trucks/44t/fjorvex-fm-heavy.md) | 780'000 € | 2 | 2,40 Mio € | 24,5 | 56.178 | 109,8 |
+| [AuraPod Autonomous](../03-vehicles/trucks/40t/aurapod-autonomous.md) | 620'000 € | 5 | 2,25 Mio € | 38,4 | 59.830 | 86,9 |
+| [Helion Mega 900](../03-vehicles/trucks/40t/helion-mega-900.md) | 520'000 € | 2 | 2,23 Mio € | 42,5 | 56.803 | 119,7 |
+
+Lesebeispiel: Vom Discord-Beitrag — **Ø Umsatz pro Fahrt** (in T€, absteigend):
+Helion Mega 900 42,5; AuraPod Autonomous 38,4; Frost 40t 2026 36,0; Fjorvex FM
+Heavy 24,5. Abgeleitet davon — ROI (Ø Umsatz pro Fahrzeug dividiert durch
+Kaufpreis bzw. Marktwert, absteigend): Helion Mega 900 — € 2,23 Mio / € 520'000
+≈ **4,3×**; AuraPod Autonomous — € 2,25 Mio / € 620'000 ≈ **3,6×**; Frost 40t
+2026 — € 2,43 Mio / € 700'000 Marktwert ≈ **3,5×**; Fjorvex FM Heavy — € 2,40
+Mio / € 780'000 ≈ **3,1×**. Einzelmessung eines Spielers, keine Garantie.

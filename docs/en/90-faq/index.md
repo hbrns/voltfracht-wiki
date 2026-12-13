@@ -120,3 +120,27 @@ With **version 0.22**, checks against automatic scripts and game bots arrive:
   less often.
 * **As of 2026-12-08:** Not live yet — the measures arrive with 0.22, and the
   exact balancing will be observed after that.
+
+## Vehicle Statistics: Measured Averages by Vehicle Type
+
+A player evaluated the in-game statistics view "Averages by vehicle type" and
+shared it on Discord (💡-tips-and-tricks channel, 2026-12-10). Data basis: the
+player's 10 vehicles; **Count** = how many vehicles of that type were included
+in the measurement. Averages are weighted by freight km, sorted by average
+revenue:
+
+| Vehicle type | Price | Count | Ø revenue | Ø trips | Ø km | Ø kWh/100 km |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Frost 40t 2026](../03-vehicles/trucks/40t/frost-40t-2026.md) | 7'999 ★ | 1 | 2.43 M € | 36.0 | 61,103 | 93.8 |
+| [Fjorvex FM Heavy](../03-vehicles/trucks/44t/fjorvex-fm-heavy.md) | 780'000 € | 2 | 2.40 M € | 24.5 | 56,178 | 109.8 |
+| [AuraPod Autonomous](../03-vehicles/trucks/40t/aurapod-autonomous.md) | 620'000 € | 5 | 2.25 M € | 38.4 | 59,830 | 86.9 |
+| [Helion Mega 900](../03-vehicles/trucks/40t/helion-mega-900.md) | 520'000 € | 2 | 2.23 M € | 42.5 | 56,803 | 119.7 |
+
+Example reading: the Discord post — **average revenue per trip** (in k€,
+descending): Helion Mega 900 42.5; AuraPod Autonomous 38.4; Frost 40t 2026
+36.0; Fjorvex FM Heavy 24.5. Derived from that — ROI (average revenue per
+vehicle divided by purchase price / market value, descending): Helion Mega
+900 — € 2.23 M / € 520'000 ≈ **4.3×**; AuraPod Autonomous — € 2.25 M /
+€ 620'000 ≈ **3.6×**; Frost 40t 2026 — € 2.43 M / € 700'000 market value ≈
+**3.5×**; Fjorvex FM Heavy — € 2.40 M / € 780'000 ≈ **3.1×**. Single player's
+measurement, not a guarantee.
