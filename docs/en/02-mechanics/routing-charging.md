@@ -86,6 +86,17 @@ Every charging location tracks real-time plug occupancy:
   chargers are spread more broadly in the configuration so that not all
   forwarders crowd the same chargers on main routes.
 
+### Quick Handling (Plug Selection, since 0.22)
+
+When dispatching and queueing, you are briefly asked:
+
+* **"Which plug fits this charger?"** — pick the correct plug at the
+  charging station.
+* **"Which gate does the truck take?"** — at the depot, choose the free
+  gate (tip: tap the free gate).
+
+One correct tap is enough — the tour then starts automatically.
+
 ### Configurable Wait Time
 
 Under **Settings → "Wait at occupied station"** you set how long a truck

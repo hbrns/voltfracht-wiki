@@ -90,6 +90,17 @@ Jeder Ladestandort verfolgt die Echtzeit-Steckerbelegung:
   Ladestationen sind in der Konfiguration breiter gestreut, damit nicht alle
   Speditionen auf dieselben Säulen an Hauptstrecken fahren.
 
+### Kurze Abfertigung (Steckerwahl, seit 0.22)
+
+Beim Losschicken und Einreihen wird kurz abgefragt:
+
+* **„Welcher Stecker passt an diese Säule?“** — wähle den richtigen Stecker
+  der Ladesäule.
+* **„An welches Tor fährt der LKW?“** — am Depot wählst du das freie Tor
+  (Tipp: auf das freie Tor tippen).
+
+Ein richtiger Tipp genügt — danach fährt die Tour automatisch los.
+
 ### Einstellbare Wartezeit
 
 Unter **Einstellungen → „Warten an belegter Säule"** legst du fest, wie
