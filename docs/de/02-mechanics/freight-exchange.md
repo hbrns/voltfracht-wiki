@@ -182,3 +182,82 @@ verfeinern:
 * **Standortnähe**: Zeige Aufträge in der Nähe deines LKWs an.
 * **Entfernung**: Sortiere Aufträge nach Entfernung zwischen Start und Ziel.
 * **Ertrags-Rendite-Sortierung**: Sortiere Aufträge nach Auszahlungssumme.
+
+---
+
+## LKW-Auswahl in der Börse (Stand 0.22.410, 2026-12-16)
+
+Die Regeln, nach denen die Börse die Auftragsliste aufbaut und LKW zuweist
+(vom Entwickler konsolidiert, Stand 0.22.410):
+
+### A. Woran die Liste hängt
+
+* **R1 – Eine Auswahl oder alle.** Die Liste gilt entweder für **einen**
+  ausgewählten LKW oder, ohne Auswahl, für alle freien LKW. Es gibt nur eine
+  Auswahl; die zuletzt getroffene gilt.
+
+* **R2 – Wie ein LKW ausgewählt wird.** Über den LKW-Wähler im Auftrag, über
+  „Passende Aufträge finden" in der Flotte, über die Karte oder über ein
+  Kettenziel im LKW-Fenster. Jeder LKW lässt sich wählen, auch einer, der
+  nicht passt.
+
+* **R3 – Die Auswahl steht als Filter.** Ein ausgewählter LKW erscheint als
+  Filter in der Filterzeile, ganz vorn direkt nach „Passend|Alle", z. B.
+  „#6 Helion Mega 900 ×"; bei einer Kette „#6 … · ab München".
+
+* **R4 – Wann die Auswahl endet.** Ein Wechsel anderer Filter lässt die
+  Auswahl stehen. Sie endet mit dem × am Filter, mit „Filter aufheben", beim
+  Losschicken genau dieses LKW oder wenn er nicht mehr wählbar ist, etwa weil
+  seine Kette voll ist.
+
+* **R5 – Mit Auswahl.** „Passend" heißt: Diesen Auftrag kann er tragen.
+  „Nähe" zählt ab seinem Standort oder, wenn er eine Kette hat, ab dem Ende
+  seiner Kette. „Nur mein Standort" heißt: sein Ort bzw. das Kettenende.
+
+* **R6 – Ohne Auswahl.** „Passend" und „Nur mein Standort" werden zusammen
+  und je LKW geprüft. Ein Auftrag erscheint, wenn dort ein freier LKW ohne
+  Kette steht, der ihn tragen kann. Mit PRO+ zählt auch ein LKW, dessen Kette
+  dort endet und der noch einen freien Kettenplatz hat. Bei „Alle" statt
+  „Passend" reicht irgendein freier LKW am Ort. „Nähe" zählt je Auftrag ab
+  dem nächsten passenden freien LKW.
+
+### B. Welcher LKW fährt
+
+* **R7 – Keine Vorauswahl.** Ohne Antippen wählt die App weder einen LKW
+  noch einen Auftrag. Auch beim Wechsel des LKW wird kein Auftrag
+  vorausgewählt; die Liste passt sich nur an.
+
+* **R8 – Ohne Auswahl fährt der LKW, der auf der Karte steht.** Jede
+  Auftragskarte nennt ihren LKW, z. B. „#4 Göteborg · ~310 km" oder
+  „LKW vor Ort". Wer die Karte antippt, bekommt genau diesen LKW. Passt
+  irgendwo ein freier LKW, nennt die Karte ihn. „#n · Kettenende Stadt" steht
+  nur, wenn kein freier LKW passt.
+
+* **R9 – Mit Auswahl fährt immer dieser LKW.** Eine Ersatzwahl gibt es
+  nicht. Wird im LKW-Fenster ein anderer LKW gewählt, ist er die neue
+  Auswahl. Passt der markierte Auftrag nicht zu ihm, wird der Auftrag
+  abgewählt. Die Liste springt dabei nicht.
+
+* **R10 – Kettenziele wählt die Börse nie selbst.** Nennt eine Karte ein
+  Kettenende, wählt das Antippen keinen LKW. Der Knopf zeigt dann
+  „LKW wählen".
+
+* **R11 – Der Knopf nennt den Grund.** Mögliche Texte: „Alle Einsatzplätze
+  unterwegs", „Kein passender LKW frei", „Kein freier LKW", „LKW zu klein".
+
+### C. Filter, Sortierung und Fahrer
+
+* **R12 – Filter aufheben.** „Filter aufheben" setzt alles zurück: alle
+  Filter, die LKW-Auswahl und „Passend" auf „Alle".
+
+* **R13 – Standardfahrer.** Jeder Auftrag und jeder Kettenplatz beginnt mit
+  dem Standardfahrer.
+
+* **R14 – Sortierung.** Sortiert werden kann nach Verdienst, Nähe, Distanz und
+  €/km, jeweils auf- oder absteigend. €/km ist genau die Zahl auf der Karte,
+  mit Syndikats-, Deal- und Starterbonus. Etappen einer Tour bleiben immer
+  oben. Auf schmalen Handys lässt sich die Filterzeile waagerecht wischen;
+  „€/km" liegt dann rechts.
+
+* **R15 – Grüne Zeile auf der Karte.** Die grüne Zeile mit dem Bezugs-LKW
+  steht nur da, wenn kein LKW ausgewählt ist.

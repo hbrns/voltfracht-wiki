@@ -171,3 +171,82 @@ Dispatchers can refine job searches using built-in toolbar filters:
 * **Location Proximity**: Shows jobs near your truck.
 * **Location Distance**: Sort orders by distance.
 * **Revenue Yield Sorting**: Sort orders by payout.
+
+---
+
+## Truck Selection on the Exchange (as of 0.22.410, 2026-12-16)
+
+The rules the exchange uses to build the order list and assign trucks
+(consolidated by the developer, as of 0.22.410):
+
+### A. What the list depends on
+
+* **R1 – One selection or all.** The list applies either to **one** selected
+  truck or, without a selection, to all free trucks. There is only one
+  selection; the most recent one counts.
+
+* **R2 – How a truck is selected.** Via the truck picker on the order, via
+  "Find matching orders" in the fleet, via the map, or via a chain target in
+  the truck window. Any truck can be selected, even one that does not fit.
+
+* **R3 – The selection appears as a filter.** A selected truck shows up as a
+  filter in the filter bar, at the very front right after "Matching|All", e.g.
+  "#6 Helion Mega 900 ×"; for a chain "#6 … · from Munich".
+
+* **R4 – When the selection ends.** Changing other filters keeps the
+  selection. It ends with the × on the filter, with "Reset filters", when
+  exactly this truck is dispatched, or when it is no longer selectable, e.g.
+  because its chain is full.
+
+* **R5 – With a selection.** "Matching" means: it can carry this order.
+  "Proximity" counts from its location or, if it has a chain, from the end of
+  its chain. "My location only" means: its location or the chain end.
+
+* **R6 – Without a selection.** "Matching" and "My location only" are checked
+  together per truck. An order appears if a free truck without a chain is
+  there that can carry it. With PRO+, a truck whose chain ends there and that
+  still has a free chain slot also counts. With "All" instead of "Matching",
+  any free truck at the location is enough. "Proximity" counts per order from
+  the next suitable free truck.
+
+### B. Which truck drives
+
+* **R7 – No pre-selection.** Without a tap, the app selects neither a truck
+  nor an order. Switching trucks also does not pre-select an order; the list
+  just adapts.
+
+* **R8 – Without a selection, the truck shown on the map drives.** Every
+  order card names its truck, e.g. "#4 Gothenburg · ~310 km" or "truck on
+  site". Tapping the map gives you exactly that truck. If a free truck fits
+  anywhere, the map names it. "#n · chain-end city" only appears when no free
+  truck fits.
+
+* **R9 – With a selection, this truck always drives.** There is no substitute
+  choice. If another truck is selected in the truck window, it becomes the
+  new selection. If the marked order does not fit it, the order is
+  deselected. The list does not jump away.
+
+* **R10 – The exchange never picks chain targets itself.** If a card names a
+  chain end, tapping it does not select a truck. The button then shows
+  "Choose truck".
+
+* **R11 – The button names the reason.** Possible labels: "All deployment
+  slots on the road", "No suitable truck free", "No free truck", "Truck too
+  small".
+
+### C. Filters, sorting and driver
+
+* **R12 – Reset filters.** "Reset filters" resets everything: all filters,
+  the truck selection and "Matching" back to "All".
+
+* **R13 – Default driver.** Every order and every chain slot starts with the
+  default driver.
+
+* **R14 – Sorting.** You can sort by earnings, proximity, distance and €/km,
+  each ascending or descending. €/km is exactly the number on the map,
+  including syndicate, deal and starter bonus. Legs of a tour always stay on
+  top. On narrow phones the filter bar can be swiped horizontally; "€/km"
+  then sits on the right.
+
+* **R15 – Green bar on the map.** The green bar with the reference truck only
+  appears when no truck is selected.
