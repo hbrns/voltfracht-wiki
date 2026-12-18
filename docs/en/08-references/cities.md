@@ -42,3 +42,9 @@ country plus all directly adjacent neighboring countries — see
 - **Switzerland** — Basel, Bern, Geneva, Zurich
 - **United Kingdom** — Birmingham, Bristol, Cardiff, Edinburgh, Glasgow, Leeds,
   London, Manchester
+
+![Map of Europe with all 104 cities](../../assets/images/cities-map.svg)
+
+*Map generated in-house: country borders from Natural Earth (110m, public
+domain, naturalearthdata.com), Web Mercator projection (lon −25..45,
+lat 34..72); city coordinates as real-world geographic coordinates.

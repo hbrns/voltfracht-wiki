@@ -43,3 +43,9 @@ siehe [Erste Schritte](../01-getting-started/overview.md).
 - **Switzerland** — Basel, Bern, Geneva, Zurich
 - **United Kingdom** — Birmingham, Bristol, Cardiff, Edinburgh, Glasgow, Leeds,
   London, Manchester
+
+![Karte von Europa mit allen 104 Städten](../../assets/images/cities-map.svg)
+
+*Karte selbst erstellt: Ländergrenzen von Natural Earth (110m, Public
+Domain, naturalearthdata.com), Web-Mercator-Projektion (lon −25..45,
+lat 34..72); Stadtkoordinaten als reale geografische Koordinaten.
