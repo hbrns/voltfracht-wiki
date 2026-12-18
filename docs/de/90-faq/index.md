@@ -120,8 +120,9 @@ Spiel-Bots:
   Spieleraktivität und ist nach oben begrenzt (**max. 5 pro Tag**). Wer alle
   2 Minuten einen LKW losschickt, wird nicht nennenswert gestört; wer nur ab
   und an online ist, bekommt die Kontrollen seltener.
-* **Stand 2026-12-08:** Noch nicht live — die Maßnahmen kommen mit 0.22, die
-  genaue Ausbalancierung wird danach beobachtet.
+* **Stand 2026-12-16:** Live mit 0.22 — die Verkehrskontrolle winken LKW auf
+  freier Autobahn raus; ohne Online-Präsenz fährt die Tour spätestens nach knapp
+  10 Minuten von selbst weiter.
 
 ## Fahrzeug-Statistik: gemessene Durchschnittswerte nach Fahrzeugtyp
 

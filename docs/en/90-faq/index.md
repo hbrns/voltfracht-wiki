@@ -118,8 +118,9 @@ With **version 0.22**, checks against automatic scripts and game bots arrive:
   capped (**max. 5 per day**). Players dispatching a truck every 2 minutes are
   not noticeably affected; players who are online only occasionally get checks
   less often.
-* **As of 2026-12-08:** Not live yet — the measures arrive with 0.22, and the
-  exact balancing will be observed after that.
+* **As of 2026-12-16:** Live with 0.22 — police can pull a truck over on an
+  open motorway; if you are not in the game, the trip continues by itself after
+  just under 10 minutes at the latest.
 
 ## Vehicle Statistics: Measured Averages by Vehicle Type
 
