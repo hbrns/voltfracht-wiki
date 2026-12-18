@@ -105,11 +105,24 @@ folgt einfachen Regeln:
 
 ## 4. Außendepots (seit 0.22)
 
+![Außendepot Stufe 1](../../assets/images/depot-external-lv1.webp)
+
 Ab **Level 8** lässt sich in jeder freigeschalteten Stadt ein **Außendepot**
-eröffnen und dort Stellplätze kaufen:
+eröffnen und dort Stellplätze kaufen. Es gibt **3 Stufen**; das erste
+Außendepot kostet **€2'000'000**, jedes weitere **€2'000'000 + N × €1'000'000**.
+Dabei ist **N = Anzahl der bereits gekauften Außendepots** (jede Stadt kann
+genau ein Außendepot haben; das Hauptdepot am Firmensitz zählt nicht als
+Außendepot). Das erste Außendepot kostet also **€2'000'000**:
+
+| N (Außendepots bereits gekauft) | Kosten nächstes Außendepot |
+| :--- | ---: |
+| 0 | €2'000'000 |
+| 1 | €3'000'000 |
+| 2 | €4'000'000 |
 
 * Jeder Stellplatz erlaubt einen weiteren LKW im Besitz; gleichzeitig unterwegs
   sind weiterhin höchstens so viele LKW, wie du **Einsatzplätze** hast.
+* **Stellplätze je Stufe**: Stufe 1 = 1 Stellplatz, Stufe 2 = 2, Stufe 3 = 3.
 * Jeder LKW fährt dort los, wo er steht — am Außendepot bzw. am Auftragsort;
   kein LKW wird jemals versetzt.
 * Neue LKW lassen sich direkt ins Außendepot kaufen.

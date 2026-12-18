@@ -98,11 +98,24 @@ Managing vehicles between active depot slots and The Hall follows simple rules:
 
 ## 4. External Depots (since 0.22)
 
+![External depot level 1](../../assets/images/depot-external-lv1.webp)
+
 From **level 8**, an **external depot** can be opened in every unlocked city,
-with slots purchasable there:
+with slots purchasable there. There are **3 levels**; the first external
+depot costs **€2'000'000**, each additional one **€2'000'000 + N × €1'000'000**.
+Here **N = number of external depots already purchased** (each city can have
+exactly one external depot; the main depot at the headquarters does not count
+as an external depot). The first external depot therefore costs **€2'000'000**:
+
+| N (external depots already purchased) | Cost of next external depot |
+| :--- | ---: |
+| 0 | €2'000'000 |
+| 1 | €3'000'000 |
+| 2 | €4'000'000 |
 
 * Each slot allows one more truck in your possession; still at most as many
   trucks are on the road at the same time as you have **deployment slots**.
+* **Slots per level**: level 1 = 1 slot, level 2 = 2, level 3 = 3.
 * Every truck departs from where it stands — at the external depot or at the
   order location; no truck is ever relocated.
 * New trucks can be bought directly into the external depot.
