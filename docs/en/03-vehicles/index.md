@@ -19,6 +19,8 @@ automatically.
   logistics
 - [44 t](trucks/44t/index.md) — Heavy Semi-Trailer — Long-distance cross-border
   heavy transport
+- [120 t](trucks/120t/index.md) — Heavy Haulage (since 0.22) — tractor with two
+  escort vehicles, slower but better paid
 
 All vehicles with specs and images: [truck overview](trucks/index.md).
 

@@ -19,6 +19,7 @@ Fahrzeugseiten (nach Klasse gruppiert).
 | [Helion Mega 900](40t/helion-mega-900.md) | 40 t | €520'000 | 750 km |
 | [Stromer Heavy 600](40t/stromer-heavy-600.md) | 40 t | €360'000 | 480 km |
 | [Fjorvex FM Heavy](44t/fjorvex-fm-heavy.md) | 44 t | €780'000 | 489 km |
+| [Atlas Schwerlast E](120t/atlas-schwerlast-e.md) | 120 t | €1'250'000 | 706 km |
 
 ## Event-LKWs
 

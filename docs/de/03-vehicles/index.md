@@ -20,6 +20,8 @@ automatisch.
   Logistik
 - [44 t](trucks/44t/index.md) — Schwerer Sattelzug —
   Langstrecken-grenzüberschreitender Schwertransport
+- [120 t](trucks/120t/index.md) — Schwertransport (seit 0.22) — Zugmaschine mit
+  zwei Begleitfahrzeugen, langsamer, aber besser bezahlt
 
 Alle Fahrzeuge mit Spezifikationen und Bildern:
 [LKW-Übersicht](trucks/index.md).
