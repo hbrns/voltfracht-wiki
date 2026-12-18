@@ -123,6 +123,13 @@ Spiel-Bots:
 * **Stand 2026-12-16:** Live mit 0.22 — die Verkehrskontrolle winken LKW auf
   freier Autobahn raus; ohne Online-Präsenz fährt die Tour spätestens nach knapp
   10 Minuten von selbst weiter.
+* **Kamera bei Kontrollen (Einstellungen → „Polizeikontrolle“):** Wird ein LKW
+  angehalten, schwenkt die Karte kurz vorher einmal in die 3D-Ansicht auf
+  diesen LKW. Das passiert nur auf dem Karten-Reiter und nicht, solange ein
+  Fenster offen ist oder du die Karte gerade selbst bewegt hast — dann
+  erscheint stattdessen ein Hinweis, den du antippen kannst. Mit
+  **„Nur Hinweis“** schwenkt die Karte nie von selbst. Die Einstellung gilt
+  nur auf diesem Gerät.
 
 ## Fahrzeug-Statistik: gemessene Durchschnittswerte nach Fahrzeugtyp
 

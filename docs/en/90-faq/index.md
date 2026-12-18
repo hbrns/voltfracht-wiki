@@ -121,6 +121,12 @@ With **version 0.22**, checks against automatic scripts and game bots arrive:
 * **As of 2026-12-16:** Live with 0.22 — police can pull a truck over on an
   open motorway; if you are not in the game, the trip continues by itself after
   just under 10 minutes at the latest.
+* **Camera during checks (Settings → "Police check"):** When a truck is pulled
+  over, the map briefly switches to a 3D view of that truck shortly beforehand.
+  This only happens on the map tab, and not while a window is open or you have
+  just moved the map yourself — then a tappable notice appears instead. With
+  **"Notice only"**, the map never pans by itself. The setting applies to this
+  device only.
 
 ## Vehicle Statistics: Measured Averages by Vehicle Type
 
