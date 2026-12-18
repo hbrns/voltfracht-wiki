@@ -61,6 +61,11 @@ VoltFracht, die europäische Elektro-Logistik-Simulation.
 * **Bekannter Bug:** Städte wie Leipzig fehlen in der Depot-Auswahlliste in
   den Einstellungen (Depot selbst ist nicht verloren); Fix in Arbeit.
 
+* **Neue Tonnageklasse 120 t (Schwertransport):** eigene Zugmaschine mit zwei
+  Begleitfahrzeugen vorn und hinten; langsam, aber gut bezahlt. Aufträge
+  erscheinen in der Börse nach Freischaltung der Klasse — siehe
+  [120 t](../03-vehicles/trucks/120t/index.md).
+
 ### Version 0.21 – Performance & Sharding (ab 2026-11-21)
 
 Reines Performance-Update ohne neue Spielinhalte: Die Last wird nicht mehr

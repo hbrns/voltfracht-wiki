@@ -58,6 +58,11 @@ the European electric logistics simulation.
 * **Known bug:** Cities like Leipzig are missing from the depot selection list
   in settings (the depot itself is not lost); fix in progress.
 
+* **New 120 t tonnage class (heavy haulage):** own tractor with two escort
+  vehicles front and rear; slow but well paid. Orders appear on the exchange
+  once the class is unlocked — see
+  [120 t](../03-vehicles/trucks/120t/index.md).
+
 ### Version 0.21 — Performance & Sharding (from 2026-11-21)
 
 Pure performance update with no new game content: load is now distributed
