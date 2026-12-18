@@ -7,11 +7,56 @@ the European electric logistics simulation.
 
 ## 📜 Version Release History
 
-### Version 0.22 (announced on 2026-12-12)
+### Version 0.22 (from 2026-12-16)
 
 * **Fix for 0.21.68:** Used-marketplace transfers between shards — the
   purchased truck stayed with the seller or was not visible, receipts showed
   0 km.
+
+* **0.22.410:** Consolidated rules for truck selection on the exchange
+  (R1–R15: selection shown as filter, order card names its truck, chain
+  targets without auto-pick) — see
+  [Freight Exchange](../02-mechanics/freight-exchange.md).
+
+* **0.22 (2026-12-16, 02:50):** Server update to 0.22 — the server now stores
+  addresses itself to avoid dropouts; the Christmas event continues unchanged;
+  data (fleet, trips, balance) is preserved, the app reconnects automatically.
+
+* **Night update 2026-12-16 (~3:00) / app 0.22.410:** Planned tours survive a
+  server restart (fix for lost legs); trucks retry payout bookings when the
+  server is unavailable; notifications show the custom truck name instead of
+  the model. App 0.22.410 submitted to Apple and Google.
+
+* **0.22.418 (night update 2026-12-17):** The syndicate weekly goal now counts
+  at most as many trucks per player as deployment slots (effective
+  immediately); purchased external-depot slots count toward leaderboard
+  wealth like depot upgrades and the Hall; the "Police are on their way…"
+  message displays correctly; browser: when queueing fills a truck's chain,
+  the truck selection ends immediately; on server outage the start screen
+  shows the loading screen and "Reload" no longer jumps.
+
+* **Syndicate weekly goal correction:** Trucks at external depots now only
+  count toward the weekly goal if they can actually drive (retroactive for the
+  current week).
+
+* **Map rendering:** After a route colour change the map is redrawn only once
+  instead of continuously (previously 45–60 % load with many trucks);
+  optimized rendering for stationary trucks (charging, pause, depot); route
+  highlighting switches instantly.
+
+* **Server incident after the 0.22 update (2026-12-16):** The maximum number of
+  simultaneously driving trucks was miscalculated (3 instead of 12) — planned
+  tours were cancelled because of it. The server has been running normally
+  since the morning of 2026-12-16; the bug no longer occurs on restart.
+
+* **Daily-bonus compensation for 2026-12-17:** Because of the new fourth
+  daily goal (training goal) added with 0.22, everyone affected was paid the
+  daily bonus for 2026-12-17 on 2026-12-17 (booking "Daily bonus
+  compensation 17.12." in finances). From 2026-12-18 the training goal only
+  counts toward the daily bonus from the day after the 0.22 update.
+
+* **Known bug:** Cities like Leipzig are missing from the depot selection list
+  in settings (the depot itself is not lost); fix in progress.
 
 ### Version 0.21 — Performance & Sharding (from 2026-11-21)
 

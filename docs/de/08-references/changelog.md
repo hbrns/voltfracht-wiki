@@ -7,11 +7,59 @@ VoltFracht, die europäische Elektro-Logistik-Simulation.
 
 ## 📜 Versionsverlaufshistorie
 
-### Version 0.22 (angekündigt 2026-12-12)
+### Version 0.22 (ab 2026-12-16)
 
 * **Fix für 0.21.68:** Gebrauchtmarkt-Transfers zwischen Shards — der
   gekaufte LKW blieb beim Verkäufer bzw. war nicht sichtbar, Belege zeigten
   0 km.
+
+* **0.22.410:** Konsolidierte Regeln zur LKW-Auswahl in der Börse (R1–R15:
+  Auswahl als Filter, Auftragskarte nennt den LKW, Kettenziele ohne
+  Auto-Pick) — siehe
+  [Frachtenbörse](../02-mechanics/freight-exchange.md).
+
+* **0.22 (2026-12-16, 02:50 Uhr):** Server-Update auf 0.22 — Server speichert
+  Adressen selbst gegen Aussetzer; Weihnachtsaktion läuft unverändert weiter;
+  Daten (Flotte, Fahrten, Kontostand) bleiben erhalten, die App verbindet sich
+  automatisch neu.
+
+* **Nachtupdate 2026-12-16 (~3 Uhr) / App 0.22.410:** Geplante Touren bleiben
+  nach einem Server-Neustart erhalten (Bugfix zu verlorenen Etappen); LKW
+  versuchen mehrfach, Auszahlungen zu buchen, wenn der Server nicht verfügbar
+  ist; Benachrichtigungen zeigen den benutzerdefinierten LKW-Namen statt des
+  Modells. App 0.22.410 bei Apple und Google eingereicht.
+
+* **0.22.418 (Nachtupdate 2026-12-17):** Syndikats-Wochenziel zählt je Spieler
+  maximal so viele LKW wie Einsatzplätze (sofort wirksam); gekaufte
+  Außendepot-Plätze zählen wie Depot-Ausbau und Halle zum Vermögen in der
+  Rangliste; Fehlermeldung „Die Polizei kommt gleich zu dir …“ wird korrekt
+  angezeigt; Browser: Füllt das Einreihen die Kette eines LKW, endet die
+  LKW-Auswahl sofort; Startbildschirm bei Serverausfall zeigt Ladebild, „Neu
+  laden“ springt nicht mehr.
+
+* **Korrektur Syndikats-Wochenziel:** LKWs im Außendepot zählen nur noch zum
+  Wochenziel, wenn sie tatsächlich fahren können (rückwirkend für die laufende
+  Woche).
+
+* **Karten-Rendering:** Nach Änderung der Routenfarbe wird die Karte nur noch
+  einmal neu gezeichnet statt kontinuierlich (vorher 45–60 % Auslastung bei
+  vielen LKWs); optimiertes Rendering bei stehenden LKW (Laden, Pause, Depot);
+  Routen-Hervorhebung springt direkt um.
+
+* **Server-Vorfall nach dem 0.22-Update (2026-12-16):** Die maximale Zahl
+  gleichzeitig fahrender LKW wurde falsch berechnet (statt 12 nur 3) —
+  geplante Touren wurden dadurch gestrichen. Seit dem Morgen des 2026-12-16
+  läuft der Server normal; der Fehler tritt beim nächsten Neustart nicht mehr
+  auf.
+
+* **Nachzahlung Tagesbonus 17.12.:** Wegen des mit 0.22 neuen vierten
+  Tagesziels (Ausbildungsziel) wurde am 2026-12-17 allen Betroffenen der
+  Tagesbonus vom 17.12. nachgezahlt (Buchung „Nachzahlung Tagesbonus 17.12.“
+  unter Finanzen). Ab 2026-12-18 zählt das Ausbildungsziel erst ab dem Tag nach
+  dem 0.22-Update für den Tagesbonus.
+
+* **Bekannter Bug:** Städte wie Leipzig fehlen in der Depot-Auswahlliste in
+  den Einstellungen (Depot selbst ist nicht verloren); Fix in Arbeit.
 
 ### Version 0.21 – Performance & Sharding (ab 2026-11-21)
 
