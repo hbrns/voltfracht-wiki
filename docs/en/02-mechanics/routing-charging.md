@@ -82,7 +82,9 @@ Every charging location tracks real-time plug occupancy:
   occupied ones.
 * **Small stations**: Since the update, small stations have at least
   **4 charging bays**.
-* **Route planning**: Full chargers are avoided more strongly than before.
+* **Route planning**: Full chargers are avoided more strongly than before;
+  chargers are spread more broadly in the configuration so that not all
+  forwarders crowd the same chargers on main routes.
 
 ### Configurable Wait Time
 
@@ -159,8 +161,10 @@ margins.
   recharging right after departure.
 
 * **Missing ferries in map data**: Rostock–Gedser and Puttgarden–Rødby are not
-  in the map data; the planner routes via Jutland. A ferry overhaul is announced
-  after the 0.21 performance update.
+  in the map data; the planner routes via Jutland. There is currently no ferry
+  between Sweden and Finland — trucks drive over land around the Gulf of
+  Bothnia (via Haparanda). A ferry overhaul is announced but not yet
+  implemented as of 0.22 (as of 2026-12-16).
 
 * **Game time**: At 20× speed, one in-game day takes **72 minutes** of real
   time.

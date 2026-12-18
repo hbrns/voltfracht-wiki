@@ -86,7 +86,9 @@ Jeder Ladestandort verfolgt die Echtzeit-Steckerbelegung:
   Säule, statt zwischen zwei belegten Säulen hin- und hergependelt zu werden.
 * **Kleine Säulen**: Seit dem Update haben kleine Säulen mindestens
   **4 Ladeplätze**.
-* **Routenplanung**: Volle Säulen werden stärker gemieden als zuvor.
+* **Routenplanung**: Volle Säulen werden stärker gemieden als zuvor; die
+  Ladestationen sind in der Konfiguration breiter gestreut, damit nicht alle
+  Speditionen auf dieselben Säulen an Hauptstrecken fahren.
 
 ### Einstellbare Wartezeit
 
@@ -163,8 +165,10 @@ Spotpreisen erhöht die Betriebskosten direkt und verringert die Gewinnmargen.
   Stopps direkt vor der Fähre und Nachladen direkt nach dem Ausfahren.
 
 * **Fehlende Fähren in den Kartendaten**: Rostock–Gedser und Puttgarden–Rødby
-  fehlen; die Planung fährt über Jütland. Eine Überarbeitung der Fähren ist nach
-  dem Performance-Update 0.21 angekündigt.
+  fehlen; die Planung fährt über Jütland. Zwischen Schweden und Finnland gibt
+  es derzeit keine Fähre — die LKW fahren über Land um den Bottnischen
+  Meerbusen herum (über Haparanda). Eine Überarbeitung der Fähren ist
+  angekündigt, aber auch mit 0.22 noch nicht umgesetzt (Stand 2026-12-16).
 
 * **Spielzeit**: Bei 20-facher Geschwindigkeit dauert ein Spieltag **72
   Minuten**
