@@ -100,3 +100,23 @@ folgt einfachen Regeln:
    können auch
    direkt auf dem Gebrauchtwagenmarkt gelistet werden, wenn die
    Kontoanforderungen erfüllt sind.
+
+---
+
+## 4. Außendepots (seit 0.22)
+
+Ab **Level 8** lässt sich in jeder freigeschalteten Stadt ein **Außendepot**
+eröffnen und dort Stellplätze kaufen:
+
+* Jeder Stellplatz erlaubt einen weiteren LKW im Besitz; gleichzeitig unterwegs
+  sind weiterhin höchstens so viele LKW, wie du **Einsatzplätze** hast.
+* Jeder LKW fährt dort los, wo er steht — am Außendepot bzw. am Auftragsort;
+  kein LKW wird jemals versetzt.
+* Neue LKW lassen sich direkt ins Außendepot kaufen.
+* Der bisherige Weg „Inserat zurückziehen → zurück ins Depot“ entfällt; die
+  Halle bleibt ein eigener Platz am Heimatdepot.
+* Gekaufte Außendepot-Stellplätze zählen wie Depot-Ausbau und Halle zum
+  Vermögen in der Rangliste (seit 0.22.418).
+* [Syndikats-Wochenziel](../07-syndicates/challenges.md): Je Spieler zählen
+  maximal so viele LKW wie Einsatzplätze; LKWs im Außendepot zählen nur, wenn
+  sie tatsächlich fahren können.

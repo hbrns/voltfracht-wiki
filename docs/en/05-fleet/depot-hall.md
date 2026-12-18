@@ -93,3 +93,23 @@ Managing vehicles between active depot slots and The Hall follows simple rules:
 3. **[Marketplace Trading](marketplace.md)**: Vehicles stored in The Hall can
    also be listed
    directly on the Used Truck Marketplace if account requirements are met.
+
+---
+
+## 4. External Depots (since 0.22)
+
+From **level 8**, an **external depot** can be opened in every unlocked city,
+with slots purchasable there:
+
+* Each slot allows one more truck in your possession; still at most as many
+  trucks are on the road at the same time as you have **deployment slots**.
+* Every truck departs from where it stands — at the external depot or at the
+  order location; no truck is ever relocated.
+* New trucks can be bought directly into the external depot.
+* The previous "withdraw listing → back to depot" route is gone; the Hall
+  remains a separate space at the home depot.
+* Purchased external-depot slots count toward leaderboard wealth like depot
+  upgrades and the Hall (since 0.22.418).
+* [Syndicate weekly goal](../07-syndicates/challenges.md): at most as many
+  trucks per player count as deployment slots; trucks at external depots only
+  count if they can actually drive.
