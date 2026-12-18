@@ -69,7 +69,7 @@ filter criteria:
 
 ## Tonnage Classes
 
-Vehicles and freight contracts fall into five primary weight classes:
+Vehicles and freight contracts fall into six primary weight classes:
 
 **Class · Gross Weight · Ideal Operating Role**
 
@@ -78,6 +78,9 @@ Vehicles and freight contracts fall into five primary weight classes:
 - **26t** — Heavy Rigid — Inter-city logistics & medium haulage
 - **40t** — Articulated Semi — Long-distance cross-border logistics
 - **44t** — Articulated Heavy Semi — Long-distance cross-border heavy logistics
+
+- **120 t** — Heavy Haulage (since 0.22) — tractor with two escort vehicles,
+  slower but better paid
 
 ---
 

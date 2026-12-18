@@ -71,7 +71,7 @@ Filterkriterien gesteuert:
 
 ## Tonnage-Klassen
 
-Fahrzeuge und Frachtverträge fallen in fünf primäre Gewichtsklassen:
+Fahrzeuge und Frachtverträge fallen in sechs primäre Gewichtsklassen:
 
 **Klasse · Bruttogewicht · Ideale Einsatzrolle**
 
@@ -85,6 +85,9 @@ Fahrzeuge und Frachtverträge fallen in fünf primäre Gewichtsklassen:
 - **40 t** — Sattelzug — Langstrecken-Grenzüberschreitende Logistik
 - **44 t** — Schwerer Sattelzug — Langstrecken-Grenzüberschreitender
   Schwertransport
+
+- **120 t** — Schwertransport (seit 0.22) — Zugmaschine mit zwei
+  Begleitfahrzeugen, langsamer, aber besser bezahlt
 
 ---
 
