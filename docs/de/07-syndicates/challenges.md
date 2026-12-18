@@ -52,6 +52,11 @@ LKW (bereit, fahrend oder ladend); eingelagerte und auf dem
   Mitternacht fließen daher nicht in die Wochenaufgabe ein — verloren geht
   nichts, gezählt wird ab einem anderen Startpunkt.
 
+* **Seit 0.22.418**: Je Spieler zählen maximal so viele LKW wie Einsatzplätze
+  (0.22: [Außendepots](../05-fleet/depot-hall.md#4-auendepots-seit-022)).
+  LKWs im Außendepot zählen nur, wenn sie tatsächlich fahren können —
+  rückwirkend ab der laufenden Woche.
+
 ## Podium-Wertung ab der Woche vom 2026-11-30
 
 Ab dem **Montag, 2026-11-30** werden die Prozente mit der Liga gewichtet und

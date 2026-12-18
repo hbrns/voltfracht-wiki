@@ -51,6 +51,11 @@ driving or charging); stored trucks and trucks listed on the
   count toward the weekly task — nothing is lost, it is just counted from a
   different starting point.
 
+* **Since 0.22.418**: At most as many trucks per player count as deployment
+  slots (0.22: [external depots](../05-fleet/depot-hall.md#4-external-depots-since-022)).
+  Trucks at external depots only count if they can actually drive —
+  retroactive from the current week.
+
 ## Podium Scoring from the Week of 2026-11-30
 
 From **Monday, 2026-11-30**, percentages are weighted by league and
