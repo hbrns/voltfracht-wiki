@@ -83,7 +83,19 @@ du ihn steckst — unabhängig davon, welcher Rang auf dem Namensschild steht.
 
 ---
 
-## 5. Flottenübersicht (*Meine Flotte*)
+## 5. Fahrerwahl & Stammfahrer
+
+* Jede Fahrt hat einen Fahrer. Ohne Wahl fährt der **Standardfahrer** — er
+  kostet nichts und bringt nichts. Nach jedem Losschicken und Einreihen steht
+  die Wahl wieder auf ihm; jede Etappe wird einzeln besetzt.
+* Hat ein LKW einen **Stammfahrer**, ist dieser vorausgewählt — beim
+  Losschicken aber nur, wenn er gerade frei ist.
+* Ein angestellter Fahrer bringt Prozente auf den Grundpreis, aber nur für
+  das, was der jeweilige Auftrag trifft: Tonnage, Warengruppe und Zielland.
+
+---
+
+## 6. Flottenübersicht (*Meine Flotte*)
 
 Alle LKW auf einen Blick — Status (bereit, unterwegs, lädt, belädt),
 Akkustand, Standort, Ziel und Routenfortschritt. Antippen öffnet die Details

@@ -80,7 +80,19 @@ regardless of which rank shows on the name tag.
 
 ---
 
-## 5. Fleet Overview (*Meine Flotte*)
+## 5. Driver Selection & Regular Driver
+
+* Every trip has a driver. Without a choice, the **standard driver** drives —
+  they cost nothing and earn nothing. After each dispatch and queueing, the
+  selection resets to them; each leg is assigned individually.
+* If a truck has a **regular driver** (*Stammfahrer*), they are preselected —
+  on dispatch, though, only if they are free at that moment.
+* A hired driver adds a percentage to the base price, but only for what the
+  order actually matches: tonnage, cargo group, and destination country.
+
+---
+
+## 6. Fleet Overview (*Meine Flotte*)
 
 All trucks at a glance — status (ready, en route, charging, loading), battery
 level, location, destination, and route progress. Tapping opens the details with
