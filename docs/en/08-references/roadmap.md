@@ -7,25 +7,6 @@ target versions, not dates.
 
 ---
 
-## 0.22: External Depots
-
-* A depot can be built in every unlocked city.
-* Each slot there allows one more truck in your possession; still at most
-  12 trucks on the road at the same time.
-
-* It does not matter which truck drives, as long as a free (external) depot
-  slot is available at the destination; every truck departs from where it
-  stands — no truck is ever relocated.
-
-* The previous way of doing this, "withdraw listing → back to depot", is being
-  removed. The Hall remains a separate space at the home depot.
-
-* On the exchange you pick the order first, then the truck, then the driver;
-  trucks are suggested by distance.
-
-* **Notification** when a truck enters pause mode.
-* **North-orientation button** for the map.
-
 ## 0.23: Charging at the Depot & City Influence
 
 * Each depot has one charging station, upgradeable in power and number of
@@ -53,6 +34,3 @@ target versions, not dates.
 * Charging-station queues in **arrival order**.
 * **"Remove stop"** also in the map view.
 * Clear buttons for **driver changes** on waiting legs.
-* **Checks against automatic scripts & game bots** (with 0.22): max. 10
-  minutes of real-time loss per check, max. 5 checks per day, depending on
-  player activity.

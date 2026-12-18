@@ -7,24 +7,6 @@ Zielversionen, keine Termine.
 
 ---
 
-## 0.22: Außendepots
-
-* In jeder freigeschalteten Stadt lässt sich ein Depot errichten.
-* Jeder Stellplatz dort erlaubt einen weiteren LKW im Besitz; weiterhin sind
-  höchstens 12 LKW gleichzeitig unterwegs.
-
-* Welcher fährt, ist egal, solange am Ziel ein freier (Außen-)Depot-Platz frei
-  ist; jeder fährt dort los, wo er steht — kein LKW wird jemals versetzt.
-
-* Der bisherige Weg „Inserat zurückziehen → zurück ins Depot" wird geschlossen.
-  Die Halle bleibt ein eigener Platz am Heimatdepot.
-
-* In der Börse wählt man zuerst den Auftrag, dann den LKW, dann den Fahrer;
-  vorgeschlagen werden die LKW nach Entfernung.
-
-* **Benachrichtigung**, wenn ein LKW in den Pausenmodus wechselt.
-* **Nordausrichtungs-Button** für die Karte.
-
 ## 0.23: Laden am Depot & City Influence
 
 * Je Depot eine Ladesäule, ausbaubar in Leistung und Zahl der Anschlüsse.
@@ -54,6 +36,3 @@ Zielversionen, keine Termine.
 * Warteschlangen an Ladesäulen in **Ankunftsreihenfolge**.
 * **„Stopp entfernen"** auch in der Kartenansicht.
 * Eindeutige Knöpfe für den **Fahrerwechsel** bei wartenden Etappen.
-* **Kontrollen gegen automatische Skripte & Spiel-Bots** (mit 0.22): max.
-  10 Minuten Echtzeit-Verlust pro Kontrolle, max. 5 Kontrollen pro Tag,
-  abhängig von der Spieleraktivität.
