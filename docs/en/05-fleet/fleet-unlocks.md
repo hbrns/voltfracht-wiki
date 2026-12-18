@@ -23,9 +23,11 @@ Five weight classes, strictly in ascending order — steps **cannot be skipped**
 | 2 | **26 t** — Heavy Rigid | unlock required | ★2'000 |
 | 3 | **40 t** — Semi-Trailer | unlock required | ★3'500 |
 | 4 | **44 t** — Heavy Semi-Trailer | unlock required | ★6'000 |
+| 5 | **120 t** — Heavy Haulage (since 0.22) | unlock required | price not documented as of 2026-12-16 |
 
 * After the unlock, trucks of that class appear in the shop and orders of that
-  payload in the exchange. All four steps together cost **★12'500**.
+  payload in the exchange. Steps 1–4 together cost **★12'500**, plus the
+  120 t step (price not documented as of 2026-12-16).
 
 * The **7.5 t class** only carries standard cargo (see
   [cargo group distribution](../02-mechanics/freight-exchange.md)).

@@ -23,9 +23,12 @@ Fünf Gewichtsklassen, fest in aufsteigender Reihenfolge — Stufen können
 | 2 | **26 t** — Schwerer Starraufbau | Freischaltung nötig | ★2'000 |
 | 3 | **40 t** — Sattelzug | Freischaltung nötig | ★3'500 |
 | 4 | **44 t** — Schwerer Sattelzug | Freischaltung nötig | ★6'000 |
+| 5 | **120 t** — Schwertransport (seit 0.22) | Freischaltung nötig | Preis Stand 2026-12-16 nicht dokumentiert |
 
 * Nach der Freischaltung erscheinen die LKW dieser Klasse im Shop und Aufträge
-  dieser Nutzlast in der Börse. Alle vier Stufen zusammen kosten **★12'500**.
+  dieser Nutzlast in der Börse. Die Stufen 1–4 kosten zusammen
+  **★12'500**, die 120-t-Stufe zusätzlich (Preis Stand 2026-12-16 nicht
+  dokumentiert).
 
 * In der **7,5-t-Klasse** gibt es ausschließlich Standardfracht (siehe
   [Warengruppen-Verteilung](../02-mechanics/freight-exchange.md)).
