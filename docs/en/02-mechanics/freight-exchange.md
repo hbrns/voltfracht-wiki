@@ -212,6 +212,16 @@ The rules the exchange uses to build the order list and assign trucks
   any free truck at the location is enough. "Proximity" counts per order from
   the next suitable free truck.
 
+* **Truck in the Hall:** A truck stored in the [Hall](../05-fleet/depot-hall.md)
+  sees no orders — only after it has been taken out are orders shown at its
+  current location.
+  *(Known bug, as of app 0.22.433 of 2026-12-19: reported by players
+  ([Discord](https://discord.com/channels/1544449529728860241/1583782210132246528/1583782210132246528)),
+  developer: "As it is right now, that was not intended either" — balancing
+  fix announced
+  ([Discord](https://discord.com/channels/1544449529728860241/1583782210132246528/1583793452460806179),
+  2026-12-19, 10:29 UTC).)*
+
 ### B. Which truck drives
 
 * **R7 – No pre-selection.** Without a tap, the app selects neither a truck

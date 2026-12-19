@@ -224,6 +224,16 @@ Die Regeln, nach denen die Börse die Auftragsliste aufbaut und LKW zuweist
   „Passend" reicht irgendein freier LKW am Ort. „Nähe" zählt je Auftrag ab
   dem nächsten passenden freien LKW.
 
+* **LKW in der Halle:** Ein in der [Halle](../05-fleet/depot-hall.md)
+  eingelagerter LKW sieht keine Aufträge — erst nachdem er ausgefahren ist,
+  werden Aufträge an seinem aktuellen Standort angezeigt.
+  *(Bekannter Bug, Stand App 0.22.433 vom 2026-12-19: von Spielern gemeldet
+  ([Discord](https://discord.com/channels/1544449529728860241/1583782210132246528/1583782210132246528)),
+  Entwickler: „So wie es gerade ist, war es jedenfalls auch nicht gewollt“ —
+  Balancing-Fix angekündigt
+  ([Discord](https://discord.com/channels/1544449529728860241/1583782210132246528/1583793452460806179),
+  2026-12-19, 10:29 Uhr UTC).)*
+
 ### B. Welcher LKW fährt
 
 * **R7 – Keine Vorauswahl.** Ohne Antippen wählt die App weder einen LKW
