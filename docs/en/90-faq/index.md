@@ -108,6 +108,24 @@ Details see
 Details see [Events & Special Events](../04-events/index.md) and the
 [action trucks](../03-vehicles/trucks/index.md).
 
+---
+
+## Driver Selection, Regular Driver & Driver Bonus
+
+* **Regular driver (*Stammfahrer*) (since 0.22):** A truck can be
+  permanently assigned to a driver; on dispatch they are preselected, if
+  free at that moment.
+* **Driver bonus applies to the tractor (since 0.22):** The bonus does not
+  apply to the cargo but to the tractor unit. The developer asked about
+  this in a poll on 2026-12-10, 16:18 UTC in #💬-general-chat
+  ([Discord](https://discord.com/channels/1544449529728860241/1544449530957922370/1580619809442500711)):
+  "Zugmaschine" (🛻) won with **10 of 15 votes**
+  ([result post](https://discord.com/channels/1544449529728860241/1544449530957922370/1580982224403169381),
+  2026-12-11, 16:18 UTC).
+
+Details see [Drivers](../05-fleet/drivers.md) ("Driver Selection & Regular
+Driver").
+
 ## Activity Checks & Player Activity
 
 With **version 0.22**, checks against automatic scripts and game bots arrive:

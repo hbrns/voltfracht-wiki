@@ -109,6 +109,24 @@ Details siehe
 Details siehe [Events & Sonderveranstaltungen](../04-events/index.md) und die
 [Aktions-LKW](../03-vehicles/trucks/index.md).
 
+---
+
+## Fahrerwahl, Stammfahrer & Fahrer-Bonus
+
+* **Stammfahrer (seit 0.22):** Ein LKW kann einem Fahrer fest zugeordnet
+  werden; beim Losschicken ist dieser vorausgewählt, sofern er gerade frei
+  ist.
+* **Fahrer-Bonus auf der Zugmaschine (seit 0.22):** Der Bonus wirkt nicht
+  auf die Fracht, sondern auf die Zugmaschine. Der Entwickler hat dazu am
+  2026-12-10, 16:18 Uhr UTC in #💬-general-chat die Umfrage „Fahrer Bonus?“
+  gestellt
+  ([Discord](https://discord.com/channels/1544449529728860241/1544449530957922370/1580619809442500711)):
+  „Zugmaschine“ (🛻) gewann mit **10 von 15 Stimmen**
+  ([Ergebnis-Post](https://discord.com/channels/1544449529728860241/1544449530957922370/1580982224403169381),
+  2026-12-11, 16:18 Uhr UTC).
+
+Details siehe [Fahrer](../05-fleet/drivers.md) („Fahrerwahl & Stammfahrer“).
+
 ## Kontrollen & Spieleraktivität
 
 Mit **Version 0.22** kommen Kontrollen gegen automatische Skripte und
