@@ -197,35 +197,54 @@ Der beste Einstieg:
     Ein in der Halle eingelagerter LKW sieht keine Aufträge — siehe
     [Frachtbörse](freight-exchange.md).
 
-## Level 4: *~Demnächst~*
+## Level 4: Erste Warengruppen
 
-*Noch in Arbeit — folgt später.*
+Ab 18 t bringen Warengruppen-Lizenzen zusätzliche Aufträge in die
+Börse (in der 7,5-t-Klasse gibt es nur Standard). Reihenfolge nach Tarif
+pro Coin: Stückgut ★250, Holz ★300, Container ★350, Kühlgut ★400 —
+Gefahrgut ★800 (bester Tarif) zuletzt.
 
-## Level 5: *~Demnächst~*
+Eine detailliertere Anleitung folgt in Kürze.
 
-*Noch in Arbeit — folgt später.*
+## Level 5: Die 26-t-Klasse
 
-## Level 6: *~Demnächst~*
+26-t-Klasse für ★2'000 freischalten und weitere LKW auf 26 t umstellen
+(Standard-Tarif 0,52 €/t-km = ~13,50 €/km bei 26 t).
 
-*Noch in Arbeit — folgt später.*
+Eine detailliertere Anleitung folgt in Kürze.
 
-## Level 7: *~Demnächst~*
+## Level 6: Letzter Coin-Stellplatz
 
-*Noch in Arbeit — folgt später.*
+Der 8. Stellplatz (€4'000'000) ist der letzte, der mit Coins kaufbar
+ist — ab dem 9. Stellplatz geht der Ausbau nur noch mit €.
 
-## Level 8: *~Demnächst~*
+Eine detailliertere Anleitung folgt in Kürze.
 
-*Noch in Arbeit — folgt später.*
+## Level 7: Die 40-t-Klasse
 
-## Level 9: *~Demnächst~*
+Ab dem 9. Stellplatz (€8'000'000) nur noch €-Ausbau. 40-t-Klasse für
+★3'500 freischalten (~20,80 €/km Standard bei 40 t).
 
-*Noch in Arbeit — folgt später.*
+Eine detailliertere Anleitung folgt in Kürze.
 
-## Level 10: *~Demnächst~*
+## Level 8: Außendepots
 
-*Noch in Arbeit — folgt später.*
+Ab Level 8 in jeder freigeschalteten Stadt ein Außendepot eröffnen
+(erstes €2'000'000, dann €2'000'000 + N × €1'000'000) — LKW starten dort,
+wo sie stehen.
 
----
+Eine detailliertere Anleitung folgt in Kürze.
 
-Referenz: [Tagesziele](the-daily-goals.md) ·
-[Release-Protokoll](../08-references/changelog.md) (was wann kam).
+## Level 9: Die 44-t-Klasse
+
+44-t-Klasse für ★6'000 freischalten (~22,90 €/km Standard bei 44 t) —
+schwere Sattelzüge zahlen auf Langstrecken am meisten pro Fahrt.
+
+Eine detailliertere Anleitung folgt in Kürze.
+
+## Level 10: Das Endspiel
+
+Der 12. Stellplatz (€64'000'000) = Level 10: 12 gleichzeitig aktive LKW und
+120-t-Schwertransport. 24 Außendepots. Die Maximalflotte.
+
+Eine detailliertere Anleitung folgt in Kürze.

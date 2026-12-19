@@ -188,35 +188,54 @@ The best way to start:
     A truck stored in the Hall sees no orders — see
     [freight exchange](freight-exchange.md).
 
-## Level 4: *~Coming soon~*
+## Level 4: First Cargo Groups
 
-*Work in progress — coming later.*
+From 18 t on, cargo-group licenses add extra orders to the
+exchange (the 7.5 t class carries Standard only). Order by rate per
+coin: general cargo ★250, wood ★300, containers ★350, refrigerated ★400 —
+hazardous ★800 (best rate) last.
 
-## Level 5: *~Coming soon~*
+A more detailed guide is coming soon.
 
-*Work in progress — coming later.*
+## Level 5: The 26 t Class
 
-## Level 6: *~Coming soon~*
+Unlock the 26 t class for ★2'000 and move more trucks to 26 t
+(standard rate 0.52 €/t-km = ~€13.50/km at 26 t).
 
-*Work in progress — coming later.*
+A more detailed guide is coming soon.
 
-## Level 7: *~Coming soon~*
+## Level 6: Last Coin Slot
 
-*Work in progress — coming later.*
+The 8th slot (€4'000'000) is the last one that can be bought with
+coins — from the 9th slot on, expansion is €-only.
 
-## Level 8: *~Coming soon~*
+A more detailed guide is coming soon.
 
-*Work in progress — coming later.*
+## Level 7: The 40 t Class
 
-## Level 9: *~Coming soon~*
+From the 9th slot (€8'000'000) expansion is €-only. Unlock the 40 t
+class for ★3'500 (~€20.80/km standard at 40 t).
 
-*Work in progress — coming later.*
+A more detailed guide is coming soon.
 
-## Level 10: *~Coming soon~*
+## Level 8: Outer Depots
 
-*Work in progress — coming later.*
+From Level 8, open an external depot in every unlocked city (first
+€2'000'000, then €2'000'000 + N × €1'000'000) — trucks start where they
+stand.
 
----
+A more detailed guide is coming soon.
 
-Reference: [Daily Goals](the-daily-goals.md) ·
-[changelog](../08-references/changelog.md) (what came when).
+## Level 9: The 44 t Class
+
+Unlock the 44 t class for ★6'000 (~€22.90/km standard at 44 t) — heavy
+semi-trailers pay most per trip on long hauls.
+
+A more detailed guide is coming soon.
+
+## Level 10: The Endgame
+
+12th slot (€64'000'000) = Level 10: 12 simultaneously active trucks and
+120 t heavy haulage. 24 outer depots. The max fleet.
+
+A more detailed guide is coming soon.
