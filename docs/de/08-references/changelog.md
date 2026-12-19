@@ -66,6 +66,12 @@ VoltFracht, die europäische Elektro-Logistik-Simulation.
   erscheinen in der Börse nach Freischaltung der Klasse — siehe
   [120 t](../03-vehicles/trucks/120t/index.md).
 
+* **Stammfahrer & Fahrer-Bonus:** Ein LKW kann einem Fahrer fest zugeordnet
+  werden (*Stammfahrer* — beim Losschicken vorausgewählt, sofern frei); der
+  Fahrer-Bonus wirkt nicht mehr auf die Fracht, sondern auf die Zugmaschine
+  (Community-Umfrage „Fahrer Bonus?“ vom 2026-12-10: „Zugmaschine“ gewann
+  mit 10 von 15 Stimmen) — siehe [Fahrer](../05-fleet/drivers.md).
+
 * **App 0.22.433 (eingereicht 2026-12-19):** Börse — füllt das Einreihen die
   Kette eines LKW, endet die LKW-Auswahl sofort; Verkehrskontrolle — das
   Fenster hängt nicht mehr an der Geräteuhr; Fahrer — die Bonus-Vorschau

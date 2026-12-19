@@ -63,6 +63,12 @@ the European electric logistics simulation.
   once the class is unlocked — see
   [120 t](../03-vehicles/trucks/120t/index.md).
 
+* **Regular driver & driver bonus:** A truck can be permanently assigned to
+  a driver (*Stammfahrer* — preselected on dispatch when free); the driver
+  bonus no longer applies to the cargo but to the tractor unit (community
+  poll "Fahrer Bonus?" of 2026-12-10: "Zugmaschine" won with 10 of 15
+  votes) — see [Drivers](../05-fleet/drivers.md).
+
 * **App 0.22.433 (submitted 2026-12-19):** Exchange — when queueing fills a
   truck's chain, the truck selection ends immediately; police checks — the
   window no longer depends on the device clock; drivers — the bonus preview
