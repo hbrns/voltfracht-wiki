@@ -18,8 +18,10 @@ simultaneously assigned to freight runs.
 * **Slot Scaling**: Every additional depot slot unlocked increases your max
   active fleet size.
 
-* **Level Progression**: Company levels scale directly with depot expansions
-  (for example, purchasing a 2nd depot slot raises your company to Level 2).
+* **Level Progression**: The company level derives directly from the depot
+  slots: **level = slots − 2**. A fresh depot starts with **3 slots
+  (free) = Level 1**; the 4th slot for €250'000 brings Level 2, the 12th
+  slot Level 10.
 
 * **Capital Investments**: Higher depot slots require progressive cash (€) or
   Coin investments.
@@ -32,9 +34,9 @@ To maintain competitive leaderboard integrity:
   Euro cash balance. Implemented 2026-09-30 to prevent ranking
   exploitation.
 
-* **Depot Upgrade Cap**: Depot capacity upgrades via Coins are capped at
-  Level 8. Depot slots from Level 9 onwards must be funded exclusively
-  through earned freight revenue (€).
+* **Depot Upgrade Cap**: Depot slot upgrades via Coins are capped at the
+  **8th slot** (Level 6). From the 9th slot (Level 7) onwards, slots must be
+  funded exclusively through earned freight revenue (€).
 
 For complete economic and anti-cheat policies, see
 [Economy & Fair-Play Guidelines](../06-economy/fair-play.md).
@@ -45,14 +47,28 @@ For complete economic and anti-cheat policies, see
   of purchase (base price ÷ 8 × slots, rounded to 25 coins) — no retroactive
   recalculation.
 
-**Depot Slot / Level · Slot Role & Fleet Limit · Primary Function**
+Each slot at the home depot allows **one more active truck** (on the road at
+the same time); together with the slots of external depots it also determines
+how many trucks you can own in total.
 
-- **Level 1** — 1 Active Truck — Starter operations with 7.5t e-truck
-- **Levels 2–5** — 2–5 Active Trucks — Regional expansion & 18t/26t class
-  additions
+| Slot (cumulative) | Level after | active trucks at once | Upgrade cost € | Upgrade cost ★ |
+| :---: | :---: | :---: | :---: | :---: |
+| 3 (start, free) | 1 | 3 | — | — |
+| 4 | 2 | 4 | €250'000 | ★5'000 |
+| 5 | 3 | 5 | €500'000 | ★8'000 |
+| 6 | 4 | 6 | €1'000'000 | ★11'000 |
+| 7 | 5 | 7 | €2'000'000 | ★15'000 |
+| 8 | 6 | 8 | €4'000'000 | ★20'000 |
+| 9 | 7 | 9 | €8'000'000 | € only |
+| 10 | 8 | 10 | €16'000'000 | € only |
+| 11 | 9 | 11 | €32'000'000 | € only |
+| 12 | 10 | 12 | €64'000'000 | € only |
 
-- **Levels 6–10** — 6–12 Active Trucks — Enterprise fleet dispatching & 44t
-  heavy haul
+* The € costs double with each additional slot. Prices as of **0.22.433** —
+  the in-game display is authoritative.
+* **Slot role by level**: Level 1 — starter operations with 7.5t e-truck;
+  Levels 2–5 — regional expansion & 18t/26t additions; Levels 6–10 —
+  enterprise fleet dispatching & 44t heavy haul.
 
 ---
 

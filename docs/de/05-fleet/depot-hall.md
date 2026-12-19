@@ -19,9 +19,10 @@ Frachtfahrten eingesetzt werden können.
 * **Stellplatz-Skalierung**: Jeder zusätzliche Depot-Stellplatz erhöht deine
   maximale aktive Flottengröße.
 
-* **Level-Fortschritt**: Unternehmenslevel skalieren direkt mit
-  Depot-Erweiterungen (z. B. der Kauf eines 2. Depot-Stellplatzes erhöht dein
-  Unternehmen auf Level 2).
+* **Level-Fortschritt**: Das Unternehmenslevel ergibt sich direkt aus den
+  Depot-Stellplätzen: **Level = Stellplätze − 2**. Ein frisches Depot startet
+  mit **3 Stellplätzen (gratis) = Level 1**; der 4. Stellplatz für €250'000
+  bringt Level 2, der 12. Stellplatz Level 10.
 
 * **Kapitalinvestitionen**: Höhere Depot-Stellplätze erfordern progressive
   Barzahlungen (€) oder Coin-Investitionen.
@@ -34,9 +35,10 @@ Um die Wettbewerbsintegrität in den Ranglisten zu wahren:
   Euro-Bargeldbestände umgewandelt werden. Implementiert am 2026-09-30,
   um Ranglisten-Manipulation zu verhindern.
 
-* **Depot-Aufwertungslimit**: Depot-Kapazitätserweiterungen mit Coins sind auf
-  **Level 8 begrenzt**. Depot-Stellplätze ab Level 9 müssen ausschließlich
-  durch erwirtschaftete Frachteinnahmen (€) finanziert werden.
+* **Depot-Aufwertungslimit**: Depot-Stellplatz-Upgrades mit Coins sind auf
+  den **8. Stellplatz** begrenzt (Level 6). Ab dem 9. Stellplatz (Level 7)
+  müssen Stellplätze ausschließlich durch erwirtschaftete Frachteinnahmen (€)
+  finanziert werden.
 
 Für vollständige wirtschaftliche und Anti-Cheat-Richtlinien siehe
 [Wirtschaft & Fair-Play-Richtlinien](../06-economy/fair-play.md).
@@ -47,15 +49,28 @@ Für vollständige wirtschaftliche und Anti-Cheat-Richtlinien siehe
   Stellplätze zum Zeitpunkt des Kaufs (Basispreis ÷ 8 × Stellplätze, auf
   25 Coins gerundet) — es wird nicht nachberechnet.
 
-**Depot-Stellplatz / Level · Stellplatz-Rolle & Flottenlimit · Primäre
-Funktion**
+Jeder Stellplatz am Heimatdepot erlaubt **einen weiteren aktiven LKW**
+(gleichzeitig unterwegs); zusammen mit den Stellplätzen der Außendepots
+bestimmt er außerdem, wie viele LKW du insgesamt besitzen kannst.
 
-- **Level 1** — 1 Aktiver LKW — Starter-Operationen mit 7,5t-E-LKW
-- **Levels 2–5** — 2–5 Aktive LKWs — Regionale Erweiterung &
-  18t/26t-Klassen-Zusätze
+| Stellplatz (kumulativ) | Level danach | gleichzeitig aktive LKW | Ausbaukosten € | Ausbaukosten ★ |
+| :---: | :---: | :---: | :---: | :---: |
+| 3 (Start, gratis) | 1 | 3 | — | — |
+| 4 | 2 | 4 | €250'000 | ★5'000 |
+| 5 | 3 | 5 | €500'000 | ★8'000 |
+| 6 | 4 | 6 | €1'000'000 | ★11'000 |
+| 7 | 5 | 7 | €2'000'000 | ★15'000 |
+| 8 | 6 | 8 | €4'000'000 | ★20'000 |
+| 9 | 7 | 9 | €8'000'000 | nur € |
+| 10 | 8 | 10 | €16'000'000 | nur € |
+| 11 | 9 | 11 | €32'000'000 | nur € |
+| 12 | 10 | 12 | €64'000'000 | nur € |
 
-- **Levels 6–10** — 6–12 Aktive LKWs — Unternehmens-Flotten-Dispatching &
-  44t-Schwertransport
+* Die €-Kosten verdoppeln sich mit jedem weiteren Stellplatz. Preise Stand
+  **0.22.433** — maßgeblich ist die Anzeige im Spiel.
+* **Stellplatz-Rolle nach Level**: Level 1 — Starter-Operationen mit
+  7,5-t-E-LKW; Levels 2–5 — Regionale Erweiterung & 18t/26t-Zusatz; Levels
+  6–10 — Unternehmens-Flotten-Dispatching & 44t-Schwertransport.
 
 ---
 
