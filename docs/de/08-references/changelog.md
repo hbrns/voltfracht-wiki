@@ -66,6 +66,13 @@ VoltFracht, die europäische Elektro-Logistik-Simulation.
   erscheinen in der Börse nach Freischaltung der Klasse — siehe
   [120 t](../03-vehicles/trucks/120t/index.md).
 
+* **App 0.22.433 (eingereicht 2026-12-19):** Börse — füllt das Einreihen die
+  Kette eines LKW, endet die LKW-Auswahl sofort; Verkehrskontrolle — das
+  Fenster hängt nicht mehr an der Geräteuhr; Fahrer — die Bonus-Vorschau
+  folgt dem LKW-Wechsel; Neuigkeiten — Kopf und Reiter bleiben beim Scrollen
+  stehen; weniger mobile Daten (Routen nur bei Änderung, Börse nur bei
+  geöffnetem Tab).
+
 ### Version 0.21 – Performance & Sharding (ab 2026-11-21)
 
 Reines Performance-Update ohne neue Spielinhalte: Die Last wird nicht mehr

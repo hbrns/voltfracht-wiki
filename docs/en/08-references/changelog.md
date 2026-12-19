@@ -63,6 +63,13 @@ the European electric logistics simulation.
   once the class is unlocked — see
   [120 t](../03-vehicles/trucks/120t/index.md).
 
+* **App 0.22.433 (submitted 2026-12-19):** Exchange — when queueing fills a
+  truck's chain, the truck selection ends immediately; police checks — the
+  window no longer depends on the device clock; drivers — the bonus preview
+  follows the truck switch; news — header and tabs stay put while scrolling;
+  less mobile data (routes only on change, exchange only when the tab is
+  open).
+
 ### Version 0.21 — Performance & Sharding (from 2026-11-21)
 
 Pure performance update with no new game content: load is now distributed
