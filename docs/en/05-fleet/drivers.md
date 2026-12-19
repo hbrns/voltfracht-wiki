@@ -89,6 +89,13 @@ regardless of which rank shows on the name tag.
   on dispatch, though, only if they are free at that moment.
 * A hired driver adds a percentage to the base price, but only for what the
   order actually matches: tonnage, cargo group, and destination country.
+* **Tonnage bonuses apply to the tractor, not to cargo/order.** On the poll
+  "Fahrer Bonus?" from 2026-12-10, 16:18 UTC
+  ([Discord](https://discord.com/channels/1544449529728860241/1544449530957922370/1580619809442500711),
+  in #💬-general-chat). Vote result: "Zugmaschine" (🛻) won with **10 of 15
+  votes**
+  ([result post](https://discord.com/channels/1544449529728860241/1544449530957922370/1580982224403169381),
+  2026-12-11, 16:18 UTC) (change live since 0.22, 2026-12-16).
 
 ---
 

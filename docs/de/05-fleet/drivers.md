@@ -92,6 +92,13 @@ du ihn steckst — unabhängig davon, welcher Rang auf dem Namensschild steht.
   Losschicken aber nur, wenn er gerade frei ist.
 * Ein angestellter Fahrer bringt Prozente auf den Grundpreis, aber nur für
   das, was der jeweilige Auftrag trifft: Tonnage, Warengruppe und Zielland.
+* **Tonnagen-Boni wirken auf die Zugmaschine, nicht auf Fracht/Auftrag.**
+  Zur Umfrage „Fahrer Bonus?“ vom 2026-12-10, 16:18 Uhr UTC
+  ([Discord](https://discord.com/channels/1544449529728860241/1544449530957922370/1580619809442500711),
+  in #💬-general-chat). Abstimmungsergebnis: „Zugmaschine“ (🛻) gewann mit
+  **10 von 15 Stimmen**
+  ([Ergebnis-Post](https://discord.com/channels/1544449529728860241/1544449530957922370/1580982224403169381),
+  2026-12-11, 16:18 Uhr UTC) (Änderung aktiv seit 0.22, 2026-12-16).
 
 ---
 
