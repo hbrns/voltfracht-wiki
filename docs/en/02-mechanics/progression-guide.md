@@ -1,8 +1,8 @@
 # The Journey from Level 1 to 10 - A Highly Opinionated Guide
 
 A guided path through game progress — from the first trip to a large fleet.
-Details live on the linked pages. Currently only level 1 is fleshed out; the
-rest follows step by step.
+Details live on the linked pages. Levels 1–3 are currently fleshed out;
+levels 4–10 follow step by step.
 
 Read the **level section completely before acting on it** to get the full
 picture — the individual steps build on each other.
@@ -31,8 +31,9 @@ The best way to start:
 * **Pick your home depot city.** Choose a city with good charging
   coverage from the
   [Cities & Countries Reference](../08-references/cities.md) (104 cities in
-  31 countries). Trucks need a known location (depot or charging station)
-  before they can be dispatched again.
+  31 countries) — [Chargers by City](../08-references/hpc.md) ranks them by
+  total charging power. Trucks need a known location (depot or charging
+  station) before they can be dispatched again.
 * **First vehicle.** You start with a single 7.5 t e-truck in your home
   depot plus starting cash. The
   [7.5 t class](../03-vehicles/trucks/7.5t/index.md) is unlocked free from
@@ -58,11 +59,11 @@ The best way to start:
   runs in your home country and neighboring countries and pick jobs with
   the best **€/km** (payout relative to route distance, see
   [freight exchange](freight-exchange.md)). Goal:
-  **€250'000 as soon as possible** — you need it for the 2nd depot slot
-  (next point).
+  **€250'000 as soon as possible** — you need it for the 4th depot slot
+  (first expansion; the 3 starting slots are free).
 * **Up-leveling: extend the depot.** To reach the next company level, the
   depot must be extended — every additional depot slot raises your level
-  directly (e.g. the 2nd slot costs €250'000 and takes you to Level 2).
+  directly (e.g. the 4th slot costs €250'000 and takes you to Level 2).
   Details see [depot & hall](../05-fleet/depot-hall.md).
 
 ## Level 2: The Driver System
@@ -154,8 +155,8 @@ The best way to start:
   (listing runs 7 days, the game keeps a 5 % commission) and buy used trucks —
   **usually cheaper than new prices**. Hall-stored trucks can be listed and
   free their slot immediately; buyers can buy directly into the Hall when all
-  depot slots are full. Details see [used-vehicle market]
-  (../05-fleet/marketplace.md).
+  depot slots are full. Details see
+  [used-vehicle market](../05-fleet/marketplace.md).
 * **Buy a hall slot**: buy one hall slot (price shown in-game, details see
   [depot & hall](../05-fleet/depot-hall.md)), so you can list a 7.5 t truck on
   the used-vehicle market and put the bought 18 t truck into the depot without
@@ -220,9 +221,11 @@ A more detailed guide is coming soon.
 
 ## Level 8: Outer Depots
 
-From Level 8, open an external depot in every unlocked city (first
-€2'000'000, then €2'000'000 + N × €1'000'000) — trucks start where they
-stand.
+From Level 8, open an external depot where the charging infrastructure is
+poor — too few chargers, regular queues, no HPC, only ≤100 kW chargers
+(first €2'000'000, then €2'000'000 + N × €1'000'000). Trucks start where
+they stand. See [Chargers by City](../08-references/hpc.md) for charger
+density per city and a map.
 
 A more detailed guide is coming soon.
 

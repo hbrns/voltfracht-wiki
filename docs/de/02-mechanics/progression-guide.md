@@ -1,8 +1,8 @@
 # Eine Reise von Level 1 bis 10 - Eine subjektive Anleitung
 
 Ein geführter Weg durch den Spielfortschritt — von der ersten Fahrt bis zur
-großen Flotte. Details liegen auf den verlinkten Seiten. Aktuell ist nur
-Level 1 ausformuliert, der Rest folgt Schritt für Schritt.
+großen Flotte. Details liegen auf den verlinkten Seiten. Aktuell sind die
+Level 1–3 ausformuliert; Level 4–10 folgen Schritt für Schritt.
 
 Lies dir das jeweilige **Level vor dem Handeln komplett durch**, um das
 ganze Bild zu bekommen — die einzelnen Schritte bauen aufeinander auf.
@@ -34,8 +34,9 @@ Der beste Einstieg:
 * **Heimatdepot-Stadt wählen.** Wähle eine Stadt mit guter
   Ladesäulen-Versorgung aus der
   [Städte- & Länder-Referenz](../08-references/cities.md) (104 Städte in
-  31 Ländern). LKWs brauchen einen bekannten Standort (Depot oder
-  Ladesäule), um wieder losgeschickt zu werden.
+  31 Ländern) — [Ladesäulen nach Stadt](../08-references/hpc.md) sortiert
+  sie nach Gesamt-Ladeleistung. LKWs brauchen einen bekannten Standort
+  (Depot oder Ladesäule), um wieder losgeschickt zu werden.
 * **Erstes Fahrzeug.** Du startest mit einem einzelnen 7,5-t-E-LKW im
   Heimatdepot plus Startgeld. Die
   [7,5-t-Klasse](../03-vehicles/trucks/7.5t/index.md) ist ab Spielbeginn
@@ -63,11 +64,11 @@ Der beste Einstieg:
   Nachbarländern und wähle Aufträge mit dem besten **€/km** (Auszahlung im
   Verhältnis zur Route-Distanz, siehe
   [Frachtbörse](freight-exchange.md)). Ziel: **€250'000 so
-  schnell wie möglich** — das brauchst du für den 2. Depot-Stellplatz
-  (nächster Punkt).
+  schnell wie möglich** — das brauchst du für den 4. Depot-Stellplatz
+  (erster Ausbau; die 3 Start-Stellplätze sind gratis).
 * **Up-Leveling: Depot erweitern.** Um das nächste Unternehmenslevel zu
   erreichen, muss das Depot erweitert werden — jeder zusätzliche
-  Depot-Stellplatz erhöht dein Level direkt (z. B. kostet der 2.
+  Depot-Stellplatz erhöht dein Level direkt (z. B. kostet der 4.
   Stellplatz €250'000 und bringt dich auf Level 2). Details siehe
   [Depot & Halle](../05-fleet/depot-hall.md).
 
@@ -180,8 +181,9 @@ Der beste Einstieg:
   erscheinen 18-t-Aufträge in der Börse: Standard-Tarif 0,52 €/t-km =
   ~9,40 €/km bei 18 t versus ~3,90 €/km bei 7,5 t (siehe
   [Frachtbörse](freight-exchange.md)). Ersten 18-t-LKW kaufen, am Besten
-  gebraucht über den Markt, sonst z. B. [Voltex Cargo Pro]
-  (../03-vehicles/trucks/18t/voltex-cargo-pro.md) €195'000 (480 kWh, 457 km
+  gebraucht über den Markt, sonst z. B.
+  [Voltex Cargo Pro](../03-vehicles/trucks/18t/voltex-cargo-pro.md) €195'000
+  (480 kWh, 457 km
   Reichweite, 105 kWh/100 km — deutlich höherer Verbrauch als 7,5 t, dafür
   mehr Zuladung pro Fahrt).
 * **Fahrer**: weiter **nur so viele Fahrer wie Stellplätze** — jetzt 5.
@@ -229,9 +231,11 @@ Eine detailliertere Anleitung folgt in Kürze.
 
 ## Level 8: Außendepots
 
-Ab Level 8 in jeder freigeschalteten Stadt ein Außendepot eröffnen
-(erstes €2'000'000, dann €2'000'000 + N × €1'000'000) — LKW starten dort,
-wo sie stehen.
+Ab Level 8 Außendepots dort eröffnen, wo die Ladeinfrastruktur schlecht ist —
+zu wenige Ladesäulen, regelmäßig Warteschlangen, kein HPC, nur ≤100 kW
+(erstes €2'000'000, dann €2'000'000 + N × €1'000'000). LKW starten dort,
+wo sie stehen. Siehe [Ladesäulen nach Stadt](../08-references/hpc.md) für
+Dichte pro Stadt und Karte.
 
 Eine detailliertere Anleitung folgt in Kürze.
 
