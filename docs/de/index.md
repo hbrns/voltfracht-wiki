@@ -155,3 +155,8 @@ Externe Berichterstattung über VoltFracht:
   Video-Premiere auf YouTube
   ([@elektrotrucker](https://www.youtube.com/@elektrotrucker),
   Tobias Wagner); Tobias spricht ab 35:25 über VoltFracht — 2026-11-08
+
+- **[Ich baue meine eigene E-LKW-Spedition! 🚛⚡VoltFracht im
+  TEST](https://www.youtube.com/watch?v=_KHQIvAqmJY)** — YouTube-Video
+  ([@mrgermantruck](https://www.youtube.com/@mrgermantruck), Marco Haindl) —
+  2026-12-19

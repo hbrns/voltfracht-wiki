@@ -153,3 +153,8 @@ External coverage of VoltFracht:
   video premiere on YouTube
   ([@elektrotrucker](https://www.youtube.com/@elektrotrucker),
   Tobias Wagner); Tobias talks about VoltFracht from 35:25 — 2026-11-08
+
+- **[I'm building my own electric trucking company! 🚛⚡VoltFracht in the
+  test](https://www.youtube.com/watch?v=_KHQIvAqmJY)** — YouTube video
+  ([@mrgermantruck](https://www.youtube.com/@mrgermantruck), Marco Haindl) —
+  2026-12-19
