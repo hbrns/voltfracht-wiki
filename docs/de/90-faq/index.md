@@ -127,6 +127,20 @@ Details siehe [Events & Sonderveranstaltungen](../04-events/index.md) und die
 
 Details siehe [Fahrer](../05-fleet/drivers.md) („Fahrerwahl & Stammfahrer“).
 
+---
+
+## Effizienz-Boost & „Gemeinsam kWh laden“
+
+* Der **Effizienz-Boost** senkt den Energieverbrauch der LKW um **25 %**
+  (siehe [Premium, Coins & Booster](../06-economy/premium.md)).
+* Gezählt wird bei der Wochenaufgabe „Gemeinsam kWh laden“ die **wirklich
+  geladene Energie** (siehe
+  [Wochenaufgaben](../07-syndicates/challenges.md)). Weniger Verbrauch heißt
+  also weniger kWh für die Aufgabe — dafür spart man in der Zeit Ladekosten.
+  Wer gezielt auf das kWh-Ziel hinarbeitet, verzichtet deshalb besser auf den
+  Boost. (Entwickler-Antwort vom 2026-12-21,
+  [Discord](https://discord.com/channels/1544449529728860241/1544449530957922370/1584622199786967041).)
+
 ## Kontrollen & Spieleraktivität
 
 Mit **Version 0.22** kommen Kontrollen gegen automatische Skripte und
@@ -141,6 +155,12 @@ Spiel-Bots:
 * **Stand 2026-12-16:** Live mit 0.22 — die Verkehrskontrolle winken LKW auf
   freier Autobahn raus; ohne Online-Präsenz fährt die Tour spätestens nach knapp
   10 Minuten von selbst weiter.
+* **Abfertigungsrampe (Stand 2026-12-20):** Die Rampe ist die Anti-Bot-
+  Abfertigung — eine Aufgabe, die ein Mensch in Sekunden löst, ein Programm
+  nicht. Seit 2026-12-19 wird deutlich seltener abgefertigt; seit der Nacht
+  zum 2026-12-21 ist das freie Tor wieder klar markiert (Entwickler-Erklärung
+  vom 2026-12-20,
+  [Discord](https://discord.com/channels/1544449529728860241/1584179002673725450/1584179002673725450)).
 * **Kamera bei Kontrollen (Einstellungen → „Polizeikontrolle“):** Wird ein LKW
   angehalten, schwenkt die Karte kurz vorher einmal in die 3D-Ansicht auf
   diesen LKW. Das passiert nur auf dem Karten-Reiter und nicht, solange ein

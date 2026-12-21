@@ -126,6 +126,19 @@ Details see [Events & Special Events](../04-events/index.md) and the
 Details see [Drivers](../05-fleet/drivers.md) ("Driver Selection & Regular
 Driver").
 
+---
+
+## Efficiency Boost & "Charging kWh Together"
+
+* The **efficiency boost** reduces the trucks' energy consumption by **25%**
+  (see [Premium, Coins & Booster](../06-economy/premium.md)).
+* The weekly task "charging kWh together" counts the **energy actually
+  charged** (see [weekly tasks](../07-syndicates/challenges.md)). Lower
+  consumption therefore means fewer kWh toward the task — but you save
+  charging costs in that time. If you are specifically working toward the kWh
+  goal, it is better to skip the boost. (Developer answer of 2026-12-21,
+  [Discord](https://discord.com/channels/1544449529728860241/1544449530957922370/1584622199786967041).)
+
 ## Activity Checks & Player Activity
 
 With **version 0.22**, checks against automatic scripts and game bots arrive:
@@ -139,6 +152,11 @@ With **version 0.22**, checks against automatic scripts and game bots arrive:
 * **As of 2026-12-16:** Live with 0.22 — police can pull a truck over on an
   open motorway; if you are not in the game, the trip continues by itself after
   just under 10 minutes at the latest.
+* **Dispatch ramp (as of 2026-12-20):** The ramp is the anti-bot check — a
+  task a human solves in seconds, a program cannot. Since 2026-12-19 trucks
+  are checked much less often; since the night of 2026-12-20/21 the free gate
+  is clearly marked again (developer explanation of 2026-12-20,
+  [Discord](https://discord.com/channels/1544449529728860241/1584179002673725450/1584179002673725450)).
 * **Camera during checks (Settings → "Police check"):** When a truck is pulled
   over, the map briefly switches to a 3D view of that truck shortly beforehand.
   This only happens on the map tab, and not while a window is open or you have
