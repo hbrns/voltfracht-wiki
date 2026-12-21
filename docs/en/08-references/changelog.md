@@ -69,12 +69,14 @@ the European electric logistics simulation.
   poll "Fahrer Bonus?" of 2026-12-10: "Zugmaschine" won with 10 of 15
   votes) — see [Drivers](../05-fleet/drivers.md).
 
-* **App 0.22.433 (submitted 2026-12-19):** Exchange — when queueing fills a
-  truck's chain, the truck selection ends immediately; police checks — the
+* **App 0.22.433 (live since 2026-12-20; submitted 2026-12-19):** Exchange —
+  when queueing fills a truck's chain, the truck selection ends immediately
+  and the truck can be selected even with an empty list; police checks — the
   window no longer depends on the device clock; drivers — the bonus preview
   follows the truck switch; news — header and tabs stay put while scrolling;
-  less mobile data (routes only on change, exchange only when the tab is
-  open).
+  ramp — answering too quickly now shows a proper message instead of just
+  "gate occupied"; less mobile data (routes only on change, exchange only
+  when the tab is open).
 
 ### Version 0.21 — Performance & Sharding (from 2026-11-21)
 

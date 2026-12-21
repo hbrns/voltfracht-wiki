@@ -72,11 +72,13 @@ VoltFracht, die europäische Elektro-Logistik-Simulation.
   (Community-Umfrage „Fahrer Bonus?“ vom 2026-12-10: „Zugmaschine“ gewann
   mit 10 von 15 Stimmen) — siehe [Fahrer](../05-fleet/drivers.md).
 
-* **App 0.22.433 (eingereicht 2026-12-19):** Börse — füllt das Einreihen die
-  Kette eines LKW, endet die LKW-Auswahl sofort; Verkehrskontrolle — das
-  Fenster hängt nicht mehr an der Geräteuhr; Fahrer — die Bonus-Vorschau
-  folgt dem LKW-Wechsel; Neuigkeiten — Kopf und Reiter bleiben beim Scrollen
-  stehen; weniger mobile Daten (Routen nur bei Änderung, Börse nur bei
+* **App 0.22.433 (live seit 2026-12-20; eingereicht 2026-12-19):** Börse —
+  füllt das Einreihen die Kette eines LKW, endet die LKW-Auswahl sofort, der
+  LKW ist auch bei leerer Liste wählbar; Verkehrskontrolle — das Fenster hängt
+  nicht mehr an der Geräteuhr; Fahrer — die Bonus-Vorschau folgt dem
+  LKW-Wechsel; Neuigkeiten — Kopf und Reiter bleiben beim Scrollen stehen;
+  Rampe — bei zu schneller Antwort meldet die App das jetzt statt nur „Tor
+  belegt“; weniger mobile Daten (Routen nur bei Änderung, Börse nur bei
   geöffnetem Tab).
 
 ### Version 0.21 – Performance & Sharding (ab 2026-11-21)
