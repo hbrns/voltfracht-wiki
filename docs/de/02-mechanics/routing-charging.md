@@ -205,6 +205,12 @@ zu optimieren, verfügt VoltFracht über den **Sparmodus**.
 * **Kartendeaktivierung**: Das Umschalten in den Sparmodus schaltet die
   intensivere 3D-Kartenrendering aus vs. Karte an.
 
+* **„Ohne Animation“ (seit 0.22):** dritte Option unter
+  **Einstellungen → Karte**, zwischen „Karte an“ und „Sparmodus“ — die Karte
+  bleibt sichtbar, spart aber deutlich Grafikleistung (Entwickler-Doku vom
+  2026-12-23,
+  [Discord](https://discord.com/channels/1544449529728860241/1577709360858271745/1585234144525426781)).
+
 * **Client-Leistung**: Reduziert die GPU-/CPU-Auslastung und den Akkuverbrauch
   auf Mobilgeräten und Webbrowsern deutlich.
 

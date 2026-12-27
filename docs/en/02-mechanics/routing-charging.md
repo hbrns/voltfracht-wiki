@@ -200,6 +200,11 @@ sessions, VoltFracht features **Low power** mode.
 * **Map Disabling**: Toggling low power turns off intensive 3D map rendering vs.
   map on.
 
+* **"No animation" (since 0.22):** third option under **Settings → Map**,
+  between "Map on" and "Power saver" — the map stays visible but saves
+  significant GPU power (developer note of 2026-12-23,
+  [Discord](https://discord.com/channels/1544449529728860241/1577709360858271745/1585234144525426781)).
+
 * **Client Performance**: Drastically reduces GPU/CPU workload and battery
   drain on mobile devices and web browsers.
 
