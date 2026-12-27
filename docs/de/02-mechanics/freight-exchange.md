@@ -234,6 +234,12 @@ Die Regeln, nach denen die Börse die Auftragsliste aufbaut und LKW zuweist
   ([Discord](https://discord.com/channels/1544449529728860241/1583782210132246528/1583793452460806179),
   2026-12-19, 10:29 Uhr UTC).)*
 
+* **Ausnahme 120 t (Schwertransport, seit Update 2026-12-20):** Die Börse zeigt
+  Schwertransporte mit 120 t auch dann an, wenn der Schwerlastzug in der Halle
+  steht oder woanders ist (Entwickler: „Danke für den Anstoß!“
+  [Discord](https://discord.com/channels/1544449529728860241/1583782210132246528/1585233973779501150),
+  2026-12-23).
+
 ### B. Welcher LKW fährt
 
 * **R7 – Keine Vorauswahl.** Ohne Antippen wählt die App weder einen LKW

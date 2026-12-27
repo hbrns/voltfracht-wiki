@@ -222,6 +222,12 @@ The rules the exchange uses to build the order list and assign trucks
   ([Discord](https://discord.com/channels/1544449529728860241/1583782210132246528/1583793452460806179),
   2026-12-19, 10:29 UTC).)*
 
+* **Exception 120 t (heavy haulage, since the 2026-12-20 update):** the
+  exchange also shows 120 t heavy-haulage orders when the heavy tractor is in
+  the Hall or elsewhere (developer: "Thanks for the heads-up!"
+  [Discord](https://discord.com/channels/1544449529728860241/1583782210132246528/1585233973779501150),
+  2026-12-23).
+
 ### B. Which truck drives
 
 * **R7 – No pre-selection.** Without a tap, the app selects neither a truck
