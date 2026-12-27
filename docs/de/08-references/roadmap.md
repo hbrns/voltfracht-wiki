@@ -21,6 +21,10 @@ Zielversionen, keine Termine.
   24 h.
 
 * Der Neulingsbonus steigt von 10 % auf 20 % (im selben Release geplant).
+* **PRO+-Einstellung für Ketten (nächstes Update):** Vorgabe, dass ein LKW am
+  Stück mehrere Aufträge (z. B. 3) hintereinander abfertigt (Entwickler vom
+  2026-12-23,
+  [Discord](https://discord.com/channels/1544449529728860241/1585215248263159889/1585223303503814657)).
 * Noch offen: Die Gewichtungen müssen sich in einem DEV-Test bewähren.
 
 ## 0.24: Werkstatt am Depot
@@ -30,6 +34,13 @@ Zielversionen, keine Termine.
   Laufleistung schneller zu.
 
 * Reparieren kostet Geld und Zeit.
+
+## 0.25: Sammelaufträge
+
+* **Sammelaufträge** — angekündigt vom Entwickler am 2026-12-23
+  ([Discord](https://discord.com/channels/1544449529728860241/1585215248263159889/1585223303503814657)):
+  macht die Frage „WAS transportiere ich?“ bei der Auftragswahl wichtiger
+  (Details folgen).
 
 ## Nächstes großes Update (angekündigt am 2026-12-06)
 
