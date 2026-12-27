@@ -81,6 +81,21 @@ VoltFracht, die europäische Elektro-Logistik-Simulation.
   belegt“; weniger mobile Daten (Routen nur bei Änderung, Börse nur bei
   geöffnetem Tab).
 
+* **0.22.456 (Nachtupdate 2026-12-26, 3 Uhr; Browser seit 2026-12-26, 3 Uhr;
+  App Stores seit 2026-12-27):** Neu — Kette weiterplanen (LKW bleibt nach dem
+  Losschicken ausgewählt, solange in seiner Kette Platz ist), Flotte-
+  Sortierung „Kette“ nach Ende der ganzen Kette. Korrigiert — Säulentausch
+  findet Säulen an der Strecke wieder statt „nicht in Reichweite“, Säulen
+  neben/hinter dem LKW zeigen Entfernung statt „in 0 km“; Börse: €/km und
+  Verdienst-Sortierung ziehen bei Schwertransporten die Begleitkosten ab,
+  „Nur mein Standort“ findet auch Aufträge für LKW an einer Ladesäule, ohne
+  gewählten LKW wird nur der angetippte Auftrag markiert, sind alle
+  Einsatzplätze unterwegs, sind auch Planen und Deal ausgegraut; Rampe: während
+  ein Auftrag auf die Abfertigung wartet, kommt nicht mehr „Auftrag weg“;
+  Fahrerwahl per Tastatur (F öffnet, Pfeiltasten wählen, Enter übernimmt);
+  iPhone/iPad: Eingabezeile nicht mehr hinter der Tastatur, iPad läuft als
+  richtige App; Abmelden meldet nur noch dieses Gerät ab.
+
 ### Version 0.21 – Performance & Sharding (ab 2026-11-21)
 
 Reines Performance-Update ohne neue Spielinhalte: Die Last wird nicht mehr

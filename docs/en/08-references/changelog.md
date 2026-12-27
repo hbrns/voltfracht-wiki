@@ -78,6 +78,21 @@ the European electric logistics simulation.
   "gate occupied"; less mobile data (routes only on change, exchange only
   when the tab is open).
 
+* **0.22.456 (night update 2026-12-26, 3:00; browser since 2026-12-26, 3:00;
+  app stores since 2026-12-27):** New — plan the whole chain (the truck stays
+  selected after dispatch while its chain has room), fleet sort "chain" by the
+  end of the whole chain. Fixed — charger swap finds stations along the route
+  again instead of "not in reach", chargers next to/behind the truck show the
+  distance instead of "in 0 km"; exchange: €/km and the earnings sort deduct
+  escort costs for heavy haulage, "only my location" also finds orders for
+  trucks at a charging station, without a selected truck only the tapped order
+  is marked, when all deployment slots are on the road "plan" and "deal" are
+  greyed out too; ramp: while an order waits for dispatch at the ramp, the
+  "order gone" message no longer appears; driver selection by keyboard (F
+  opens, arrow keys select, Enter confirms); iPhone/iPad: input line no longer
+  hidden behind the keyboard, iPad runs as a proper app; logging out now only
+  logs out that device.
+
 ### Version 0.21 — Performance & Sharding (from 2026-11-21)
 
 Pure performance update with no new game content: load is now distributed
