@@ -156,12 +156,23 @@ Base rate per ton-kilometre and coin multiplier per cargo group:
 | :--- | :--- | :--- | :--- |
 | Standard | 7.5 t (starter vehicle) | 0.52 €/t-km | ×1.0 (base) |
 | Hazmat | — | 1.05 €/t-km | ×1.8 |
+| Heavy haulage | 120 t tractor | ≈ 1.52 €/t-km (2.4 × 44 t) | ×1.6 |
 | Machinery | low-loader | 0.88 €/t-km | ×1.6 |
 | Liquid | tanker | 0.85 €/t-km | ×1.5 |
 | Refrigerated | refrigerated box | 0.78 €/t-km | ×1.4 |
 | Container | — | 0.64 €/t-km | ×1.2 |
+| Bulk (from 0.23) | dump truck | 0.62 €/t-km | ×1.25 |
 | Timber | — | 0.60 €/t-km | ×1.3 |
 | General cargo | box | 0.58 €/t-km | ×1.1 |
+
+*Source: developer post of 2026-11-28,
+  #💡-tips-and-tricks,
+  [Discord](https://discord.com/channels/1544449529728860241/1554384402182705222/1570169413213098135).*
+
+*Heavy haulage and bulk (from 0.23): developer, 2026-12-31.
+  Heavy haulage pays 2.4× a typical 44 t order on the same route
+  (frequency-weighted cargo-group average ≈ 0.635 €/t-km), i.e.
+  ≈ 1.52 €/t-km; the escort costs (6 €/km) are a separate line.*
 
 ---
 
@@ -263,9 +274,12 @@ The rules the exchange uses to build the order list and assign trucks
 
 * **R14 – Sorting.** You can sort by earnings, proximity, distance and €/km,
   each ascending or descending. €/km is exactly the number on the map,
-  including syndicate, deal and starter bonus. Legs of a tour always stay on
-  top. On narrow phones the filter bar can be swiped horizontally; "€/km"
-  then sits on the right.
+  including syndicate, deal and starter bonus. "Earnings" currently (as of
+  2026-12-29) only calculates wage − escort costs, without bonuses — from 0.23
+  wage + bonus − escort costs, like €/km (developer,
+  [Discord](https://discord.com/channels/1544449529728860241/1587557879479795963/1587577576803672115)).
+  Legs of a tour always stay on top. On narrow phones the filter bar can be
+  swiped horizontally; "€/km" then sits on the right.
 
 * **R15 – Green bar on the map.** The green bar with the reference truck only
   appears when no truck is selected.

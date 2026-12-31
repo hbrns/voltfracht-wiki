@@ -162,14 +162,24 @@ Basissatz pro Tonnenkilometer und Coin-Multiplikator je Warengruppe:
 
 | Warengruppe | Fahrzeugtyp | Basissatz | Coins |
 | :--- | :--- | :--- | :--- |
-| Standard (Planen) | 7,5 t (Einstiegsfahrzeug) | 0,52 €/t-km | ×1,0 (Basis) |
+| Standard | 7,5 t (Einstiegsfahrzeug) | 0,52 €/t-km | ×1,0 (Basis) |
 | Gefahrgut | — | 1,05 €/t-km | ×1,8 |
+| Schwertransport | 120-t-Zug | ≈ 1,52 €/t-km (2,4 × 44 t) | ×1,6 |
 | Maschinen | Tieflader | 0,88 €/t-km | ×1,6 |
 | Flüssig | Tanker | 0,85 €/t-km | ×1,5 |
 | Kühlgut | Kühlkoffer | 0,78 €/t-km | ×1,4 |
 | Container | — | 0,64 €/t-km | ×1,2 |
+| Schüttgut (ab 0.23) | Kipper | 0,62 €/t-km | ×1,25 |
 | Holz | — | 0,60 €/t-km | ×1,3 |
 | Stückgut | Koffer | 0,58 €/t-km | ×1,1 |
+
+*Quelle: Entwickler-Post vom 2026-11-28,
+  #💡-tipps-und-tricks,
+  [Discord](https://discord.com/channels/1544449529728860241/1554384402182705222/1570169413213098135).*  
+*Schwertransport und Schüttgut (ab 0.23): Entwickler, 2026-12-31.
+  Schwertransport zahlt das 2,4-Fache eines typischen 44-t-Auftrags derselben
+  Strecke (häufigkeitsgewichteter Warengruppen-Schnitt ≈ 0,635 €/t-km), also
+  ≈ 1,52 €/t-km; die Begleitkosten (6 €/km) gehen als eigene Zeile ab.*
 
 ---
 
@@ -274,9 +284,12 @@ Die Regeln, nach denen die Börse die Auftragsliste aufbaut und LKW zuweist
 
 * **R14 – Sortierung.** Sortiert werden kann nach Verdienst, Nähe, Distanz und
   €/km, jeweils auf- oder absteigend. €/km ist genau die Zahl auf der Karte,
-  mit Syndikats-, Deal- und Starterbonus. Etappen einer Tour bleiben immer
-  oben. Auf schmalen Handys lässt sich die Filterzeile waagerecht wischen;
-  „€/km" liegt dann rechts.
+  mit Syndikats-, Deal- und Starterbonus. „Verdienst“ rechnet dagegen (Stand
+  2026-12-29) nur Lohn − Begleitkosten, ohne Boni — ab 0.23 Lohn + Bonus −
+  Begleitkosten wie €/km (Entwickler,
+  [Discord](https://discord.com/channels/1544449529728860241/1587557879479795963/1587577576803672115)).
+  Etappen einer Tour bleiben immer oben. Auf schmalen Handys lässt sich die
+  Filterzeile waagerecht wischen; „€/km" liegt dann rechts.
 
 * **R15 – Grüne Zeile auf der Karte.** Die grüne Zeile mit dem Bezugs-LKW
   steht nur da, wenn kein LKW ausgewählt ist.
