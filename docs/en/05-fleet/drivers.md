@@ -42,17 +42,25 @@ affect vehicle battery efficiency, turnaround times, and contract bonuses.
 * **Favourite area**: learning time halved.
 * **Disliked area**: learning time doubled.
 * **Coins** can be used to skip training points.
+* **The 50th point alone takes about 52 days** (developer, 2026-12-28).
 
 ### Training Centres
 
-* Training points can be earned on training slots:
-  * 1 slot without a subscription
-  * 2 slots with [PRO](../06-economy/premium.md)
-  * 3 slots with [PRO+](../06-economy/premium.md)
-* Each expansion level of the training centre adds another slot and reduces
-  learning time.
+* Training points are earned on training slots. Slots = expansion levels of
+  the centre + 1 with [PRO](../06-economy/premium.md) + 2 with
+  [PRO+](../06-economy/premium.md) (example: level 5 with PRO+ = 7 slots —
+  developer, 2026-12-28,
+  [Discord](https://discord.com/channels/1544449529728860241/1544449530957922370/1587124162135335044)).
+* Each expansion level also reduces learning time.
 
 * **Level 2** costs €5 million and 6 hours of construction time.
+
+* **Training daily goal:** the hours during which a training runs on a slot
+  count — per slot 6 hours from level 4, 3 on levels 1–2, 4 on level 3
+  (example: 7 slots = 42 hours). The academy does shorten each training, but
+  that does not count extra towards the goal; drivers do not have to be
+  released for it in the foreseeable future (developer, 2026-12-28,
+  [Discord](https://discord.com/channels/1544449529728860241/1544449530957922370/1587124162135335044)).
 
 ---
 

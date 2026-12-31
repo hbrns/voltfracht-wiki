@@ -45,17 +45,26 @@ die Umdrehzeiten und die Auftragsboni.
 * **Lieblingsgebiet**: Lernzeit halbiert.
 * **Ungeliebtes Gebiet**: Lernzeit verdoppelt.
 * **Coins** können verwendet werden, um Ausbildungspunkte zu überspringen.
+* Der **50. Punkt allein dauert rund 52 Tage** (Entwickler, 2026-12-28).
 
 ### Ausbildungszentren
 
-* Ausbildungspunkte können auf Ausbildungsplätzen erworben werden:
-  * 1 Platz ohne Abo
-  * 2 Plätze mit [PRO](../06-economy/premium.md)
-  * 3 Plätze mit [PRO+](../06-economy/premium.md)
-* Jede Ausbaustufe des Ausbildungszentrums fügt einen weiteren Platz hinzu und
-  senkt die Lernzeit.
+* Ausbildungspunkte können auf Ausbildungsplätzen erworben werden. Plätze =
+  Ausbaustufen des Zentrums + 1 mit [PRO](../06-economy/premium.md) + 2 mit
+  [PRO+](../06-economy/premium.md) (Beispiel: Stufe 5 mit PRO+ = 7 Plätze —
+  Entwickler, 2026-12-28,
+  [Discord](https://discord.com/channels/1544449529728860241/1544449530957922370/1587124162135335044)).
+* Jede Ausbaustufe senkt außerdem die Lernzeit.
 
 * **Stufe 2** kostet 5 Millionen € und 6 Stunden Bauzeit.
+
+* **Tagesziel Ausbildung:** Es zählen die Stunden, in denen auf einem Platz
+  eine Ausbildung läuft — je Platz ab Level 4 sechs Stunden, auf Level 1 und
+  2 drei, auf Level 3 vier (Beispiel: 7 Plätze = 42 Stunden). Die Akademie
+  verkürzt zwar jede Ausbildung, das zählt aber nicht extra fürs Ziel; Fahrer
+  müssen dafür auf absehbare Zeit nicht freigesetzt werden (Entwickler,
+  2026-12-28,
+  [Discord](https://discord.com/channels/1544449529728860241/1544449530957922370/1587124162135335044)).
 
 ---
 
