@@ -161,6 +161,11 @@ Spiel-Bots:
   zum 2026-12-21 ist das freie Tor wieder klar markiert (Entwickler-Erklärung
   vom 2026-12-20,
   [Discord](https://discord.com/channels/1544449529728860241/1584179002673725450/1584179002673725450)).
+  Community-Umfrage „Wie soll es mit der Rampe weitergehen?“ (2026-12-20 bis
+  2026-12-23): „Fairplay mit Rampe“ gewann mit 40 von 47 Stimmen
+  ([Frage](https://discord.com/channels/1544449529728860241/1584179002673725450/1584179121259286569),
+  [Ergebnis](https://discord.com/channels/1544449529728860241/1584179002673725450/1585266308252180624))
+  — die Rampe bleibt also mit Fairplay-Regeln.
 * **Kamera bei Kontrollen (Einstellungen → „Polizeikontrolle“):** Wird ein LKW
   angehalten, schwenkt die Karte kurz vorher einmal in die 3D-Ansicht auf
   diesen LKW. Das passiert nur auf dem Karten-Reiter und nicht, solange ein

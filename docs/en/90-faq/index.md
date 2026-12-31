@@ -157,6 +157,11 @@ With **version 0.22**, checks against automatic scripts and game bots arrive:
   are checked much less often; since the night of 2026-12-20/21 the free gate
   is clearly marked again (developer explanation of 2026-12-20,
   [Discord](https://discord.com/channels/1544449529728860241/1584179002673725450/1584179002673725450)).
+  Community poll "How should the ramp continue?" (2026-12-20 to 2026-12-23):
+  "Fair play with ramp" won with 40 of 47 votes
+  ([question](https://discord.com/channels/1544449529728860241/1584179002673725450/1584179121259286569),
+  [result](https://discord.com/channels/1544449529728860241/1584179002673725450/1585266308252180624))
+  — the ramp stays with fair-play rules.
 * **Camera during checks (Settings → "Police check"):** When a truck is pulled
   over, the map briefly switches to a 3D view of that truck shortly beforehand.
   This only happens on the map tab, and not while a window is open or you have
