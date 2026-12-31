@@ -93,6 +93,16 @@ the European electric logistics simulation.
   hidden behind the keyboard, iPad runs as a proper app; logging out now only
   logs out that device.
 
+* **App 0.22.460 (live since 2026-12-30; browser and app stores since
+  2026-12-30):** Fixed — replanning: the chargers within a 10 km radius of the
+  planned stop are now always listed, even when the range gets tight; a stop
+  reachable only in limp mode is marked red. Exchange: after dispatch, a
+  frame with your truck stays at the bottom, with the hint to tap the next
+  order in the list; nothing is selected automatically. Syndicates: the
+  ranking and "search syndicate" now show all syndicates, not just the first
+  100 (developer post of 2026-12-30,
+  [Discord](https://discord.com/channels/1544449529728860241/1545216733835436094/1587810506679517285)).
+
 ### Version 0.21 — Performance & Sharding (from 2026-11-21)
 
 Pure performance update with no new game content: load is now distributed

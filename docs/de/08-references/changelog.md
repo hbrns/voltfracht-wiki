@@ -96,6 +96,17 @@ VoltFracht, die europäische Elektro-Logistik-Simulation.
   iPhone/iPad: Eingabezeile nicht mehr hinter der Tastatur, iPad läuft als
   richtige App; Abmelden meldet nur noch dieses Gerät ab.
 
+* **App 0.22.460 (live seit 2026-12-30; Browser und App Stores seit
+  2026-12-30):** Korrigiert — Umplanen: Die Säulen im Umkreis von 10 km um den
+  geplanten Stopp stehen jetzt immer in der Liste, auch wenn die Reichweite
+  knapp wird; ein nur im Notlauf erreichbarer Halt ist rot markiert. Börse:
+  Nach dem Losschicken bleibt unten ein Rahmen mit dem LKW stehen, dazu der
+  Hinweis, den nächsten Auftrag in der Liste anzutippen; ausgewählt wird
+  weiterhin nichts von selbst. Syndikate: Rangliste und „Syndikat suchen“
+  zeigen alle Syndikate, nicht mehr nur die ersten 100 (Entwickler-Post vom
+  2026-12-30,
+  [Discord](https://discord.com/channels/1544449529728860241/1545216733835436094/1587810506679517285)).
+
 ### Version 0.21 – Performance & Sharding (ab 2026-11-21)
 
 Reines Performance-Update ohne neue Spielinhalte: Die Last wird nicht mehr
