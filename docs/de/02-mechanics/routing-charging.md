@@ -140,6 +140,12 @@ dauert das **543 ÷ 50 = 10,86 echte Stunden** (≈ 10 h 52 min). Bei der
   entfernen" löschen, ohne die Route neu zu bauen; der Planer verweigert das
   nur, wenn der Stopp wirklich gebraucht wird, und sagt dir warum.
 
+* **Umplanen (App 0.22.460):** Alle Säulen im Umkreis von 10 km um den
+  geplanten Stopp stehen in der Liste, auch bei knapper Reichweite; ein nur im
+  Notlauf erreichbarer Halt ist rot markiert. Der Planer streut außerdem nur
+  noch zwischen Säulen mit ähnlicher Leistung (Entwickler, 2026-12-30,
+  [Discord](https://discord.com/channels/1544449529728860241/1545216733835436094/1587810506679517285)).
+
 * **Volle Säule nach Wartezeit (0.21.129)**: Ist eine Säule voll und das
   Wartezeitlimit abgelaufen, fährt der LKW jetzt eine erreichbare Säule in der
   Nähe an, statt in den Notlauf zu rollen; gibt es keine erreichbare, nimmt er
@@ -180,6 +186,10 @@ Spotpreisen erhöht die Betriebskosten direkt und verringert die Gewinnmargen.
   es derzeit keine Fähre — die LKW fahren über Land um den Bottnischen
   Meerbusen herum (über Haparanda). Eine Überarbeitung der Fähren ist
   angekündigt, aber auch mit 0.22 noch nicht umgesetzt (Stand 2026-12-16).
+  Ebenfalls fehlt die Fähre ab Larvik: LKW fahren bis Kristiansand, selbst
+  wenn sie in Larvik starten (Stand 2026-12-29; Fix mit dem nächsten
+  Karten-Update angekündigt, Termin offen — Entwickler,
+  [Discord](https://discord.com/channels/1544449529728860241/1587519204364394637/1587579355268124785)).
 
 * **Spielzeit**: Bei 20-facher Geschwindigkeit dauert ein Spieltag **72
   Minuten**

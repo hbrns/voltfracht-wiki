@@ -134,6 +134,12 @@ scale** that equals **≈ 217 game hours**, i.e. **just over 9 game days**.
   without rebuilding the route; the planner only refuses when the stop is
   actually needed, and tells you why.
 
+* **Replanning (app 0.22.460):** All chargers within a 10 km radius of the
+  planned stop are listed, even when the range gets tight; a stop reachable only
+  in limp mode is marked red. The planner also spreads only between chargers
+  of similar power (developer, 2026-12-30,
+  [Discord](https://discord.com/channels/1544449529728860241/1545216733835436094/1587810506679517285)).
+
 * **Full charger after waiting (0.21.129)**: If a charger is full and the wait
   limit has expired, the truck now drives to a reachable charger nearby
   instead of rolling into limp mode; if none is reachable, it takes the
@@ -175,7 +181,10 @@ margins.
   in the map data; the planner routes via Jutland. There is currently no ferry
   between Sweden and Finland — trucks drive over land around the Gulf of
   Bothnia (via Haparanda). A ferry overhaul is announced but not yet
-  implemented as of 0.22 (as of 2026-12-16).
+  implemented as of 0.22 (as of 2026-12-16). The ferry from Larvik is also
+  missing: trucks drive to Kristiansand even when starting in Larvik (as of
+  2026-12-29; fix announced with the next map update, date open — developer,
+  [Discord](https://discord.com/channels/1544449529728860241/1587519204364394637/1587579355268124785)).
 
 * **Game time**: At 20× speed, one in-game day takes **72 minutes** of real
   time.
