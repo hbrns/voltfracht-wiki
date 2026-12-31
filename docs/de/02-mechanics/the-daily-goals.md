@@ -27,7 +27,7 @@ gelten.
   spielst, steigt das Ziel am nächsten Tag **nicht weiter**. Sinken kann es
   weiterhin.
 
-* Beides gilt für **alle drei Tagesziele**, nicht nur für das Gewinnziel.
+* Beides gilt für **alle Tagesziele**, nicht nur für das Gewinnziel.
 
 ---
 
@@ -37,8 +37,14 @@ Details und Historie siehe [Release-Protokoll](../08-references/changelog.md).
 
 ## 4. Tagesziele & Streak (solo)
 
-* Es gibt **drei Tagesziele** (Aufträge, Kilometer, geladene kWh); jedes
-  zahlt Coins, alle drei zusammen einen Tagesbonus.
+* Es gibt **vier Tagesziele** (Aufträge, Kilometer, geladene kWh und
+  Ausbildung — das Ausbildungsziel kam mit 0.22 hinzu); jedes zahlt Coins,
+  alle zusammen den Tagesbonus.
+* **Ausbildungsziel:** die Stunden, in denen auf einem Ausbildungsplatz eine
+  Ausbildung läuft (je Platz ab Level 4 sechs Stunden, auf Level 1–2 drei,
+  auf Level 3 vier) — Details siehe
+  [Fahrer & Ausbildung](../05-fleet/drivers.md) (Entwickler, 2026-12-28,
+  [Discord](https://discord.com/channels/1544449529728860241/1544449530957922370/1587124162135335044)).
 * Der Tag endet um Mitternacht in **deiner lokalen Zeitzone**; nicht abgeholte
   Ziele werden beim nächsten Login nachgezahlt (bis zu 7 Tage rückwirkend).
 * Der **Login-Streak** erhöht die Tagesbelohnung, solange du keinen Tag

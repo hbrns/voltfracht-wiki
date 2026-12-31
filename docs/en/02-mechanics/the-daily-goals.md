@@ -25,7 +25,7 @@ How your daily goals are calculated and which rules have applied since December
 * **Missed goals**: If you miss a goal or don't play at all on a day, the goal
   **does not increase further** the next day. It can still decrease.
 
-* Both apply to **all three daily goals**, not just the profit goal.
+* Both apply to **all daily goals**, not just the profit goal.
 
 ---
 
@@ -35,8 +35,14 @@ Details and history see the [Release Log](../08-references/changelog.md).
 
 ## 4. Daily Goals & Streak (solo)
 
-* There are **three daily goals** (orders, kilometres, kWh charged); each
-  pays Coins, all three together a daily bonus.
+* There are **four daily goals** (orders, kilometres, kWh charged and training
+  — the training goal was added with 0.22); each pays Coins, all together
+  the daily bonus.
+* **Training goal:** the hours during which a training runs on a training
+  slot (per slot 6 hours from level 4, 3 on levels 1–2, 4 on level 3) —
+  details see [Drivers & Training](../05-fleet/drivers.md) (developer,
+  2026-12-28,
+  [Discord](https://discord.com/channels/1544449529728860241/1544449530957922370/1587124162135335044)).
 * The day ends at midnight in **your local timezone**; unclaimed goals are
   paid out at the next login (up to 7 days retroactively).
 * The **login streak** increases the daily reward as long as you don't miss a
