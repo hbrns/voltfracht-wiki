@@ -156,7 +156,7 @@ Prozentsätze „über alle Aufträge" dort ab.
 
 ---
 
-## Vergütung pro Warengruppe (Stand: Mitte November 2026)
+## Vergütung pro Warengruppe (Stand: 2026-12-31)
 
 Basissatz pro Tonnenkilometer und Coin-Multiplikator je Warengruppe:
 

@@ -148,7 +148,7 @@ orders" percentages differ there.
 
 ---
 
-## Pay per Cargo Group (as of mid-November 2026)
+## Pay per Cargo Group (as of 2026-12-31)
 
 Base rate per ton-kilometre and coin multiplier per cargo group:
 
